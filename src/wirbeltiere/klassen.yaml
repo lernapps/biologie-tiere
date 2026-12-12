@@ -212,16 +212,16 @@ blocks:
         id: feuchte-haut
         text: "Ein Forscher findet am Teichufer ein Tier mit nackter, dünner Haut. Es atmet erwachsen auch durch die Haut. Legt er es auf trockenen Sand, wird es schwach. Wie lässt sich das erklären?"
         options:
-          - text: "Eine feuchte Haut schützt wie eine Rüstung vor den Zähnen von Feinden."
+          - text: "Eine feuchte Haut schützt wie eine Rüstung vor den Zähnen und Krallen von Feinden."
             correct: false
             info: "Die Haut ist dünn und nackt, sie schützt kaum. Viele Amphibien wehren sich mit Gift oder durch Tarnung."
           - text: "Die Haut speichert Wasser wie ein Schwamm, so kommt das Tier lange ohne Trinken aus."
             correct: false
             info: "Die Haut ist kein Wasserspeicher. Sie lässt Wasser sogar leicht durch, darum trocknet das Tier an der Luft aus."
-          - text: "Sauerstoff kommt nur durch eine feuchte, dünne Haut ins Blut. Trocknet sie aus, fehlt er."
+          - text: "Sauerstoff kommt nur durch dünne, feuchte Haut ins Blut. Trocknet sie, fehlt er."
             correct: true
             info: "Genau: Die Haut ist ein Atmungsorgan. Darum muss sie feucht bleiben."
-          - text: "Eine feuchte Haut hält den Körper warm, auch wenn es draußen kalt ist."
+          - text: "Eine feuchte Haut hält den Körper warm, auch wenn es draußen kalt und windig ist."
             correct: false
             info: "Amphibien sind wechselwarm. Ihre Haut wärmt nicht, sondern nimmt die Temperatur der Umgebung an."
         explanation: Dünne Haut lässt Sauerstoff durch, aber nur, wenn sie feucht ist. Darum leben Amphibien nahe am Wasser.
@@ -229,16 +229,16 @@ blocks:
         id: delfin-klasse
         text: "Selin sagt: Der Delfin ist ein Fisch, er lebt im Meer und hat Flossen. Jona ist nicht sicher. Welche Beobachtung zeigt, zu welcher Klasse der Delfin gehört?"
         options:
-          - text: "Er hat einen schlanken Körper und Flossen wie die Forelle."
+          - text: "Er hat einen schlanken Körper und Flossen, genau wie die Forelle im Bach."
             correct: false
             info: "Körperform und Flossen passen zum Schwimmen. Sie sagen nicht, zu welcher Klasse ein Tier gehört."
-          - text: "Er taucht zum Atmen auf, bekommt lebende Junge und gibt ihnen Milch."
+          - text: "Er taucht zum Atmen auf, bekommt lebende Junge und säugt sie."
             correct: true
             info: "Lunge, lebende Junge und Milch sind Merkmale der Säugetiere. Der Delfin ist darum ein Säugetier."
           - text: "Er lebt sein ganzes Leben im Wasser, wie es auch alle Fische tun."
             correct: false
             info: "Der Lebensraum entscheidet nicht. Auch Amphibienlarven und Wale leben im Wasser."
-          - text: "Er hat eine glatte Haut ohne Haare, so wie der Frosch."
+          - text: "Er hat eine glatte Haut ohne Haare, so wie der Frosch am Teich."
             correct: false
             info: "Glatte Haut hat auch der Frosch, aber der ist wechselwarm und atmet anders. Entscheidend sind mehrere Merkmale."
         explanation: Die Klasse legen Atmung, Körpertemperatur und Fortpflanzung fest, nicht der Lebensraum und nicht die Körperform.
