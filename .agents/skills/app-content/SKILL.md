@@ -65,7 +65,7 @@ Kapitel `haustiere` (Vom Wildtier zum Haus- und Nutztier)
 - Haltungsformen und Besatzdichten von Legehennen: Kennzeichnung von Eiern und deren Verpackungen (Landesamt für Verbraucherschutz und Ernährung NRW, Stand 31.03.2025, https://www.lave.nrw.de/system/files/media/document/file/kennzeichnung-von-eiern.pdf) und Kennzeichnungspflicht für Eier (Bayerische Landesanstalt für Landwirtschaft).
 - Nicht geprüft: Bio-Auslauf (steht im Text als „Auslauf: ja“, aus der Öko-Verordnung bekannt, nicht in der geöffneten Quelle), Körpertemperaturen der Tiere in der Kurve sind vereinfachte Modellwerte.
 
-## Adding a chapter or page
+## Adding a chapter or round
 
 1. Baustein in der Karte lesen (`requires`), fehlende Voraussetzungen als `recap` an den Kapitelanfang.
 2. Datei `src/<kapitel>/<seite>.yaml` anlegen, Seite in `chapter.yaml` unter `pages` eintragen, Kapitel in `src/app.yaml` unter `chapters`.
