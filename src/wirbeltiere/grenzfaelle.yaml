@@ -74,18 +74,18 @@ blocks:
     blocks:
       - type: matching
         id: taeuschend-zuordnen
-        text: "Jona ordnet vier Beobachtungen aus dem Tierbuch einer Klasse zu. Hilf ihm. Eine Klasse bleibt übrig."
+        text: "Jona hat vier Täuschungen gefunden. Welche Beobachtung widerlegt sie? Verbinde jede Täuschung mit der passenden Beobachtung. Eine Beobachtung bleibt übrig."
         pairs:
-          - left: "Ein Tier flattert nachts durch die Luft. Es hat Fell, ist gleichwarm und bekommt lebende Junge."
-            right: Säugetiere
-          - left: "Ein Tier schwimmt im Eiswasser, kann nicht fliegen, hat Federn und legt Eier mit Kalkschale."
-            right: Vögel
-          - left: "Ein Tier ohne Beine hat einen langen Körper aus trockenen Hornschuppen und atmet mit Lunge."
-            right: Reptilien
-          - left: "Ein junges Tier atmet im Wasser mit Kiemen und bekommt später Beine und Lunge."
-            right: Amphibien
-        distractors: [Fische]
-        explanation: Fliegen, Schwimmen und Beine sagen nichts über die Klasse. Fell, Federn, Hornschuppen und die Entwicklung entscheiden.
+          - left: "Der Pinguin schwimmt und taucht wie ein Fisch."
+            right: "Er hat Federn und legt Eier mit Kalkschale."
+          - left: "Die Fledermaus fliegt wie ein Vogel."
+            right: "Sie hat Fell und säugt ihre Jungen."
+          - left: "Der Delfin hat Flossen wie ein Fisch."
+            right: "Er atmet mit Lunge und bekommt lebende Junge."
+          - left: "Die Blindschleiche kriecht ohne Beine wie ein Wurm."
+            right: "Sie hat trockene Hornschuppen und atmet mit Lunge."
+        distractors: ["Er lebt im Wasser und hat Flossen."]
+        explanation: Schwimmen, Fliegen und Kriechen zeigen nur, wie ein Tier sich bewegt. Die Klasse zeigen Körperbedeckung, Atmung und Fortpflanzung.
       - type: single-choice
         id: seehund-klasse
         text: "Jona sagt: Ein Seehund lebt im Meer und hat Flossen, also ist er ein Fisch. Welche Beobachtung zeigt, dass Jona nicht recht hat?"
@@ -104,31 +104,22 @@ blocks:
             info: "Fische bleiben dauernd unter Wasser. Der Seehund taucht auf, weil er Luft atmet. Tauchen allein zeigt keine Klasse an."
         explanation: Die Klasse legen Körperbedeckung, Körpertemperatur und Fortpflanzung fest, nicht der Lebensraum und nicht die Flossen.
       - type: multiple-choice
-        id: pinguin-karte
-        text: "Selin hat die Tierkarte des Pinguins ausgefüllt. Zwei Felder stimmen nicht. Welche?"
-        material:
-          - type: table
-            caption: Tierkarte des Pinguins (Selin)
-            rowHeaders: true
-            rows:
-              - ["Körpertemperatur", "gleichwarm"]
-              - ["Atmung", "Kiemen"]
-              - ["Fortpflanzung", "Eier mit Kalkschale"]
-              - ["Körperbedeckung", "Fell"]
+        id: pinguin-merkmale
+        text: "Selin will den Pinguin zu den Fischen legen. Jona sammelt Beobachtungen am Pinguin. Welche zwei helfen, die Klasse zu bestimmen?"
         options:
-          - text: Körpertemperatur
+          - text: "Er schwimmt und taucht sehr schnell."
             correct: false
-            info: Pinguine sind gleichwarm. Sie halten ihre Temperatur selbst, auch im Eiswasser.
-          - text: Atmung
+            info: "Schnelles Schwimmen zeigt, dass der Körper zum Wasser passt. Das tun auch Delfine und Schildkröten, sie gehören zu anderen Klassen."
+          - text: "Sein Körper ist ganz mit Federn bedeckt."
             correct: true
-            info: Pinguine tauchen, aber sie atmen mit Lunge. Kiemen haben nur Fische und Amphibienlarven.
-          - text: Fortpflanzung
+            info: "Federn haben nur Vögel. Das zeigt: Der Pinguin ist ein Vogel."
+          - text: "Er lebt im kalten Meerwasser der Antarktis."
             correct: false
-            info: Pinguine legen Eier mit Kalkschale und brüten sie aus.
-          - text: Körperbedeckung
+            info: "Der Lebensraum sagt nichts über die Klasse. Auch Robben und Fische leben dort."
+          - text: "Er atmet mit Lunge und taucht zum Luftholen auf."
             correct: true
-            info: Pinguine haben Federn. Aus der Ferne sehen sie glatt aus, wie Fell.
-        explanation: Weil der Pinguin im Wasser lebt und nicht fliegt, wirkt er wie ein Fisch oder Säugetier. Federn und Lunge zeigen, dass er ein Vogel ist.
+            info: "Lunge heißt: kein Fisch. Zusammen mit den Federn ist klar: Vogel."
+        explanation: Die Klasse bestimmen Körperbedeckung und Atmung. Wie gut ein Tier schwimmt und wo es lebt, sagt darüber nichts.
       - type: single-choice
         id: meeresschildkroete
         text: "Selin liest im Buch: Die Meeresschildkröte lebt im Meer, taucht zum Atmen auf, ist wechselwarm, hat einen Panzer aus Hornplatten und legt Eier mit harter Schale an Land. Zu welcher Klasse gehört sie?"

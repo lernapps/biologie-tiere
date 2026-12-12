@@ -186,22 +186,22 @@ blocks:
             info: "Amphibien sind wechselwarm. Ihre Haut wärmt nicht, sondern nimmt die Temperatur der Umgebung an."
         explanation: Dünne Haut lässt Sauerstoff durch, aber nur, wenn sie feucht ist. Darum leben Amphibien nahe am Wasser.
       - type: single-choice
-        id: eidechse-oder-molch
-        text: "Mia findet am Waldrand ein Tier, das aussieht wie eine kleine Eidechse. Sie will wissen, ob es ein Reptil oder ein Amphibium ist. Was sollte sie sich genau ansehen?"
+        id: sonnenstein
+        text: "Mia sieht eine Eidechse und einen Feuersalamander. Die Eidechse liegt lange in der Sonne auf einem trockenen Stein. Der Salamander bleibt im feuchten Laub. Warum kann die Eidechse sich das erlauben, der Salamander aber nicht?"
         options:
-          - text: "Ob es Beine hat, denn ein Reptil braucht Beine zum Kriechen."
-            correct: false
-            info: "Es gibt Reptilien ohne Beine, zum Beispiel die Blindschleiche. Beine zeigen die Klasse nicht an."
-          - text: "Ob die Haut trocken mit Hornschuppen ist oder nackt und feucht."
+          - text: "Ihre Hornschuppen halten das Wasser im Körper, seine dünne Haut gibt es leicht ab."
             correct: true
-            info: "Hornschuppen bedeuten Reptil, nackte und feuchte Haut Amphibium. Das Aussehen im Ganzen täuscht, die Haut entscheidet."
-          - text: "Ob es sich nur an Land aufhält, denn Amphibien bleiben im Wasser."
+            info: "Genau: Hornschuppen schützen vor dem Austrocknen. Die dünne, feuchte Haut des Salamanders ist ein Atmungsorgan und würde in der Sonne austrocknen."
+          - text: "Die Eidechse ist gleichwarm, der Salamander dagegen wechselwarm und friert schneller."
             correct: false
-            info: "Erwachsene Amphibien leben oft an Land, nur nahe am Wasser. Der Lebensraum entscheidet nicht."
-          - text: "Ob es schnell wegrennt, denn Reptilien sind flinker als Amphibien."
+            info: "Beide sind wechselwarm. Der Unterschied liegt in der Haut, nicht in der Körpertemperatur."
+          - text: "Die Eidechse atmet mit Kiemen, die Wasser speichern, und kommt lange ohne Trinken aus."
             correct: false
-            info: "Wie schnell ein Tier ist, hängt von der Art und der Temperatur ab. Es zeigt die Klasse nicht an."
-        explanation: Eidechse und Feuersalamander sehen sich ähnlich, sind aber verschiedene Klassen. Die Haut verrät es.
+            info: "Eidechsen atmen mit Lunge. Kiemen haben nur Fische und Amphibienlarven."
+          - text: "Die Eidechse hat Fell, das sie vor der Sonne schützt, der Salamander hat keins."
+            correct: false
+            info: "Eidechsen haben Hornschuppen, kein Fell. Fell haben Säugetiere."
+        explanation: Der Bau der Haut passt zum Lebensraum. Hornschuppen schützen vor dem Austrocknen, dünne feuchte Haut braucht Feuchtigkeit zum Atmen.
       - type: single-choice
         id: temperaturmessung
         text: "Frau Berg misst bei drei verschiedenen Lufttemperaturen die Temperatur im Körper von zwei Tieren. Welche Aussage über Tier Y passt zu den Werten?"
@@ -229,8 +229,8 @@ blocks:
             info: "Tier Y ist gleichwarm: Es hält seine Temperatur selbst und verbraucht dafür viel Energie."
         explanation: Bleibt die Körpertemperatur bei jeder Lufttemperatur fast gleich, ist das Tier gleichwarm, also ein Vogel oder ein Säugetier. Folgt sie der Luft, ist es wechselwarm.
       - type: number
-        id: temperatur-vorhersage
-        text: "Frau Berg misst nochmal. Diesmal beträgt die Lufttemperatur 16 °C. Welche Körpertemperatur erwartest du jetzt bei Tier X aus der Tabelle oben? Ein Wert bis 3 °C daneben zählt noch."
+        id: temperatur-gleich
+        text: "Bei welcher Lufttemperatur hätte Tier X ungefähr dieselbe Körpertemperatur wie Tier Y? Schätze aus der Tabelle oben. Ein Wert bis 2 °C daneben zählt noch."
         material:
           - type: table
             caption: Körpertemperatur bei verschiedener Lufttemperatur
@@ -240,13 +240,13 @@ blocks:
               - ["9 °C", "10 °C", "39 °C"]
               - ["25 °C", "24 °C", "39 °C"]
               - ["35 °C", "36 °C", "40 °C"]
-        answer: 16
-        tolerance: 3
+        answer: 39
+        tolerance: 2
         unit: "°C"
         mistakes:
-          - answer: 39
-            message: "39 °C ist der Wert von Tier Y. Tier X folgt der Lufttemperatur, nicht Tier Y."
-        explanation: Tier X ist wechselwarm. Seine Körpertemperatur ist fast so hoch wie die Luft, bei 16 °C also etwa 16 °C.
+          - answer: 24
+            message: "24 °C ist ein Wert von Tier X bei 25 °C Luft. Gefragt ist die Luft, bei der X so warm wie Y wird."
+        explanation: Tier X ist wechselwarm, seine Körpertemperatur liegt fast bei der Lufttemperatur. Damit sie bei 39 °C liegt wie bei Tier Y, müsste die Luft etwa 39 °C warm sein.
   - type: section
     id: ausblick
     title: Jona, Selin und der nächste Schritt
