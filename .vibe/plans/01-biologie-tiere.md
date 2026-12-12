@@ -311,12 +311,16 @@ Lücken (noch kein Kandidat): Laich und Kaulquappe (Commons Frogspawn_closeup.jp
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code, Vorschau-PR geöffnet (Checkpoints Recherche, Plan, Musterseite und Veröffentlichen gemeldet und beantwortet; Merge, Katalogeintrag und Schließen des Issues stehen beim Orchestrator und beim Menschen aus).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Fünf Nachrichten des Orchestrators nach der Planbestätigung: Muster bestätigt (Seitenaufbau von koerper), Forelle durch Foto eines lebenden Fischs ersetzen und Grenzfälle als eigene Seite, Prüfer nach der Trennung nur auf Übungen, Wolf-Foto aus Europa und ratbare Übungen ersetzen, Lücken in Struktur und Funktion schließen.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Zugriff auf lernapps/biologie-koerper wurde vom Berechtigungsprüfer abgelehnt: Seitenaufbau nach biologie-pflanzen und der Beschreibung des Orchestrators gebaut (guess).
+- Commons und Wikipedia-API antworteten mit 429: Fotos über iNaturalist; zwei Schemata (Frosch-Entwicklung, Knochen) vom Fable-Agenten gezeichnet, ohne Vorlagenprüfung bei Commons (guess).
+- Komponenten statt Blöcken für Vergleich, Temperaturkurve und Züchtungsspiel, weil kein Block sie zeigen kann (prefer-built-in-block).
+- Körpertemperaturen der Kurve sind Beispielwerte (guess), Bio-Auslauf nur über Sekundärquellen.
+- Plattform: Glossar erlaubt jeden Begriff nur einmal; Tutor-Feld bei 360 px zu breit; kleine Radios und Checkboxen.
