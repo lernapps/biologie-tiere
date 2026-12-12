@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Fünf Klassen der Wirbeltiere
 summary: Du vergleichst Steckbriefe und erkennst Fische, Amphibien, Reptilien, Vögel und Säugetiere an ihrem Körperbau.
-pages: [klassen, grenzfaelle]
+pages: [steckbrief, klassen, grenzfaelle, fortpflanzung]

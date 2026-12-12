@@ -1,0 +1,177 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Steckbrief und die Wirbelsäule
+description: "Einen Tiersteckbrief lesen und ausfüllen und erklären, was ein Wirbeltier ist und wozu die Wirbelsäule gut ist."
+competencies: [wirbeltierklassen]
+scope: "Diese Seite führt den Steckbrief mit seinen Feldern ein und erklärt Bau und Aufgabe der Wirbelsäule. Nicht hier: die fünf Klassen im Einzelnen (nächste Seite), Wirbellose, Fortpflanzung im Einzelnen."
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Frau Berg legt eine leere Mappe auf den Tisch. „Für jedes Tier schreiben wir einen Steckbrief“, sagt sie. „Auf jede
+          Karte kommen ein Foto und feste Felder. Dann könnt ihr Tiere genau vergleichen.“ Jona fragt: „Und welche Tiere
+          kommen hinein?“ – „Erst einmal die mit einer Wirbelsäule.“
+      - type: note
+        title: Nach dieser Seite kannst du
+        blocks:
+          - type: text
+            text: |
+              einen **Steckbrief** lesen und ausfüllen und erklären, was ein **Wirbeltier** ist und wozu die **Wirbelsäule** dient.
+  - type: section
+    id: einstieg
+    title: Erst genau hinsehen
+    blocks:
+      - type: note
+        title: Zum Mitmachen, in der Klasse oder zu Hause
+        blocks:
+          - type: text
+            text: |
+              Fahre mit dem Finger deinen Rücken von oben nach unten entlang, am besten über das T-Shirt. Du spürst eine Reihe
+              harter Knubbel. Die Knubbel sind die **Wirbel**. Kannst du dich nach vorn beugen und nach hinten strecken?
+      - type: figure
+        image: images/amsel.jpg
+        alt: Eine männliche Amsel mit schwarzem Gefieder und orangem Schnabel steht auf einer Wiese und blickt nach rechts.
+        caption: Eine Amsel. Welche Felder würdest du für sie ausfüllen?
+        source: https://www.inaturalist.org/observations/49130042
+        author: Stephen James McWilliam
+        licence: CC0-1.0
+      - type: figure
+        image: images/frosch.jpg
+        alt: Ein gelbbrauner Grasfrosch sitzt auf der Erde zwischen Gras und Blättern.
+        caption: Ein Grasfrosch. Was ist bei ihm anders als bei der Amsel?
+        source: https://www.inaturalist.org/observations/192716413
+        author: Thierry Arbault
+        licence: CC0-1.0
+  - type: section
+    id: erklaerung
+    title: Die Wirbelsäule trägt, biegt und schützt
+    blocks:
+      - type: text
+        text: |
+          Die **Wirbelsäule** ist eine Kette aus vielen kleinen Knochen, den Wirbeln, wie Perlen auf einer Schnur. Zwischen den
+          Wirbeln liegt ein Gelenk aus festem, weichem Knorpel. Weil es viele kleine Wirbel sind und nicht ein langer Knochen,
+          lässt sich die Kette beugen und strecken. Weil sie hart ist, stützt sie den Körper. In jedem Wirbel ist ein Loch.
+          Alle Löcher zusammen bilden einen Kanal, in dem das **Rückenmark** liegt, der dicke Nervenstrang. Der Kanal aus Knochen
+          schützt ihn. Der Vergleich mit Perlen passt nur zum Bau: Die Wirbel sind nicht lose, sondern mit Bändern verbunden.
+      - type: definition
+        term: Wirbeltier
+        explanation: Ein Tier mit einer Wirbelsäule im Rücken. Fische, Amphibien, Reptilien, Vögel und Säugetiere sind Wirbeltiere.
+      - type: definition
+        term: Rückenmark
+        explanation: Ein dicker Nervenstrang, der im Kanal der Wirbelsäule liegt. Er leitet Signale zwischen Gehirn und Körper.
+      - type: text
+        text: |
+          Der **Steckbrief** ordnet, was man an einem Tier sieht. Jedes Feld stellt eine feste Frage, und die Antworten bleiben
+          kurz, damit man zwei Tiere schnell nebeneinanderlegen kann. Das Feld „Klasse“ füllst du zuletzt aus: Es folgt aus den
+          anderen Feldern.
+      - type: table
+        caption: Die Felder des Steckbriefs
+        header: ["Feld", "Was du einträgst"]
+        rowHeaders: true
+        rows:
+          - ["Lebensraum", "Wo das Tier lebt, zum Beispiel Wasser, Land oder Luft"]
+          - ["Körperbedeckung", "Was die Haut bedeckt, zum Beispiel Schuppen, Federn, Fell"]
+          - ["Atmung", "Womit das Tier atmet: Kiemen oder Lunge"]
+          - ["Körpertemperatur", "wechselwarm oder gleichwarm"]
+          - ["Fortpflanzung", "Wie die Jungen entstehen, zum Beispiel Laich, Eier mit Schale, lebende Junge"]
+          - ["Klasse", "Fische, Amphibien, Reptilien, Vögel oder Säugetiere"]
+      - type: definition
+        term: Steckbrief
+        explanation: Eine Karte mit Foto und festen Feldern zu einem Tier. So lassen sich Tiere vergleichen.
+      - type: example
+        title: Die Tierkarte des Hundes
+        blocks:
+          - type: figure
+            image: images/hund.jpg
+            alt: Das Gesicht eines Hundes mit hellbraunem Fell, dunkler Schnauze und braunen Augen, er schaut in die Kamera.
+            caption: Ein Hund. Sein Körper ist mit Fell bedeckt.
+            source: https://www.inaturalist.org/observations/382216141
+            author: Donsky
+            licence: CC-BY-4.0
+          - type: text
+            text: |
+              **Hund**
+
+              - **Klasse:** Säugetiere
+              - **Lebensraum:** Land
+              - **Körperbedeckung:** Fell
+              - **Atmung:** Lunge
+              - **Körpertemperatur:** gleichwarm
+              - **Fortpflanzung:** lebende Junge
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: beobachtung-feld
+        text: "Mia notiert Beobachtungen an Tieren. In welches Feld des Steckbriefs gehört jede Beobachtung?"
+        pairs:
+          - left: "Es misst morgens 12 °C im Körper, die Luft ist 12 °C kalt."
+            right: Körpertemperatur
+          - left: "Die Haut fühlt sich glatt und schleimig an."
+            right: Körperbedeckung
+          - left: "Es hat am Kopf zwei Kiemenspalten."
+            right: Atmung
+          - left: "Es legt weiche Eier in einen Teich."
+            right: Fortpflanzung
+          - left: "Es lebt im Bach und im Uferschlamm."
+            right: Lebensraum
+        explanation: Jedes Feld fragt etwas anderes. Die Beobachtung sagt, welches Feld sie beantwortet.
+      - type: single-choice
+        id: viele-wirbel
+        text: "Jona fragt: Warum besteht die Wirbelsäule aus vielen kleinen Wirbeln und nicht aus einem einzigen langen Knochen?"
+        options:
+          - text: "Viele kleine Knochen wiegen weniger, darum kann das Tier schneller laufen."
+            correct: false
+            info: "Es geht nicht um das Gewicht. Auch eine Kette aus vielen Wirbeln ist schwer genug. Der Grund ist die Beweglichkeit."
+          - text: "Eine Kette aus Wirbeln lässt sich beugen, ein langer Knochen bliebe starr."
+            correct: true
+            info: "Zwischen den Wirbeln sitzt Knorpel. So kann sich das Tier nach vorn, hinten und zur Seite biegen."
+          - text: "Ein langer Knochen würde sofort brechen, viele kleine Knochen brechen nie."
+            correct: false
+            info: "Auch Wirbel können brechen. Die Kette ist nicht stabiler, sondern beweglicher."
+        explanation: Viele Wirbel mit Knorpel dazwischen machen die Wirbelsäule beweglich und trotzdem stark.
+      - type: single-choice
+        id: skelett-ohne-beine
+        text: "Ein Forscher findet ein Skelett mit Schädel und einer langen Reihe kleiner Knochen im Rücken. Beine hat es nicht. Wozu kann das Tier gehören?"
+        options:
+          - text: "Zu einem Wurm, denn Würmer haben auch keine Beine."
+            correct: false
+            info: "Würmer haben keine Knochen und keine Wirbelsäule. Das Skelett kann nicht zu einem Wurm gehören."
+          - text: "Nur zu einer Schlange, denn nur sie hat keine Beine."
+            correct: false
+            info: "Auch Fische und die Blindschleiche haben keine Beine, aber eine Wirbelsäule."
+          - text: "Zu einem Fisch, einer Schlange oder einer Blindschleiche."
+            correct: true
+            info: "Die Reihe kleiner Knochen im Rücken ist eine Wirbelsäule, also ist es ein Wirbeltier. Beine zeigen das nicht."
+          - text: "Zu keinem Wirbeltier, denn Wirbeltiere brauchen vier Beine."
+            correct: false
+            info: "Ein Wirbeltier erkennt man an der Wirbelsäule, nicht an den Beinen."
+        explanation: Das Merkmal der Wirbeltiere ist die Wirbelsäule. Beine kann ein Wirbeltier haben, muss es aber nicht.
+      - type: multiple-choice
+        id: klasse-bestimmen
+        text: "Auf Jonas Tierkarte ist das Feld „Klasse“ noch leer. Welche zwei Felder helfen am meisten, die Klasse zu finden?"
+        options:
+          - text: Lebensraum
+            correct: false
+            info: "Der Lebensraum täuscht oft. Delfine und Forellen leben im Wasser und gehören zu verschiedenen Klassen."
+          - text: Körperbedeckung
+            correct: true
+            info: "Schuppen, Federn, Fell oder nackte Haut zeigen die Klasse oft an."
+          - text: Foto
+            correct: false
+            info: "Das Foto zeigt, wie das Tier aussieht. Aussehen täuscht, zum Beispiel bei der Blindschleiche."
+          - text: Atmung
+            correct: true
+            info: "Kiemen oder Lunge trennen zum Beispiel Fische von Säugetieren und Vögeln."
+        explanation: Körperbedeckung und Atmung sagen viel über die Klasse. Mehr dazu auf der nächsten Seite.
+  - type: section
+    id: ausblick
+    title: Jona, Selin und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Die Karten für Amsel, Frosch und Hund sind ausgefüllt. Jona legt sie nebeneinander. Die Amsel und der Hund sind
+          sich in manchen Feldern gleich, in anderen nicht. Wie ordnet man das? Das zeigt die nächste Seite.
