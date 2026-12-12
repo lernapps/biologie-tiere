@@ -239,16 +239,17 @@ Lücken (noch kein Kandidat): Laich und Kaulquappe (Commons Frogspawn_closeup.jp
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
 - [x] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite wirbeltiere/klassen komplett: lernapps create, Lizenzdateien, Inhaltsleitfaden, src/data/tiere.yaml, Komponente Steckbriefvergleich mit nojs, Fotos von iNaturalist mit Nachweis, Struktur-Funktion-Tabelle, 6 Übungen; als Lernender und Fachprüfer geprüft (360 und 1280 px)
+- [x] Musterseite wirbeltiere/klassen komplett: lernapps create, Lizenzdateien, Inhaltsleitfaden, src/data/tiere.yaml, Komponente Steckbriefvergleich mit nojs, Fotos von iNaturalist mit Nachweis, Struktur-Funktion-Tabelle, 6 Übungen; als Lernender und Fachprüfer geprüft (360 und 1280 px)
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Orchestrator: Ja, die anderen Seiten folgen diesem Muster. Forelle: iNaturalist-Foto eines lebenden Fischs im Wasser, keine Studiofotos. grenzfaelle als eigene Seite (gleiche Kompetenz). Tutor-Feld, Radios, Glossar bei 360 px: Plattform-Fund, nichts umgehen. Nach der Abtrennung beide Seiten einmal mit dem Fachprüfer messen (nur Übungen), bevor die nächste Seite gebaut wird.
 - [ ] Seite wirbeltiere/steckbrief: Szene, Tierkarten ausfüllen, Wirbelsäule, 4 Übungen
 - [ ] Seite wirbeltiere/fortpflanzung: Laich bis lebend geboren, Metamorphose, Nesthocker und Nestflüchter, 5 Übungen
 - [ ] Kapitel angepasst: Recap skelett und Seite fortbewegung (Stromlinie, hohle Knochen, Beine; 2D oder 3D nach freiem Modell)

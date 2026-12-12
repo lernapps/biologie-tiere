@@ -1,0 +1,157 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Tiere, die täuschen
+description: "Tiere einer Klasse zuordnen, auch wenn sie wie eine andere Klasse aussehen: Delfin, Fledermaus, Pinguin, Blindschleiche und Meeresschildkröte."
+competencies: [wirbeltierklassen]
+scope: "Diese Seite übt das Zuordnen von Tieren zu den fünf Wirbeltierklassen an Grenzfällen, die täuschen (Delfin, Fledermaus, Pinguin, Blindschleiche, Seehund, Meeresschildkröte). Die fünf Klassen und ihr Bau stehen auf der Seite davor. Nicht hier: Fortpflanzung und Entwicklung im Einzelnen, Angepasstheit an Fortbewegung, Nahrung und Winter."
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Jona hat die Karten nach Klassen sortiert. Im Tierbuch findet er einen Delfin, einen Pinguin, eine Fledermaus und
+          eine Blindschleiche. „Der Delfin schwimmt, der gehört zu den Fischen“, sagt er. „Die Fledermaus fliegt, also zu den
+          Vögeln.“ Frau Berg lächelt: „Prüf es mit den Merkmalen von der letzten Seite.“
+      - type: note
+        title: Nach dieser Seite kannst du
+        blocks:
+          - type: text
+            text: |
+              ein Tier einer **Klasse der Wirbeltiere** zuordnen, auch wenn Aussehen oder Lebensraum täuschen.
+  - type: section
+    id: grenzfaelle
+    title: Tiere, die täuschen
+    blocks:
+      - type: text
+        text: |
+          Manche Tiere sehen aus wie Mitglieder einer anderen Klasse. Schau bei den Fotos, was täuscht.
+      - type: figure
+        image: images/delfin.jpg
+        alt: Ein Delfin springt aus dem Wasser. Sein glatter, grauer Körper ist stromlinienförmig, er hat eine Rückenflosse und Brustflossen.
+        caption: Ein Delfin im Sprung. Achte auf den glatten Körper und die Flossen. Von außen wirkt er wie ein Fisch.
+        source: https://www.inaturalist.org/observations/32444678
+        author: Dean Hester
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/blindschleiche.jpg
+        alt: Eine Blindschleiche liegt auf einem Ast. Ihr Körper ist lang, glatt und ohne Beine, der Kopf ist rund.
+        caption: Eine Blindschleiche. Achte auf den langen, glatten Körper ohne Beine. Von außen wirkt sie wie eine Schlange.
+        source: https://www.inaturalist.org/observations/216789001
+        author: Kieran Roy Powell
+        licence: CC-BY-4.0
+      - type: table
+        caption: Vier Tiere, die täuschen
+        header: ["Tier", "Wirkt wie, ist aber"]
+        rowHeaders: true
+        rows:
+          - [
+              "Delfin",
+              "Er wirkt wie ein Fisch, ist aber ein Säugetier: Er atmet Luft mit der Lunge, ist gleichwarm und säugt sein Junges. Seine Haut ist glatt, ohne Fell. Weil er Luft braucht, taucht er zum Atmen auf.",
+            ]
+          - [
+              "Fledermaus",
+              "Sie wirkt wie ein Vogel, ist aber ein Säugetier: Sie hat Fell, ist gleichwarm und bringt lebende Junge zur Welt. Ihre Flügel sind Haut zwischen den Fingern, keine Federn.",
+            ]
+          - [
+              "Pinguin",
+              "Er wirkt wie ein Fisch im Wasser, ist aber ein Vogel: Er hat Federn, atmet mit Lunge und legt Eier mit Schale. Er kann nicht fliegen, sondern schwimmt.",
+            ]
+          - [
+              "Blindschleiche",
+              "Sie wirkt wie eine Schlange oder ein Wurm, ist aber ein Reptil: Sie hat trockene Hornschuppen, atmet mit Lunge und ist wechselwarm. Ihre Beine sind zurückgebildet.",
+            ]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Die Klasse bestimmen der Bau und die Fortpflanzung, nicht der Lebensraum und nicht, ob ein Tier fliegen,
+              schwimmen oder Beine haben kann.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: taeuschend-zuordnen
+        text: "Jona ordnet vier Beobachtungen aus dem Tierbuch einer Klasse zu. Hilf ihm. Eine Klasse bleibt übrig."
+        pairs:
+          - left: "Ein Tier flattert nachts durch die Luft. Es hat Fell, ist gleichwarm und bekommt lebende Junge."
+            right: Säugetiere
+          - left: "Ein Tier schwimmt im Eiswasser, kann nicht fliegen, hat Federn und legt Eier mit Kalkschale."
+            right: Vögel
+          - left: "Ein Tier ohne Beine hat einen langen Körper aus trockenen Hornschuppen und atmet mit Lunge."
+            right: Reptilien
+          - left: "Ein junges Tier atmet im Wasser mit Kiemen und bekommt später Beine und Lunge."
+            right: Amphibien
+        distractors: [Fische]
+        explanation: Fliegen, Schwimmen und Beine sagen nichts über die Klasse. Fell, Federn, Hornschuppen und die Entwicklung entscheiden.
+      - type: single-choice
+        id: seehund-klasse
+        text: "Jona sagt: Ein Seehund lebt im Meer und hat Flossen, also ist er ein Fisch. Welche Beobachtung zeigt, dass Jona nicht recht hat?"
+        options:
+          - text: "Er ist ein sehr guter Schwimmer mit einem stromlinienförmigen Körper."
+            correct: false
+            info: "Ein schlanker Körper passt zum Schwimmen. Er sagt nicht, zu welcher Klasse ein Tier gehört."
+          - text: "Er hat Fell, hält seine Temperatur selbst und säugt die Jungen."
+            correct: true
+            info: "Fell, gleichwarm und Säugen sind Merkmale der Säugetiere. Der Seehund ist ein Säugetier."
+          - text: "Er ruht sich an Land aus, so wie es auch ein Frosch tut."
+            correct: false
+            info: "Ob ein Tier an Land geht, sagt nichts über die Klasse. Auch Frösche und Krokodile tun es, und sie gehören zu verschiedenen Klassen."
+          - text: "Er taucht oft und lange, was ein Fisch nicht könnte."
+            correct: false
+            info: "Fische bleiben dauernd unter Wasser. Der Seehund taucht auf, weil er Luft atmet. Tauchen allein zeigt keine Klasse an."
+        explanation: Die Klasse legen Körperbedeckung, Körpertemperatur und Fortpflanzung fest, nicht der Lebensraum und nicht die Flossen.
+      - type: multiple-choice
+        id: pinguin-karte
+        text: "Selin hat die Tierkarte des Pinguins ausgefüllt. Zwei Felder stimmen nicht. Welche?"
+        material:
+          - type: table
+            caption: Tierkarte des Pinguins (Selin)
+            rowHeaders: true
+            rows:
+              - ["Körpertemperatur", "gleichwarm"]
+              - ["Atmung", "Kiemen"]
+              - ["Fortpflanzung", "Eier mit Kalkschale"]
+              - ["Körperbedeckung", "Fell"]
+        options:
+          - text: Körpertemperatur
+            correct: false
+            info: Pinguine sind gleichwarm. Sie halten ihre Temperatur selbst, auch im Eiswasser.
+          - text: Atmung
+            correct: true
+            info: Pinguine tauchen, aber sie atmen mit Lunge. Kiemen haben nur Fische und Amphibienlarven.
+          - text: Fortpflanzung
+            correct: false
+            info: Pinguine legen Eier mit Kalkschale und brüten sie aus.
+          - text: Körperbedeckung
+            correct: true
+            info: Pinguine haben Federn. Aus der Ferne sehen sie glatt aus, wie Fell.
+        explanation: Weil der Pinguin im Wasser lebt und nicht fliegt, wirkt er wie ein Fisch oder Säugetier. Federn und Lunge zeigen, dass er ein Vogel ist.
+      - type: single-choice
+        id: meeresschildkroete
+        text: "Selin liest im Buch: Die Meeresschildkröte lebt im Meer, taucht zum Atmen auf, ist wechselwarm, hat einen Panzer aus Hornplatten und legt Eier mit harter Schale an Land. Zu welcher Klasse gehört sie?"
+        options:
+          - text: "Zu den Säugetieren, denn sie taucht zum Atmen auf wie der Seehund."
+            correct: false
+            info: "Auch Reptilien müssen zum Atmen auftauchen, weil sie mit Lunge atmen. Säugetiere sind gleichwarm, die Schildkröte ist wechselwarm."
+          - text: "Zu den Fischen, denn sie lebt im Meer und ist wechselwarm wie Fische."
+            correct: false
+            info: "Fische atmen mit Kiemen. Die Schildkröte atmet mit Lunge, darum muss sie auftauchen."
+          - text: "Zu den Reptilien, denn sie hat Lunge, Hornplatten und ist wechselwarm."
+            correct: true
+            info: "Lunge, wechselwarm und Hornplatten sind Merkmale der Reptilien. Das Meer ändert daran nichts."
+          - text: "Zu den Vögeln, denn sie legt Eier mit harter Schale wie die Amsel."
+            correct: false
+            info: "Harte Eier legen auch Krokodile und Schildkröten. Vögel erkennt man an Federn und gleichwarmem Körper."
+        explanation: "Die Meeresschildkröte lebt im Wasser, aber Lunge, wechselwarm und Hornplatten zeigen: Sie ist ein Reptil."
+  - type: section
+    id: ausblick
+    title: Jona, Selin und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Jona sortiert den Delfin zu den Säugetieren, den Pinguin zu den Vögeln, die Fledermaus zu den Säugetieren und die
+          Blindschleiche zu den Reptilien. Jetzt fragt Mia: „Warum legt der Frosch Laich, die Amsel Eier mit Schale, und
+          der Hund bekommt lebende Junge?“ Das beantwortet die nächste Seite.

@@ -2,7 +2,7 @@
 title: Die fünf Klassen im Vergleich
 description: "Fische, Amphibien, Reptilien, Vögel und Säugetiere an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung unterscheiden und Tiere einer Klasse zuordnen."
 competencies: [wirbeltierklassen]
-scope: "Diese Seite erklärt die fünf Klassen der Wirbeltiere an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung (nur grob: Laich, Ei mit Schale, lebend geboren) und das Zuordnen von Tieren zu einer Klasse, auch von Grenzfällen wie Delfin, Fledermaus, Pinguin und Blindschleiche. Nicht hier: Fortpflanzung und Entwicklung im Einzelnen (Metamorphose, Nesthocker, Nestflüchter), Angepasstheit an Fortbewegung, Nahrung und Winter, Wirbellose."
+scope: "Diese Seite erklärt die fünf Klassen der Wirbeltiere an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung (nur grob: Laich, Ei mit Schale, lebend geboren). Nicht hier: Grenzfälle wie Delfin und Pinguin (nächste Seite), Fortpflanzung und Entwicklung im Einzelnen (Metamorphose, Nesthocker, Nestflüchter), Angepasstheit an Fortbewegung, Nahrung und Winter, Wirbellose."
 blocks:
   - type: section
     id: ziel
@@ -19,7 +19,7 @@ blocks:
           - type: text
             text: |
               die fünf **Klassen der Wirbeltiere** an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung unterscheiden
-              und ein Tier einer Klasse zuordnen, auch wenn es täuscht.
+              und Tiere einer Klasse zuordnen.
   - type: section
     id: einstieg
     title: Erst vergleichen
@@ -134,11 +134,11 @@ blocks:
         blocks:
           - type: figure
             image: images/forelle.jpg
-            alt: "Eine Regenbogenforelle von der Seite vor weißem Hintergrund: ein schlanker, vorn und hinten spitz zulaufender Körper mit kleinen dunklen Punkten und einem rötlichen Streifen, am Rücken eine Flosse, hinten eine große Schwanzflosse."
+            alt: "Eine Regenbogenforelle schwimmt von rechts nach links dicht über dem Grund eines Flusses. Ihr Körper ist lang, silbrig grau und fein dunkel gepunktet. Man sieht die Rückenflosse, mehrere kleinere Flossen am Bauch und die Schwanzflosse."
             caption: Auf dem Foto sieht man den schlanken Körper und die Flossen.
-            source: https://commons.wikimedia.org/wiki/File:Regenbogenforelle_(Oncorhynchus_mykiss)_Seitenansicht.jpg
-            author: Sam Stukel, US Fish and Wildlife Service (USFWS Mountain-Prairie)
-            licence: gemeinfrei
+            source: https://www.inaturalist.org/observations/2714093
+            author: Scott Loarie
+            licence: CC0-1.0
           - type: text
             text: |
               **Regenbogenforelle**
@@ -149,55 +149,6 @@ blocks:
               - **Atmung:** Kiemen
               - **Körpertemperatur:** wechselwarm
               - **Fortpflanzung:** Laich im Wasser
-  - type: section
-    id: grenzfaelle
-    title: Tiere, die täuschen
-    blocks:
-      - type: text
-        text: |
-          Manche Tiere sehen aus wie Mitglieder einer anderen Klasse. Schau bei den Fotos, was täuscht.
-      - type: figure
-        image: images/delfin.jpg
-        alt: Ein Delfin springt aus dem Wasser. Sein glatter, grauer Körper ist stromlinienförmig, er hat eine Rückenflosse und Brustflossen.
-        caption: Ein Delfin im Sprung. Achte auf den glatten Körper und die Flossen. Von außen wirkt er wie ein Fisch.
-        source: https://www.inaturalist.org/observations/32444678
-        author: Dean Hester
-        licence: CC-BY-4.0
-      - type: figure
-        image: images/blindschleiche.jpg
-        alt: Eine Blindschleiche liegt auf einem Ast. Ihr Körper ist lang, glatt und ohne Beine, der Kopf ist rund.
-        caption: Eine Blindschleiche. Achte auf den langen, glatten Körper ohne Beine. Von außen wirkt sie wie eine Schlange.
-        source: https://www.inaturalist.org/observations/216789001
-        author: Kieran Roy Powell
-        licence: CC-BY-4.0
-      - type: table
-        caption: Vier Tiere, die täuschen
-        header: ["Tier", "Wirkt wie, ist aber"]
-        rowHeaders: true
-        rows:
-          - [
-              "Delfin",
-              "Er wirkt wie ein Fisch, ist aber ein Säugetier: Er atmet Luft mit der Lunge, ist gleichwarm und säugt sein Junges. Seine Haut ist glatt, ohne Fell. Weil er Luft braucht, taucht er zum Atmen auf.",
-            ]
-          - [
-              "Fledermaus",
-              "Sie wirkt wie ein Vogel, ist aber ein Säugetier: Sie hat Fell, ist gleichwarm und bringt lebende Junge zur Welt. Ihre Flügel sind Haut zwischen den Fingern, keine Federn.",
-            ]
-          - [
-              "Pinguin",
-              "Er wirkt wie ein Fisch im Wasser, ist aber ein Vogel: Er hat Federn, atmet mit Lunge und legt Eier mit Schale. Er kann nicht fliegen, sondern schwimmt.",
-            ]
-          - [
-              "Blindschleiche",
-              "Sie wirkt wie eine Schlange oder ein Wurm, ist aber ein Reptil: Sie hat trockene Hornschuppen, atmet mit Lunge und ist wechselwarm. Ihre Beine sind zurückgebildet.",
-            ]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              Die Klasse bestimmen der Bau und die Fortpflanzung, nicht der Lebensraum und nicht, ob ein Tier fliegen,
-              schwimmen oder Beine haben kann.
   - type: section
     id: uebung
     title: Aufgaben
@@ -234,23 +185,6 @@ blocks:
             correct: false
             info: "Amphibien sind wechselwarm. Ihre Haut wärmt nicht, sondern nimmt die Temperatur der Umgebung an."
         explanation: Dünne Haut lässt Sauerstoff durch, aber nur, wenn sie feucht ist. Darum leben Amphibien nahe am Wasser.
-      - type: single-choice
-        id: seehund-klasse
-        text: "Jona sagt: Ein Seehund lebt im Meer und hat Flossen, also ist er ein Fisch. Welche Beobachtung zeigt, dass Jona nicht recht hat?"
-        options:
-          - text: "Er ist ein sehr guter Schwimmer mit einem stromlinienförmigen Körper."
-            correct: false
-            info: "Ein schlanker Körper passt zum Schwimmen. Er sagt nicht, zu welcher Klasse ein Tier gehört."
-          - text: "Er hat Fell, hält seine Körpertemperatur selbst und säugt die Jungen."
-            correct: true
-            info: "Fell, gleichwarm und Säugen sind Merkmale der Säugetiere. Der Seehund ist ein Säugetier."
-          - text: "Er ruht sich an Land aus, so wie es auch ein Frosch tut."
-            correct: false
-            info: "Ob ein Tier an Land geht, sagt nichts über die Klasse. Auch Frösche und Krokodile tun es, und sie gehören zu verschiedenen Klassen."
-          - text: "Er taucht oft und lange, was ein Fisch nicht könnte."
-            correct: false
-            info: "Fische bleiben dauernd unter Wasser. Der Seehund taucht auf, weil er Luft atmet. Tauchen allein zeigt keine Klasse an."
-        explanation: Die Klasse legen Körperbedeckung, Körpertemperatur und Fortpflanzung fest, nicht der Lebensraum und nicht die Flossen.
       - type: single-choice
         id: eidechse-oder-molch
         text: "Mia findet am Waldrand ein Tier, das aussieht wie eine kleine Eidechse. Sie will wissen, ob es ein Reptil oder ein Amphibium ist. Was sollte sie sich genau ansehen?"
@@ -294,32 +228,25 @@ blocks:
             correct: true
             info: "Tier Y ist gleichwarm: Es hält seine Temperatur selbst und verbraucht dafür viel Energie."
         explanation: Bleibt die Körpertemperatur bei jeder Lufttemperatur fast gleich, ist das Tier gleichwarm, also ein Vogel oder ein Säugetier. Folgt sie der Luft, ist es wechselwarm.
-      - type: multiple-choice
-        id: pinguin-karte
-        text: "Selin hat die Tierkarte des Pinguins ausgefüllt. Zwei Felder stimmen nicht. Welche?"
+      - type: number
+        id: temperatur-vorhersage
+        text: "Frau Berg misst nochmal. Diesmal beträgt die Lufttemperatur 16 °C. Welche Körpertemperatur erwartest du jetzt bei Tier X aus der Tabelle oben? Ein Wert bis 3 °C daneben zählt noch."
         material:
           - type: table
-            caption: Tierkarte des Pinguins (Selin)
+            caption: Körpertemperatur bei verschiedener Lufttemperatur
+            header: ["Luft", "Tier X", "Tier Y"]
             rowHeaders: true
             rows:
-              - ["Körpertemperatur", "gleichwarm"]
-              - ["Atmung", "Kiemen"]
-              - ["Fortpflanzung", "Eier mit Kalkschale"]
-              - ["Körperbedeckung", "Fell"]
-        options:
-          - text: Körpertemperatur
-            correct: false
-            info: Pinguine sind gleichwarm. Sie halten ihre Temperatur selbst, auch im Eiswasser.
-          - text: Atmung
-            correct: true
-            info: Pinguine tauchen, aber sie atmen mit Lunge. Kiemen haben nur Fische und Amphibienlarven.
-          - text: Fortpflanzung
-            correct: false
-            info: Pinguine legen Eier mit Kalkschale und brüten sie aus.
-          - text: Körperbedeckung
-            correct: true
-            info: Pinguine haben Federn. Aus der Ferne sehen sie glatt aus, wie Fell.
-        explanation: Weil der Pinguin im Wasser lebt und nicht fliegt, wirkt er wie ein Fisch oder Säugetier. Federn und Lunge zeigen, dass er ein Vogel ist.
+              - ["9 °C", "10 °C", "39 °C"]
+              - ["25 °C", "24 °C", "39 °C"]
+              - ["35 °C", "36 °C", "40 °C"]
+        answer: 16
+        tolerance: 3
+        unit: "°C"
+        mistakes:
+          - answer: 39
+            message: "39 °C ist der Wert von Tier Y. Tier X folgt der Lufttemperatur, nicht Tier Y."
+        explanation: Tier X ist wechselwarm. Seine Körpertemperatur ist fast so hoch wie die Luft, bei 16 °C also etwa 16 °C.
   - type: section
     id: ausblick
     title: Jona, Selin und der nächste Schritt
@@ -327,5 +254,5 @@ blocks:
       - type: text
         text: |
           Selin hatte recht: Forelle und Frosch gehören in verschiedene Fächer der Mappe, auch wenn beide im Wasser leben.
-          Jona sortiert jetzt alle Karten nach Klassen. Eine Frage bleibt offen: Warum legt der Frosch Laich, die Amsel
-          Eier mit Schale und der Hund bekommt lebende Junge? Das beantwortet die nächste Seite.
+          Jona sortiert jetzt alle Karten nach Klassen. Dann findet er im Tierbuch einen Delfin, einen Pinguin und eine
+          Fledermaus. Passen die in sein Fach? Das klärt die nächste Seite.
