@@ -38,7 +38,7 @@ blocks:
         licence: CC0-1.0
   - type: section
     id: erklaerung
-    title: Vier Haltungsformen, und woran man tiergerecht erkennt
+    title: Haltungsformen, und woran man tiergerecht erkennt
     blocks:
       - type: text
         text: |

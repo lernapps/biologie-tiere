@@ -65,7 +65,7 @@ blocks:
         text: |
           Der **Steckbrief** ordnet, was man an einem Tier sieht. Jedes Feld stellt eine feste Frage, und die Antworten bleiben
           kurz, damit man zwei Tiere schnell nebeneinanderlegen kann. Das Feld „Klasse“ füllst du zuletzt aus: Es folgt aus den
-          anderen Feldern.
+          anderen Feldern, vor allem aus Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung. Warum, zeigt die nächste Seite.
       - type: table
         caption: Die Felder des Steckbriefs
         header: ["Feld", "Was du einträgst"]
@@ -73,10 +73,19 @@ blocks:
         rows:
           - ["Lebensraum", "Wo das Tier lebt, zum Beispiel Wasser, Land oder Luft"]
           - ["Körperbedeckung", "Was die Haut bedeckt, zum Beispiel Schuppen, Federn, Fell"]
-          - ["Atmung", "Womit das Tier atmet: Kiemen oder Lunge"]
-          - ["Körpertemperatur", "wechselwarm oder gleichwarm"]
-          - ["Fortpflanzung", "Wie die Jungen entstehen, zum Beispiel Laich, Eier mit Schale, lebende Junge"]
-          - ["Klasse", "Fische, Amphibien, Reptilien, Vögel oder Säugetiere"]
+          - ["Atmung", "Womit das Tier atmet: mit Kiemen im Wasser oder mit Lunge in der Luft"]
+          - [
+              "Körpertemperatur",
+              "wechselwarm (so warm wie die Umgebung) oder gleichwarm (selbst immer etwa gleich warm)",
+            ]
+          - [
+              "Fortpflanzung",
+              "Wie die Jungen entstehen: als Laich (weiche Eier im Wasser), als Eier mit Schale oder als lebende Junge",
+            ]
+          - [
+              "Klasse",
+              "Fische, Amphibien, Reptilien, Vögel oder Säugetiere (eine Gruppe von Tieren, nicht die Schulklasse)",
+            ]
       - type: definition
         term: Steckbrief
         explanation: Eine Karte mit Foto und festen Feldern zu einem Tier. So lassen sich Tiere vergleichen.
@@ -112,9 +121,9 @@ blocks:
             right: Körpertemperatur
           - left: "Die Haut fühlt sich glatt und schleimig an."
             right: Körperbedeckung
-          - left: "Es hat am Kopf zwei Kiemenspalten."
+          - left: "Es atmet mit Kiemen im Wasser."
             right: Atmung
-          - left: "Es legt weiche Eier in einen Teich."
+          - left: "Es legt Eier mit harter Schale in ein Nest."
             right: Fortpflanzung
           - left: "Es lebt im Bach und im Uferschlamm."
             right: Lebensraum
@@ -142,8 +151,8 @@ blocks:
             info: "Würmer haben keine Knochen und keine Wirbelsäule. Das Skelett kann nicht zu einem Wurm gehören."
           - text: "Nur zu einer Schlange, denn nur sie hat keine Beine."
             correct: false
-            info: "Auch Fische und die Blindschleiche haben keine Beine, aber eine Wirbelsäule."
-          - text: "Zu einem Fisch, einer Schlange oder einer Blindschleiche."
+            info: "Auch Fische haben keine Beine, aber eine Wirbelsäule."
+          - text: "Zu einem Fisch oder zu einer Schlange."
             correct: true
             info: "Die Reihe kleiner Knochen im Rücken ist eine Wirbelsäule, also ist es ein Wirbeltier. Beine zeigen das nicht."
           - text: "Zu keinem Wirbeltier, denn Wirbeltiere brauchen vier Beine."
@@ -162,7 +171,7 @@ blocks:
             info: "Schuppen, Federn, Fell oder nackte Haut zeigen die Klasse oft an."
           - text: Foto
             correct: false
-            info: "Das Foto zeigt, wie das Tier aussieht. Aussehen täuscht, zum Beispiel bei der Blindschleiche."
+            info: "Das Foto zeigt, wie das Tier aussieht. Aussehen kann täuschen."
           - text: Atmung
             correct: true
             info: "Kiemen oder Lunge trennen zum Beispiel Fische von Säugetieren und Vögeln."

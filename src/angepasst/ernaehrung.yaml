@@ -55,7 +55,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Ein **Gebiss** hat verschiedene Zähne. Jede Sorte hat eine eigene Aufgabe. Die **Eckzähne** greifen und halten. Die
+          Ein **Gebiss** hat verschiedene Zähne. Jede Sorte hat eine eigene Aufgabe. Die **Eckzähne** greifen und halten. Bei Fleischfressern heißen sie auch Fangzähne. Die
           **Schneidezähne** vorn beißen ab. Die **Backenzähne** hinten zerkleinern. Welche Zähne groß und scharf sind, richtet
           sich nach der Nahrung.
       - type: labelled-figure

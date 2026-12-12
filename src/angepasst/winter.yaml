@@ -72,7 +72,7 @@ blocks:
             ]
           - [
               "Winterschlaf (gleichwarm)",
-              "Igel, Siebenschläfer, Murmeltiere und Fledermäuse fressen sich im Herbst einen Fettvorrat an. Im Winter sinkt die Körpertemperatur stark, Herzschlag und Atmung werden sehr langsam. Weil der Körper so wenig Wärme erzeugt, reicht das Fett bis zum Frühling. Zwischendurch wachen die Tiere kurz auf.",
+              "Igel, Siebenschläfer, Murmeltiere und Fledermäuse fressen sich im Herbst einen Fettvorrat an. Im Winter sinkt die Körpertemperatur stark, Herzschlag und Atmung werden sehr langsam. Weil der Körper so wenig Wärme erzeugt, reicht das Fett bis zum Frühling. Zwischendurch wachen die Tiere kurz auf. Weil das Aufwärmen sehr viel Energie kostet, verbraucht jedes Aufwachen einen großen Teil des Fetts.",
             ]
           - [
               "Winterruhe (gleichwarm)",
@@ -98,7 +98,7 @@ blocks:
         licence: CC-BY-4.0
       - type: definition
         term: Winterstarre
-        explanation: Bei wechselwarmen Tieren sinkt die Körpertemperatur auf die der Umgebung. Das Tier bewegt sich nicht und lässt sich nicht wecken.
+        explanation: Auch Kältestarre genannt. Bei wechselwarmen Tieren sinkt die Körpertemperatur auf die der Umgebung. Das Tier bewegt sich nicht und lässt sich nicht wecken.
       - type: definition
         term: Winterschlaf
         explanation: Gleichwarme Säugetiere senken die Körpertemperatur stark und leben von einem Fettvorrat. Sie wachen manchmal kurz auf.
@@ -192,6 +192,6 @@ blocks:
     blocks:
       - type: text
         text: |
-          Mia trägt in die Mappe das letzte Feld ein: den Winter. Die Steckbriefe von Forelle, Frosch, Eidechse, Amsel und Hund
-          sind jetzt voll. Auf Frau Bergs Pult liegt ein Foto vom Wolf und ein Foto vom Hund. „Wie ist aus dem einen der andere
+          Mia trägt in die Mappe das letzte Feld ein: den Winter. Die Steckbriefe der Mappe sind
+          jetzt voll. Auf Frau Bergs Pult liegt ein Foto vom Wolf und ein Foto vom Hund. „Wie ist aus dem einen der andere
           geworden?“, fragt sie. Das zeigt das nächste Kapitel.

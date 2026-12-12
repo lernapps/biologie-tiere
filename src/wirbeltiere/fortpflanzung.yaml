@@ -10,8 +10,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Mia stand am Teich und sah Klumpen aus kleinen Kügelchen im Wasser. „Das ist Froschlaich“, sagt Frau Berg. Mia
-          fragt: „Und warum legt der Frosch so viele Eier, die Amsel aber nur vier, und der Hund bekommt sogar lebende Junge?“
+          Mia blättert im Tierbuch und sieht Klumpen aus kleinen Kügelchen im Wasser. „Das ist Froschlaich“, sagt Frau Berg. Mia
+          fragt: „Warum legt der Frosch so viele Eier, die Amsel aber nur vier, und der Hund bekommt lebende Junge?“
       - type: note
         title: Nach dieser Seite kannst du
         blocks:

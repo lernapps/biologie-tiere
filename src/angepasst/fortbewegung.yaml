@@ -10,7 +10,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Selin legt die Karten von Forelle, Amsel und Kuh nebeneinander. In der Mappe fehlt ein Feld: die Fortbewegung. „Die
+          Frau Berg fragt: „Warum haben Fische Flossen und Vögel Flügel?“ Selin legt die Karten von Forelle, Amsel und Kuh nebeneinander. In der Mappe fehlt ein Feld: die Fortbewegung. „Die
           Forelle schwimmt, die Amsel fliegt und die Kuh läuft“, sagt sie. Jona fragt: „Aber warum haben die Tiere dann so
           verschiedene Körper?“ Eine **Angepasstheit** ist ein Merkmal, das gut zum Leben des Tieres passt.
       - type: note
@@ -46,7 +46,7 @@ blocks:
               werte: ["Wasser", "Schwimmen", "lang, schlank, vorn rund, hinten spitz", "Flossen"]
             - name: Amsel
               werte: ["Luft und Land", "Fliegen und Hüpfen", "leicht, mit Federn", "zwei Flügel, zwei Beine"]
-            - name: Hund
+            - name: Kuh
               werte: ["Land", "Laufen", "Beine unter dem Körper", "vier Beine"]
           merkmale: ["Lebensraum", "Fortbewegung", "Körperform", "Gliedmaßen"]
           merkmalTitel: Feld
@@ -60,10 +60,10 @@ blocks:
         nojs: |
           Drei Tierkarten mit den neuen Feldern Fortbewegung, Körperform und Gliedmaßen. Forelle: Wasser, Schwimmen, lang,
           schlank, vorn rund, hinten spitz, Flossen. Amsel: Luft und Land, Fliegen und Hüpfen, leicht, mit Federn, zwei Flügel
-          und zwei Beine. Hund: Land, Laufen, Beine unter dem Körper, vier Beine.
+          und zwei Beine. Kuh: Land, Laufen, Beine unter dem Körper, vier Beine.
       - type: text
         text: |
-          Vergleiche Forelle und Amsel, dann Amsel und Hund. Welche Gliedmaßen hat jedes Tier, und wozu braucht es sie?
+          Vergleiche Forelle und Amsel, dann Amsel und Kuh. Welche Gliedmaßen hat jedes Tier, und wozu braucht es sie?
   - type: section
     id: erklaerung
     title: Der Körperbau passt zum Weg, den das Tier nimmt
@@ -79,7 +79,7 @@ blocks:
         rows:
           - [
               "Forelle (Wasser)",
-              "Der Körper ist stromlinienförmig: schlank, vorn rund, hinten spitz. Weil das Wasser an einem solchen Körper leicht vorbeifließt, bremst es wenig. Die Schwanzflosse schlägt hin und her und treibt den Fisch an. Die Brust- und Bauchflossen steuern und halten das Gleichgewicht, die Rückenflosse hält ihn aufrecht.",
+              "Der Körper ist stromlinienförmig: schlank, vorn rund, hinten spitz. Weil das Wasser an einem solchen Körper leicht vorbeifließt, bremst es wenig. Die Schwanzflosse schlägt hin und her und treibt den Fisch an. Die Brust- und Bauchflossen steuern und halten das Gleichgewicht, die Rückenflosse hält ihn aufrecht. Auch ein Pinguin, der nicht fliegt, schwimmt so: Seine Flügel sind flossenartig, und Schwimmhäute an den Füßen helfen mit.",
             ]
           - [
               "Vogel (Luft)",
@@ -182,5 +182,5 @@ blocks:
     blocks:
       - type: text
         text: |
-          Selin trägt in die Mappe ein: Forelle schwimmt, Amsel fliegt, Kuh läuft. Jona fragt: „Und warum haben Hund und Kuh
+          Selin trägt in die Mappe ein: Forelle schwimmt, Amsel fliegt, Kuh läuft. Jona fragt: „Und warum haben Fuchs und Schaf
           so verschiedene Zähne?“ Das zeigt die nächste Seite.
