@@ -1,0 +1,174 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie Hühner gehalten werden
+description: "Formen der Nutztierhaltung am Beispiel der Legehennen beschreiben und begründet beurteilen, ob sie tiergerecht sind."
+competencies: [nutztierhaltung]
+scope: "Diese Seite beschreibt die Haltungsformen von Legehennen (Bio, Freiland, Boden, Käfig) mit ihren Fakten und lässt Kinder begründet urteilen, ob eine Haltung tiergerecht ist. Es gibt kein richtiges Urteil, geprüft werden die Gründe: Fakt oder Wertung. Nicht hier: Haltung von Schweinen und Rindern im Einzelnen, Fleisch- und Milchproduktion, Tierschutzrecht im Einzelnen."
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Selin soll für das Klassenfrühstück Eier kaufen. Im Regal stehen drei Packungen. Auf den Eiern steht jeweils ein Code,
+          zum Beispiel 0-DE, 1-DE und 2-DE. Die erste Ziffer sagt, wie die Hennen gehalten wurden. „Welche soll ich nehmen?“,
+          fragt sie. Mia meint: „Die mit den glücklichsten Hühnern.“ Aber woran erkennt man das?
+      - type: note
+        title: Nach dieser Seite kannst du
+        blocks:
+          - type: text
+            text: |
+              Formen der **Nutztierhaltung** beschreiben und begründet beurteilen, ob sie **tiergerecht** sind. Dein Urteil
+              begründest du mit Fakten und sagst, was daran deine Wertung ist.
+  - type: section
+    id: einstieg
+    title: Erst die Hennen verstehen
+    blocks:
+      - type: text
+        text: |
+          Frei lebende Hühner scharren im Boden und picken Körner, Gras, Würmer, Schnecken und Insekten auf. Sie leben in
+          Gruppen mit einer Rangordnung: Das ranghöchste Huhn schläft auf der obersten Stange. Wenn die Tiere ihr Futter nicht
+          suchen müssen und keinen Platz haben, können sie ihr Verhalten nicht zeigen.
+      - type: figure
+        image: images/huhn.jpg
+        alt: Drei Hühner mit rotbraunem, hellem und schwarzem Gefieder scharren auf sandigem Boden unter Büschen.
+        caption: Hühner beim Scharren. Wozu braucht ein Huhn weichen, lockeren Boden?
+        source: https://www.inaturalist.org/observations/177951886
+        author: Jenny Christianson
+        licence: CC0-1.0
+  - type: section
+    id: erklaerung
+    title: Haltungsformen, und woran man tiergerecht erkennt
+    blocks:
+      - type: text
+        text: |
+          Der Code auf dem Ei beginnt mit einer Ziffer für die **Haltungsform**: 0 steht für ökologische Erzeugung (Bio), 1 für
+          Freilandhaltung, 2 für Bodenhaltung und 3 für Käfighaltung. Käfige im alten Sinn sind in der EU seit 2012 verboten.
+          Die Haltung in sogenannten Kleingruppen läuft in Deutschland aus, Eier mit der 3 können aber aus dem Ausland kommen.
+          Die Tabelle zeigt, was für die drei anderen Formen festgelegt ist.
+      - type: table
+        caption: Haltungsformen von Legehennen
+        header: ["Form", "Stall und Auslauf"]
+        rowHeaders: true
+        rows:
+          - [
+              "Bio (0)",
+              "Im Stall höchstens 6 Hennen je Quadratmeter und höchstens 3000 Tiere. Tagsüber Auslauf, mindestens 4 Quadratmeter je Huhn.",
+            ]
+          - [
+              "Freiland (1)",
+              "Im Stall 9 Hennen je Quadratmeter. Tagsüber Auslauf, etwa 4 Quadratmeter je Huhn (nach der Öko-Verordnung).",
+            ]
+          - [
+              "Boden (2)",
+              "Im Stall 9 Hennen je Quadratmeter, bis zu 6000 Tiere in einem Stall. Kein Auslauf, oft ein überdachter Scharrraum.",
+            ]
+      - type: text
+        text: |
+          Das sind Fakten. Sie lassen sich in Vorschriften nachlesen. Ob eine Haltung **tiergerecht** ist, fragt dagegen nach
+          dem Tier: Kann es sein **arttypisches Verhalten** zeigen? Dazu gehören scharren, picken, Staub baden, auf einer
+          Stange ruhen und sich in der Gruppe bewegen. Und bleibt das Tier gesund? Ein Fakt wie „neun Hennen je Quadratmeter“
+          allein ist noch kein Urteil. Ein Urteil wie „das ist zu eng“ ist eine Wertung. Eine gute Wertung nennt, auf welches Fakt
+          sie sich stützt.
+      - type: definition
+        term: Nutztierhaltung
+        explanation: Wie Tiere gehalten werden, die der Mensch für Eier, Milch oder Fleisch nutzt.
+      - type: definition
+        term: tiergerecht
+        explanation: Eine Haltung ist tiergerecht, wenn die Tiere ihr arttypisches Verhalten zeigen können und gesund bleiben.
+      - type: definition
+        term: Fakt und Wertung
+        explanation: Ein Fakt lässt sich überprüfen, zum Beispiel eine Zahl. Eine Wertung sagt, was jemand gut oder schlecht findet, und braucht einen Grund.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Nenne zu jedem Urteil ein Fakt, auf das du dich stützt, und sage, was daran deine Wertung ist. Verschiedene Urteile
+              sind möglich, wenn die Gründe stimmen.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: multiple-choice
+        id: fakt-oder-wertung
+        text: "Welche Aussagen sind Fakten, die man in den Vorschriften überprüfen kann? Mehrere Antworten sind richtig."
+        options:
+          - text: "In Bodenhaltung dürfen höchstens neun Hennen auf einem Quadratmeter Stallfläche leben."
+            correct: true
+            info: "Eine Zahl aus den Vorschriften. Man kann sie nachlesen."
+          - text: "Bodenhaltung ist Tierquälerei."
+            correct: false
+            info: "Das ist eine Wertung. Sie braucht einen Grund, etwa: Das Tier kann kaum scharren."
+          - text: "Bei Freilandhaltung haben die Hennen tagsüber mindestens vier Quadratmeter Auslauf je Tier."
+            correct: true
+            info: "Auch das steht in den Vorschriften und lässt sich nachlesen."
+          - text: "Bio-Eier sind besser als alle anderen."
+            correct: false
+            info: "Das ist eine Wertung. „Besser“ braucht einen Maßstab, zum Beispiel Platz oder Auslauf."
+        explanation: Fakten sind Zahlen und Regeln, die man überprüfen kann. „Quälerei“ und „besser“ sind Wertungen.
+      - type: single-choice
+        id: freiland-missverstanden
+        text: "Selin sagt: Bei Freilandeiern leben die Hühner den ganzen Tag draußen in der Natur, so wie wilde Hühner. Was stimmt daran nicht?"
+        options:
+          - text: "Hühner dürfen nie nach draußen, nur Bio-Hühner dürfen das und können dort scharren."
+            correct: false
+            info: "Freilandhennen haben Auslauf. Bio-Hennen auch, bei ihnen sind es weniger Tiere im Stall."
+          - text: "Freiland heißt: tagsüber dürfen die Hennen raus, der Auslauf ist begrenzt."
+            correct: true
+            info: "Es sind mindestens vier Quadratmeter Auslauf je Huhn, tagsüber. Eine freie Natur wie bei wilden Hühnern ist das nicht."
+          - text: "Freilandhennen haben mehr Platz im Stall als Bio-Hennen, darum ist Freiland besser."
+            correct: false
+            info: "Im Stall sind bei Freiland neun Hennen je Quadratmeter erlaubt, bei Bio nur sechs."
+        explanation: „Freiland“ ist eine Vorschrift mit einer Mindestfläche Auslauf, keine Haltung wie in der Natur.
+      - type: single-choice
+        id: zwei-betriebe
+        text: "Frau Berg zeigt zwei Betriebe. Betrieb A: Bodenhaltung, 5000 Hennen im Stall, Sitzstangen, eingestreuter Boden. Betrieb B: Freiland, 1500 Hennen, Stall mit Sitzstangen, Auslauf mit Büschen. Welche Aussage nennt einen Grund, der sich auf das Verhalten der Hühner stützt?"
+        options:
+          - text: "Betrieb A ist besser, weil dort mehr Hennen auf einmal Eier legen und das mehr Eier bringt."
+            correct: false
+            info: "Die Zahl der Eier sagt nichts darüber, ob die Hennen ihr Verhalten zeigen können."
+          - text: "Freiland ist immer besser als Boden, das weiß doch jeder, darum ist Betrieb B besser."
+            correct: false
+            info: "Das ist eine Behauptung ohne Grund. Ein Urteil nennt, worauf es sich stützt."
+          - text: "Betrieb B ist tiergerechter, weil die Hennen draußen scharren und picken können."
+            correct: true
+            info: "Der Grund nennt ein Verhalten der Hühner und einen Fakt, den Auslauf. Ob er überzeugt, hängt davon ab, wie groß und geschützt der Auslauf ist."
+        explanation: Ein begründetes Urteil nennt, welches Verhalten die Hühner zeigen können, und stützt sich auf einen Fakt.
+      - type: number
+        id: stallflaeche
+        text: "Ein Betrieb hält 4500 Legehennen in Bodenhaltung, mit neun Hennen je Quadratmeter Stallfläche. Wie viele Quadratmeter Stallfläche braucht er mindestens?"
+        answer: 500
+        tolerance: 0
+        unit: "m²"
+        mistakes:
+          - answer: 40500
+            message: "Du hast 4500 mal 9 gerechnet. Es dürfen höchstens 9 Hennen auf einen Quadratmeter, also musst du teilen."
+          - answer: 750
+            message: "750 Quadratmeter wären es, wenn nur 6 Hennen je Quadratmeter erlaubt wären, wie bei Bio. Hier sind es 9."
+        explanation: 4500 Hennen geteilt durch 9 Hennen je Quadratmeter sind 500 Quadratmeter. Eine Zahl wie diese ist ein Fakt, ob sie genug Platz ist, ist eine Wertung.
+      - type: open-task
+        id: urteil-eier
+        task: "Selin muss eine der Packungen mit 0, 1 oder 2 nehmen. Schreibe in zwei bis vier Sätzen, welche du wählen würdest. Nenne einen Fakt aus der Tabelle und sage, was in deinem Urteil eine Wertung ist."
+        points:
+          - text: "Ein Fakt aus der Tabelle, zum Beispiel die Zahl der Hennen je Quadratmeter oder der Auslauf."
+            source: /haustiere/nutztierhaltung/#erklaerung
+          - text: "Eine Wertung, die als Wertung erkennbar ist, zum Beispiel „mir ist wichtig, dass die Hühner nach draußen können“."
+            source: /haustiere/nutztierhaltung/#erklaerung
+          - text: "Ganze Sätze mit einer Begründung (weil …, darum …)."
+            kind: form
+        solution: |
+          Ein mögliches Urteil: „Ich nehme die Eier mit der 1, weil die Hennen dort tagsüber mindestens vier Quadratmeter
+          Auslauf haben und scharren können. Dass das wichtig ist, ist meine Wertung.“ Ein anderes: „Ich nehme die 0, weil dort
+          höchstens sechs Hennen auf einem Quadratmeter leben.“ Es gibt kein einziges richtiges Urteil. Wichtig ist, dass ein
+          Fakt genannt wird und die Wertung als Wertung erkennbar ist.
+  - type: section
+    id: ausblick
+    title: Jona, Selin und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Selin kauft Eier und erklärt der Klasse ihre Gründe. Frau Berg legt die letzte Karte in die Mappe: das Huhn mit
+          seiner Haltung. Die Mappe der Klasse 6b ist voll: Tiere aus allen Klassen, mit Bau, Nahrung, Winter und der Frage,
+          wie wir mit Nutztieren umgehen. Wie viele weitere Tiere, zum Beispiel ohne Wirbelsäule, sich noch in die Mappe
+          einordnen lassen, zeigt das Kapitel für die höheren Klassen.

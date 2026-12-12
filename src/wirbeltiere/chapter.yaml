@@ -1,0 +1,22 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fünf Klassen der Wirbeltiere
+summary: Du vergleichst Steckbriefe und erkennst Fische, Amphibien, Reptilien, Vögel und Säugetiere an ihrem Körperbau.
+pages: [steckbrief, klassen, grenzfaelle, fortpflanzung]
+selfAssessment:
+  pages:
+    - exercises:
+        - /wirbeltiere/steckbrief/#beobachtung-feld
+        - /wirbeltiere/steckbrief/#skelett-ohne-beine
+        - /wirbeltiere/steckbrief/#viele-wirbel
+    - exercises:
+        - /wirbeltiere/klassen/#klassen-beschreibung
+        - /wirbeltiere/klassen/#feuchte-haut
+        - /wirbeltiere/klassen/#temperaturmessung
+    - exercises:
+        - /wirbeltiere/grenzfaelle/#taeuschend-zuordnen
+        - /wirbeltiere/grenzfaelle/#seehund-klasse
+        - /wirbeltiere/grenzfaelle/#meeresschildkroete
+    - exercises:
+        - /wirbeltiere/fortpflanzung/#viele-eier
+        - /wirbeltiere/fortpflanzung/#teich-fruehjahr
+        - /wirbeltiere/fortpflanzung/#fohlen

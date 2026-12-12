@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: biologie/vielfalt
+title: "Tiere im Vergleich"
+intro: |
+  Die Klasse 6b legt eine **Steckbriefmappe** an. Frau Berg, die Lehrerin, bringt Fotos von Tieren mit. Jona, Selin und Mia, drei Kinder der Klasse,
+  schreiben zu jedem Tier einen **Steckbrief**: eine Karte mit einem Foto und festen Feldern, zum Beispiel Körperbedeckung,
+  Atmung und Fortpflanzung. Wer die Karten nebeneinanderlegt, sieht, welche Tiere zusammengehören und warum ihr Körperbau
+  zu ihrem Leben passt. Du legst die Mappe mit an und vergleichst die Karten.
+languages: [de]
+chapters: [wirbeltiere, angepasst, haustiere]
+scope:
+  text: "Diese App erklärt Tiere im Vergleich für Klasse 5-6: die fünf Klassen der Wirbeltiere, Angepasstheit an Fortbewegung, Nahrung und Winter, Züchtung und Nutztierhaltung."
+  out:
+    - "Pflanzen"
+    - "Wie Angepasstheit durch Selektion entstanden ist (Evolution)"
+    - "Was eine Art ist und wie Arten entstehen"
+    - "Arten im Freiland bestimmen und ihre Rolle im Ökosystem"
+    - "Verhalten und Kommunikation von Tieren"

@@ -1,0 +1,178 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Gebiss und Darm verraten die Nahrung
+description: "An Gebiss und Verdauung von Pflanzenfressern und Fleischfressern erklären, wie Tiere an ihre Nahrung angepasst sind."
+competencies: [angepasstheit-ernaehrung]
+scope: "Diese Seite erklärt an Fuchs, Hund, Schaf und Kuh, wie Gebiss und Darm zur Nahrung passen: Fangzähne, Reißzähne, Schneidezähne, Mahlzähne, kurzer und langer Darm, Wiederkäuen. Nicht hier: wie die Angepasstheit entstanden ist (Evolution), Allesfresser im Einzelnen, Nahrungsketten und Rollen im Ökosystem."
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          In der Biologiesammlung der Schule liegen zwei Schädel, ein Fuchs und ein Schaf. Jona hält sie nebeneinander. „Die
+          Zähne sehen ganz verschieden aus“, sagt er. Frau Berg nickt: „Aus den Zähnen kann man erkennen, was ein Tier frisst.“
+          Wie soll das gehen?
+      - type: note
+        title: Nach dieser Seite kannst du
+        blocks:
+          - type: text
+            text: |
+              an **Gebiss** und **Darm** erklären, wie **Fleischfresser** und **Pflanzenfresser** an ihre Nahrung angepasst sind.
+  - type: section
+    id: einstieg
+    title: Erst vergleichen
+    blocks:
+      - type: vue-component
+        component: Steckbriefvergleich
+        props:
+          tiere:
+            - name: Hund
+              werte: ["Fleisch", "lange Fangzähne, scharfe Reißzähne", "kurz"]
+            - name: Kuh
+              werte: ["Gras", "breite Backenzähne, keine Fangzähne", "sehr lang"]
+            - name: Amsel
+              werte: ["Würmer, Insekten, Beeren", "kein Gebiss, Schnabel", "kurz"]
+          merkmale: ["Nahrung", "Gebiss", "Darm"]
+          merkmalTitel: Feld
+          linksTitel: Tier links
+          rechtsTitel: Tier rechts
+          gleichWort: gleich
+          gleichSatz: "Gleich bei beiden:"
+          verschiedenSatz: "Verschieden:"
+          startLinks: 0
+          startRechts: 1
+        nojs: |
+          Drei Tierkarten mit den neuen Feldern Nahrung, Gebiss und Darm. Hund: Fleisch, lange Fangzähne und scharfe
+          Reißzähne, kurzer Darm. Kuh: Gras, breite Backenzähne ohne Fangzähne, sehr langer Darm. Amsel: Würmer, Insekten und
+          Beeren, kein Gebiss sondern ein Schnabel, kurzer Darm.
+      - type: text
+        text: |
+          Vergleiche Hund und Kuh. Welche Felder gehören zusammen: Nahrung, Gebiss und Darm?
+  - type: section
+    id: erklaerung
+    title: Wer Fleisch frisst, hat andere Zähne und einen anderen Darm als wer Gras frisst
+    blocks:
+      - type: text
+        text: |
+          Ein **Gebiss** hat verschiedene Zähne. Jede Sorte hat eine eigene Aufgabe. Die **Eckzähne** greifen und halten. Bei Fleischfressern heißen sie auch Fangzähne. Die
+          **Schneidezähne** vorn beißen ab. Die **Backenzähne** hinten zerkleinern. Welche Zähne groß und scharf sind, richtet
+          sich nach der Nahrung.
+      - type: labelled-figure
+        image: images/fuchs-schaedel.jpg
+        alt: "Der Schädel eines Fuchses von der Seite. Vorn im Oberkiefer steht ein langer, spitzer Eckzahn (1), dahinter eine Reihe kleinerer Zähne mit scharfen Spitzen und Kanten (2)."
+        caption: "Der Schädel eines Fuchses. Achte auf die Form der Zähne."
+        legend: true
+        labels:
+          - { marker: "1", x: 72, y: 59, text: Fangzahn (Eckzahn) }
+          - { marker: "2", x: 55, y: 57, text: Reißzähne und Backenzähne }
+        source: https://www.inaturalist.org/observations/239756641
+        author: Jon Sullivan
+        licence: CC-BY-4.0
+      - type: labelled-figure
+        image: images/schaf-schaedel.jpg
+        alt: "Der Schädel eines Schafes von der Seite. Vorn im Unterkiefer stehen flache Schneidezähne in einer Reihe (1). Der Oberkiefer vorn trägt keine Zähne. Zwischen den Schneidezähnen und den Backenzähnen ist eine Lücke."
+        caption: "Der Schädel eines Schafes. Vergleiche mit dem Fuchs: Wo sitzen die Zähne, und wie sehen sie aus?"
+        legend: true
+        labels:
+          - { marker: "1", x: 31, y: 78, text: Schneidezähne im Unterkiefer }
+        source: https://www.inaturalist.org/observations/361221205
+        author: William J. Deml
+        licence: CC-BY-4.0
+      - type: table
+        caption: Fleischfresser und Pflanzenfresser im Vergleich
+        header: ["Tiergruppe", "Bau, Grund und Aufgabe"]
+        rowHeaders: true
+        rows:
+          - [
+              "Fleischfresser (Fuchs, Hund)",
+              "Die Fangzähne sind lang und spitz. Weil sie tief in die Beute eindringen, halten sie sie fest. Hinten stehen Reißzähne mit scharfen Kanten: Wie die Klingen einer Schere schneiden sie Fleisch in Stücke. Fleisch ist leicht zu verdauen, darum ist der Darm kurz.",
+            ]
+          - [
+              "Pflanzenfresser (Schaf, Kuh)",
+              "Die Schneidezähne stehen nur unten und drücken gegen eine harte Platte im Oberkiefer. Weil so Gras abgerupft wird, braucht das Tier keine Fangzähne. Hinten stehen breite Backenzähne mit Rillen. Weil Gras hart ist, zermahlen sie es wie ein Mühlstein. Gras ist schwer zu verdauen und enthält wenig Nährstoffe. Darum ist der Darm sehr lang, und das Tier frisst viel. Das Schaf und die Kuh haben vor dem eigentlichen Magen mehrere Vormägen. Dort liegt das Gras lange, wird wieder hochgewürgt und noch einmal gekaut: Das ist das Wiederkäuen. Weil Gras schwer verdaulich ist, wird es so zweimal zerkleinert.",
+            ]
+      - type: definition
+        term: Fleischfresser
+        explanation: Ein Tier, das vor allem andere Tiere frisst, zum Beispiel der Fuchs.
+      - type: definition
+        term: Pflanzenfresser
+        explanation: Ein Tier, das nur Pflanzen frisst, zum Beispiel das Schaf.
+      - type: text
+        text: |
+          Der Vergleich mit der Schere passt nur zur Wirkung: Die Reißzähne sind kein Werkzeug aus Metall, sondern wachsen im
+          Kiefer fest. Ein Mühlstein zerreibt Körner, auch die Backenzähne der Kuh nutzen sich beim Mahlen ab.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Am Gebiss und Darm lässt sich die Nahrung erkennen: Spitze Fang- und Reißzähne und ein kurzer Darm gehören zu
+              Fleischfressern, breite Mahlzähne und ein langer Darm zu Pflanzenfressern.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: gebiss-aufgabe
+        text: "Welche Aufgabe passt zu welchem Bau? Verbinde."
+        pairs:
+          - left: "Lange, spitze Fangzähne"
+            right: "Sie halten die Beute fest."
+          - left: "Reißzähne mit scharfen Kanten"
+            right: "Sie schneiden Fleisch in Stücke."
+          - left: "Breite Backenzähne mit Rillen"
+            right: "Sie zermahlen hartes Gras."
+          - left: "Sehr langer Darm"
+            right: "Schwer verdauliches Gras bleibt lange darin."
+        explanation: Zu jedem Zahn und zum Darm gehört eine Aufgabe, die sich aus der Nahrung ergibt.
+      - type: single-choice
+        id: unbekanntes-tier
+        text: "Ein Forscher untersucht ein unbekanntes Säugetier: Es hat vorn zwei lange spitze Zähne in jedem Kiefer, dahinter scharfkantige Zähne, und sein Darm ist erstaunlich kurz. Was frisst es vermutlich?"
+        options:
+          - text: "Hauptsächlich Gras und Kräuter, die es mit flachen Zähnen abrupft."
+            correct: false
+            info: "Zum Abrupfen von Gras bräuchte es flache Schneidezähne. Spitze Fangzähne zeigen Fleisch an."
+          - text: "Samen und Körner, die es mit breiten Zähnen fein zerreibt."
+            correct: false
+            info: "Zum Zerreiben bräuchte es breite Backenzähne mit Rillen. Scharfkantige Zähne schneiden."
+          - text: "Fleisch von anderen Tieren, die es packt und zerschneidet."
+            correct: true
+            info: "Fangzähne, Reißzähne und ein kurzer Darm sind Merkmale eines Fleischfressers."
+        explanation: Das Gebiss und der Darm passen zur Nahrung. Daran kann man eine unbekannte Art einordnen.
+      - type: single-choice
+        id: kuh-frisst-viel
+        text: "Eine Kuh frisst und kaut viele Stunden am Tag. Ein Fuchs frisst nach einer Jagd und ruht dann lange. Wie erklärt sich das?"
+        options:
+          - text: "Eine Kuh hat viel mehr Zähne als ein Fuchs und muss darum alle lange benutzen."
+            correct: false
+            info: "Die Zahl der Zähne entscheidet nicht. Es kommt auf die Nährstoffe in der Nahrung an."
+          - text: "Gras ist schwer verdaulich und nährstoffarm, darum braucht die Kuh sehr viel davon."
+            correct: true
+            info: "Aus einer Portion Gras holt der Körper nur wenig heraus. Fleisch enthält viele Nährstoffe auf einmal."
+          - text: "Füchse brauchen weniger Energie, weil sie viel kleiner und leichter sind als Kühe."
+            correct: false
+            info: "Auch ein kleines Tier braucht viel Energie. Der Unterschied liegt in der Nahrung: Fleisch sättigt länger als Gras."
+        explanation: Wer nährstoffarme Nahrung frisst, muss viel fressen und lange kauen. Fleisch ist nährstoffreich.
+      - type: single-choice
+        id: schneidezaehne-kuh
+        text: "Selin sagt: Eine Kuh hat keine Schneidezähne, weil sie nur Gras kaut. Was stimmt daran nicht?"
+        options:
+          - text: "Sie hat vorn Fangzähne wie ein Hund, die sie zum Rupfen nutzt."
+            correct: false
+            info: "Kühe haben keine Fangzähne. Zwischen den Schneidezähnen und den Backenzähnen ist eine Lücke."
+          - text: "Sie hat vorn gar keine Zähne, die Backenzähne reichen zum Fressen."
+            correct: false
+            info: "Gerupft wird vorn. Mit nur Backenzähnen könnte die Kuh das Gras nicht abbeißen."
+          - text: "Doch, aber nur unten, oben drückt sie dagegen."
+            correct: true
+            info: "Die Schneidezähne unten und die harte Platte oben rupfen das Gras ab, wie eine Zange."
+        explanation: Vorn wird abgerupft, hinten wird gemahlen. Die Kuh hat nur unten Schneidezähne.
+  - type: section
+    id: ausblick
+    title: Jona, Selin und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Jona beschriftet die beiden Schädel in der Sammlung. Dann schaut Mia aus dem Fenster: Draußen schneit es, und
+          ihr fällt auf, dass keine Eidechse und kein Frosch zu sehen sind. Wo sind sie? Das klärt die nächste Seite.
