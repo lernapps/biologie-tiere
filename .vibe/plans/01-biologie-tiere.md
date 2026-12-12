@@ -161,28 +161,68 @@ Lücken (noch kein Kandidat): Laich und Kaulquappe (Commons Frogspawn_closeup.jp
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
 - [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+**Seitenaufbau (Muster aus biologie-pflanzen und der Beschreibung des Orchestrators für biologie-koerper):** Kopf `title`, `description` (Lernziel), `competencies`, `scope`. Abschnitte mit festen ids: `ziel` („Was du hier lernst“: Szene mit Klasse 6b, daraus eine Frage, „Nach dieser Seite kannst du …“) · `einstieg` (Beobachten: Foto/Steckbrief, ohne einen Zusammenhang zu verraten, den erst die Erklärung bringt) · `erklaerung` (Titel als Aussage; `labelled-figure` oder Foto mit Legende, Liste „**Teil:** Bau → Aufgabe, weil …“ mit „Der Vergleich passt nur …“, `definition`, kurze `table`, `note` „Merke“) · `uebung` (4-6 Übungen) · `ausblick` (zurück zur Szene, offene Frage der nächsten Seite, Steckbrief-Zuwachs). Figuren: Klasse 6b legt eine Steckbriefmappe an (Jona, Selin, Mia, Frau Berg; Aussehen und Alter einmal im Inhaltsleitfaden festgelegt).
+
+**Der Steckbrief (wiederkehrendes Bild; Meldung an #415, #416 beim Checkpoint „Musterseite“):**
+- Felder in fester Reihenfolge: Foto · Name (Art) · Klasse · Lebensraum · Körperbedeckung · Atmung · Körpertemperatur · Fortpflanzung · Fortbewegung · Nahrung · Winter. Kapitel 1 füllt bis Fortpflanzung, Kapitel 2 ergänzt Fortbewegung, Gebiss/Nahrung, Winter; Kapitel 4 (9-10) ergänzt Wirbelsäule, Außenskelett, Gliederung, Metamorphose.
+- Aussehen: Karte mit Foto oben (4:3), Name fett, darunter Liste „Merkmal: Wert“ (kurze Werte, höchstens ein Satz). Felder, die erst im nächsten Kapitel kommen, werden nicht gezeigt (keine Lücke).
+- Vergleichstabelle (Form wie #407): `table`, `header`, `rowHeaders: true`, Zeilen = Merkmale, höchstens 3 Spalten (Merkmal + zwei Tiere/Klassen), kurze Zellen. Fünf Klassen passen nicht in 3 Spalten: darum die Komponente `Steckbriefvergleich` (zwei Tiere wählbar) und als statisches Gegenstück (`nojs`) Tabellen je Klassenpaar.
+- Daten: `src/data/tiere.yaml`, ein Eintrag je Tier (id, name, klasse, Merkmale je Feld, Foto mit alt, author, licence, source). Blöcke lesen keine Datendatei: Die Komponente bekommt die benötigten Tiere und Zeilen als Props.
+
+**Muster je Kompetenz:**
+| Muster | Kompetenz | Form |
+|---|---|---|
+| Tier einer Klasse zuordnen | wirbeltierklassen | `matching` Beschreibung (nicht Name) ↔ Klasse; `multiple-choice` „Welche gehören zur Klasse …?“ mit Grenzfällen |
+| Fall deuten | alle | neue Beobachtung (Wal-Skelett, Fledermaus-Flügel, Haut des Frosches) und Aussage ableiten |
+| Aussage prüfen | wirbeltierklassen, fortpflanzung | `single-choice` „Welche Aussage ist falsch?“, jede Option mit `info` |
+| Bau → Funktion | angepasstheit-* | Abbildung (Foto, Schädel, Flosse) als `material`; Frage in beide Richtungen |
+| Kurve lesen | ueberwinterung | Komponente Körpertemperaturkurve; Übung: Kurve einem Tier zuordnen |
+| Auswahl über Generationen | zuechtung | Komponente `Zuechtungsspiel`; Übung: Vorhersage begründen |
+| Fall und Urteil | nutztierhaltung | Fakten-Tabelle zu Haltungsformen, Fall, Fakt oder Wertung, Gründe; keine „richtige“ Haltung, geprüft werden die Gründe |
+
+**Seiten und Übungsplan (mindestens die Hälfte Anwenden/Deuten; lieber vier gute als sechs schwache):**
+1. `wirbeltiere/steckbrief`: Szene: Klasse 6b legt eine Steckbriefmappe an. Einstieg: Hund, Forelle, Frosch, Eidechse, Amsel als Karten ausfüllen (Beobachtung: Haut, Atmung, Lebensraum). Erklärung: Wirbelsäule als Stütze und Schutz des Rückenmarks, Wirbeltier gegen wirbellos in zwei Sätzen. 4 Übungen.
+2. `wirbeltiere/klassen`: je Klasse Bau → Grund → Aufgabe: Fische (Schuppen mit Schleim, Kiemen), Amphibien (dünne feuchte Haut atmet mit, Kiemen der Larve, Lunge), Reptilien (Hornschuppen gegen Austrocknen, Lunge), Vögel (Federn, gleichwarm), Säugetiere (Fell, säugen, gleichwarm); wechselwarm gegen gleichwarm. Tabelle, Steckbriefvergleich, Grenzfälle Wal, Fledermaus, Pinguin, Blindschleiche. 6 Übungen.
+3. `wirbeltiere/fortpflanzung`: Laich, Ei mit Schale, lebend; äußere und innere Befruchtung; Metamorphose des Frosches; Brutpflege; Nesthocker, Nestflüchter. Grund: viele ungeschützte Eier gegen wenige geschützte Junge. 5 Übungen.
+4. `angepasst/`: Recap `biologie/skelett`; `fortbewegung` (Stromlinie, Flosse, hohle Knochen, Feder, Flügel, Beine unter dem Körper); `ernaehrung` (Fangzähne, Reißzahn, Mahlzähne, Darmlänge); `winter` (Kältestarre, Winterschlaf, Winterruhe, Vogelzug, Kurve). Je 4-5 Übungen.
+5. `haustiere/zuechtung` (Wolf → Hund, Wildschwein → Hausschwein, Auslese über Generationen, Zuchtziele und Nachteile, Zähmung ≠ Züchtung, Spiel; 5 Übungen) und `haustiere/nutztierhaltung` (Fakten aus Primärquelle, Fall, eigenes Urteil mit Gründen; 4 Übungen).
+
+**Komponenten (je ≤ 20 kB gzip, Test, `nojs`; kein Block kann das zeigen oder prüfen, `prefer-built-in-block`):**
+- `Steckbriefvergleich`: zwei Tiere wählbar, Zeilen = Merkmale; statisch: Tabellen je Paar.
+- `Koerpertemperaturkurve`: Körpertemperatur über das Jahr für Eidechse, Igel, Eichhörnchen, Amsel neben der Außentemperatur; statisch: Beschreibung.
+- `Zuechtungsspiel`: Elterntiere wählen, fünf Generationen, Wirkung sichtbar; statisch: Beschreibung der Generationen.
+- (guess) `Mappenstand` als Rückblick „Mappe: n von 8 Tieren“ nach dem Muster Lebenskreis aus biologie-pflanzen (Herkunft im Dateikopf).
+
+**Bilder:** iNaturalist-Fotos und Kandidatenliste in den Notes; Nachweis in `src/images/` (Quelle, `author`, `licence` SPDX, Bearbeitung). Selbst zeichnen (Fable, nur wenn nichts Freies passt, nach Commons-Prüfung): Skelettvergleich Fisch/Vogel/Säugetier, Querschnitt hohler Knochen, Entwicklung des Frosches. Schädel Hund/Rind und Vogelknochen: erst Commons und Smithsonian 3D (CC0), 3D nur mit freiem Modell, sonst 2D. Kein Text im SVG.
+
+**Prüfen:** Tabelle Teil | Bau | Funktion | Grund | Stelle | Übung in `.vibe/research/struktur-funktion.md`, von der Musterseite an. Prüfer Lernende (`page.md`) und Fachprüfer (`subject.md`) früh über die Musterseite, am Ende über die App. Übungen per Skript durchprobieren; richtige Option nicht die längste, nicht an Platz 1.
+
+**Ein späterer Agent ergänzt ein Kapitel** über den Inhaltsleitfaden `.agents/skills/app-content/SKILL.md` (entsteht in Code), `src/data/tiere.yaml` und neue Zeilen im Steckbriefvergleich.
+
+**Engagement je Seite (Eröffnung · Wechsel · Belohnung · Geschichte):**
+- `steckbrief`: Aufgabe: eine Tierkarte (Forelle) mit Foto selbst ausfüllen, bevor erklärt wird · Sehen → Lesen → Karte vergleichen → Üben · die Mappe hat fünf Karten · Frau Berg gibt der Klasse 6b die Mappe, Jona fragt, ob Forelle und Frosch in dasselbe Fach gehören.
+- `klassen`: Aufgabe: zwei Karten nebeneinander im Steckbriefvergleich, was ist gleich? · Vergleichen → Erklären → Grenzfälle → Üben · Mappe nach Klassen sortiert, jede Klasse ein Fach · Selin findet einen Wal im Buch und will ihn zu den Fischen legen.
+- `fortpflanzung`: Aufgabe: Laichfoto und Eifoto vergleichen, wie viele Junge braucht eine Art? · Sehen → Rechnen mit Eizahlen → Deuten · neue Zeile „Fortpflanzung“ in der Tabelle · Mia sieht Kaulquappen im Teich und fragt, ob das Fische sind.
+- `fortbewegung`, `ernaehrung`, `winter`: Aufgabe: ein Foto/Schädel/Kurve zuerst beobachten · Beobachten → Bau-Grund-Aufgabe → Anwenden an neuem Tier · neue Zeilen (Fortbewegung, Nahrung, Winter) in der Tabelle · Jona findet im Winter einen Igel im Laub, Mia fragt, warum die Eidechse fehlt.
+- `zuechtung`: Aufgabe: im Spiel eine Auswahl über Generationen treffen, bevor erklärt wird · Spielen → Lesen → Üben · Hund und Hausschwein kommen als Tierkarten in die Mappe · Frau Berg zeigt Wolf und Pudel.
+- `nutztierhaltung`: Aufgabe: ein Fall aus der Eierpackung (Code auf dem Ei) · Lesen → Fakten sortieren → eigenes Urteil · Mappe schließt mit Urteil der Klasse · Selin soll für ein Frühstück Eier einkaufen.
 
 ## Code
 
@@ -202,12 +242,21 @@ page, which a link. -->
       skill `lernapps-explainer` names for this app's content.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Musterseite wirbeltiere/klassen komplett: lernapps create, Lizenzdateien, Inhaltsleitfaden, src/data/tiere.yaml, Komponente Steckbriefvergleich mit nojs, Fotos von iNaturalist mit Nachweis, Struktur-Funktion-Tabelle, 6 Übungen; als Lernender und Fachprüfer geprüft (360 und 1280 px)
+<!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite wirbeltiere/steckbrief: Szene, Tierkarten ausfüllen, Wirbelsäule, 4 Übungen
+- [ ] Seite wirbeltiere/fortpflanzung: Laich bis lebend geboren, Metamorphose, Nesthocker und Nestflüchter, 5 Übungen
+- [ ] Kapitel angepasst: Recap skelett und Seite fortbewegung (Stromlinie, hohle Knochen, Beine; 2D oder 3D nach freiem Modell)
+- [ ] Seite angepasst/ernaehrung: Gebiss und Darm von Raubtier und Pflanzenfresser, Schädelfotos, 4 Übungen
+- [ ] Seite angepasst/winter: Kältestarre, Winterschlaf, Winterruhe, Vogelzug, Komponente Koerpertemperaturkurve
+- [ ] Seite haustiere/zuechtung: Wolf und Hund, Wildschwein und Hausschwein, Komponente Zuechtungsspiel
+- [ ] Seite haustiere/nutztierhaltung: Haltungsformen aus Primärquelle, Fall und Urteil
+- [ ] Chapter-Dateien, Selbsteinschätzungen, Medienübersicht, Glossar, lernapps check ohne Fehler, Prüfer über die ganze App, Vorschau-PR nach main
+<!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
