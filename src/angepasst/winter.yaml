@@ -1,0 +1,197 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Wie Tiere den Winter überstehen
+description: "Erklären, wie wechselwarme und gleichwarme Tiere mit Kältestarre, Winterschlaf, Winterruhe oder Vogelzug den Winter überstehen."
+competencies: [ueberwinterung]
+scope: "Diese Seite erklärt, wie Tiere den Winter überstehen: Kältestarre (Winterstarre) bei wechselwarmen Tieren, Winterschlaf und Winterruhe bei gleichwarmen Säugetieren, Vogelzug und bleibende Vögel. Die Kurvenwerte sind vereinfachte Beispielwerte (Modell). Nicht hier: wie die Angepasstheit entstanden ist (Evolution), Verhalten und Kommunikation, andere Tiergruppen."
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Draußen liegt Schnee. Mia fragt: „Wo sind die Frösche und die Eidechsen jetzt? Und warum sehe ich keinen Igel?“ Frau
+          Berg zeigt auf die Mappe: „Im Winter ist es kalt, und es gibt wenig Futter. Jedes Tier hat dafür einen Weg gefunden.“
+      - type: note
+        title: Nach dieser Seite kannst du
+        blocks:
+          - type: text
+            text: |
+              erklären, wie **wechselwarme** und **gleichwarme** Tiere den Winter überstehen: mit **Winterstarre**, **Winterschlaf**,
+              **Winterruhe** oder **Vogelzug**.
+  - type: section
+    id: einstieg
+    title: Erst die Kurven ansehen
+    blocks:
+      - type: vue-component
+        component: Koerpertemperaturkurve
+        props:
+          tiere:
+            - name: Grasfrosch
+              werte: [4, 4, 6, 9, 13, 16, 18, 18, 14, 10, 6, 4]
+            - name: Igel
+              werte: [5, 5, 5, 35, 35, 35, 35, 35, 35, 35, 5, 5]
+            - name: Eichhörnchen
+              werte: [34, 34, 38, 38, 38, 38, 38, 38, 38, 38, 38, 34]
+            - name: Amsel
+              werte: [41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41, 41]
+          aussen: [1, 2, 5, 9, 14, 17, 19, 19, 15, 10, 5, 2]
+          monate: [J, F, M, A, M, J, J, A, S, O, N, D]
+          wahlTitel: Tier wählen
+          aussenName: Lufttemperatur
+          tierName: Körpertemperatur
+          einheit: "°C"
+          start: 0
+        nojs: |
+          Eine Kurve zeigt die Körpertemperatur von vier Tieren im Lauf des Jahres neben der Lufttemperatur. Vereinfachte
+          Beispielwerte. Die Lufttemperatur steigt von 1 °C im Januar auf 19 °C im Juli und sinkt auf 2 °C im Dezember. Der
+          Grasfrosch folgt der Luft von 4 °C im Winter auf 18 °C im Sommer. Der Igel hat im Sommer 35 °C und von November bis
+          März nur 5 °C. Das Eichhörnchen hat im Sommer 38 °C und im Dezember bis Februar 34 °C. Die Amsel hat das ganze Jahr
+          41 °C.
+      - type: text
+        text: |
+          Wähle nacheinander jedes Tier. Die Zahlen sind vereinfachte Beispielwerte. Welches Tier folgt der Lufttemperatur?
+          Welches Tier fällt im Winter stark ab, welches kaum, und welches gar nicht?
+  - type: section
+    id: erklaerung
+    title: Im Winter spart ein Tier Energie, zieht weg oder erstarrt
+    blocks:
+      - type: text
+        text: |
+          Im Winter ist es kalt, und es gibt wenig Futter. Ein Tier kann sich auf vier Wegen helfen. Welchen es nimmt, hängt
+          davon ab, ob es **wechselwarm** oder **gleichwarm** ist. Wechselwarm heißt: Die Körpertemperatur folgt der Umgebung.
+          Gleichwarm heißt: Der Körper hält sie selbst fast gleich.
+      - type: table
+        caption: Vier Wege durch den Winter
+        header: ["Weg", "Was geschieht und warum"]
+        rowHeaders: true
+        rows:
+          - [
+              "Winterstarre (wechselwarm)",
+              "Frösche, Eidechsen und Schlangen verkriechen sich unter Laub, in Erdlöchern oder auf dem Teichgrund. Weil sie wechselwarm sind, sinkt ihre Körpertemperatur auf die der Umgebung. Dann bewegen sie sich nicht mehr, Herz und Atmung sind sehr langsam, und das Tier verbraucht kaum Energie. Es lässt sich nicht wecken. Das Versteck muss frostfrei sein.",
+            ]
+          - [
+              "Winterschlaf (gleichwarm)",
+              "Igel, Siebenschläfer, Murmeltiere und Fledermäuse fressen sich im Herbst einen Fettvorrat an. Im Winter sinkt die Körpertemperatur stark, Herzschlag und Atmung werden sehr langsam. Weil der Körper so wenig Wärme erzeugt, reicht das Fett bis zum Frühling. Zwischendurch wachen die Tiere kurz auf.",
+            ]
+          - [
+              "Winterruhe (gleichwarm)",
+              "Bären und Eichhörnchen schlafen viel, doch ihre Körpertemperatur sinkt nur wenig. Sie wachen oft auf. Weil sie dann Hunger haben, fressen Eichhörnchen von ihren Vorräten an Nüssen und Früchten.",
+            ]
+          - [
+              "Vogelzug (gleichwarm)",
+              "Viele Vögel fliegen im Herbst in wärmere Gegenden. Weil sie zum Beispiel Insekten fressen, die im Winter fehlen, finden sie hier kein Futter. Vögel, die Samen und Körner fressen, bleiben oft da. Sie plustern ihr Gefieder auf: Die Luft zwischen den Federn wärmt wie eine Daunenjacke.",
+            ]
+      - type: figure
+        image: images/igel.jpg
+        alt: Ein Igel mit braunen Stacheln läuft im Sommer durch Gras. Sein Körper ist rundlich.
+        caption: Ein Igel im Sommer. Im Herbst frisst er sich Fett an.
+        source: https://www.inaturalist.org/observations/121297251
+        author: Justin Cormack
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/eichhoernchen.jpg
+        alt: Ein rotbraunes Eichhörnchen sitzt aufrecht im Schnee und hält die Pfoten vor die Brust.
+        caption: Ein Eichhörnchen im Schnee. Es hält Winterruhe, kein Winterschlaf.
+        source: https://www.inaturalist.org/observations/154071987
+        author: Tatiana Strus
+        licence: CC-BY-4.0
+      - type: definition
+        term: Winterstarre
+        explanation: Bei wechselwarmen Tieren sinkt die Körpertemperatur auf die der Umgebung. Das Tier bewegt sich nicht und lässt sich nicht wecken.
+      - type: definition
+        term: Winterschlaf
+        explanation: Gleichwarme Säugetiere senken die Körpertemperatur stark und leben von einem Fettvorrat. Sie wachen manchmal kurz auf.
+      - type: definition
+        term: Winterruhe
+        explanation: Gleichwarme Säugetiere schlafen viel, aber die Körpertemperatur sinkt nur wenig. Sie wachen oft auf und fressen Vorräte.
+      - type: definition
+        term: Vogelzug
+        explanation: Viele Vögel fliegen im Herbst in wärmere Gegenden und im Frühjahr zurück.
+      - type: text
+        text: |
+          Der Vergleich mit einer Daunenjacke passt nur zur Federschicht: Der Vogel erzeugt Wärme in seinem Körper, die Jacke
+          nicht. Und „Schlaf“ ist beim Winterschlaf ein Zustand, in dem der Körper fast ausgeschaltet ist, nicht Schlaf wie bei uns.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Wechselwarme Tiere erstarren, gleichwarme sparen Energie (Winterschlaf, Winterruhe) oder ziehen weg (Vogelzug).
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: winter-weg
+        text: "Welcher Weg durch den Winter passt zu welcher Beobachtung? Verbinde."
+        pairs:
+          - left: "Die Körpertemperatur ist so niedrig wie die Umgebung, das Tier bewegt sich nicht und lässt sich nicht wecken."
+            right: Winterstarre
+          - left: "Die Körpertemperatur ist auf wenige Grad gesunken. Das Tier lebt von einem Fettvorrat und wacht nur kurz auf."
+            right: Winterschlaf
+          - left: "Das Tier schläft viel, doch seine Körpertemperatur sinkt kaum. Es wacht oft auf und frisst Vorräte."
+            right: Winterruhe
+          - left: "Im Herbst fliegen die Tiere in großen Gruppen nach Süden, weil es hier kein Futter mehr gibt."
+            right: Vogelzug
+        explanation: Die Körpertemperatur und das Aufwachen unterscheiden die Wege. Beim Vogelzug verlässt das Tier die Gegend.
+      - type: single-choice
+        id: drei-tiere-winter
+        text: "Frau Berg misst bei drei Tieren die Körpertemperatur. Welche Zuordnung passt?"
+        material:
+          - type: table
+            caption: Körpertemperatur im Sommer und im Winter
+            header: ["Tier", "Sommer", "Winter"]
+            rowHeaders: true
+            rows:
+              - ["A", "18 °C", "3 °C"]
+              - ["B", "35 °C", "5 °C"]
+              - ["C", "40 °C", "40 °C"]
+        options:
+          - text: "A hält Winterschlaf, B hält Winterruhe, C erstarrt in der Winterstarre."
+            correct: false
+            info: "Bei A folgt die Temperatur der Umgebung, das ist Winterstarre. Bei C sinkt sie nicht, das passt zu keinem Winterschlaf."
+          - text: "A erstarrt in Winterstarre, B hält Winterschlaf, C bleibt im Winter aktiv."
+            correct: true
+            info: "A ist wechselwarm und folgt der Umgebung. B ist gleichwarm, senkt aber im Winter stark ab. C hält 40 °C und braucht Futter oder zieht weg."
+          - text: "A bleibt aktiv, B erstarrt in Winterstarre, C hält Winterschlaf."
+            correct: false
+            info: "Ein Tier mit 3 °C Körpertemperatur ist nicht aktiv. Und C hält seine Temperatur, das ist kein Winterschlaf."
+        explanation: Folgt die Körpertemperatur der Umgebung, ist das Tier wechselwarm und erstarrt. Sinkt sie stark von einem hohen Sommerwert, ist es Winterschlaf. Bleibt sie gleich, ist das Tier aktiv.
+      - type: single-choice
+        id: igel-geweckt
+        text: "Im Dezember stört ein Gartenarbeiter einen schlafenden Igel, und der Igel wacht auf. Warum ist das für ihn gefährlich?"
+        options:
+          - text: "Beim Aufwachen kühlt er zu stark aus und stirbt sofort an der Kälte, die er nicht verträgt."
+            correct: false
+            info: "Beim Aufwachen wird der Körper wärmer, nicht kälter. Gefährlich ist der Energieverbrauch."
+          - text: "Igel dürfen nur im Frühling aufwachen, sonst verlieren sie später ihre Stacheln."
+            correct: false
+            info: "Igel wachen im Winter von selbst kurz auf. Die Stacheln gehen davon nicht verloren."
+          - text: "Beim Aufwachen heizt er den Körper auf und verbraucht viel Fett, das er noch braucht."
+            correct: true
+            info: "Aufwärmen kostet viel Energie. Im Winter findet der Igel kaum Futter, das Fett fehlt ihm dann im Frühling."
+        explanation: Ein Winterschläfer lebt von einem Fettvorrat. Aufwachen verbraucht ihn schnell.
+      - type: single-choice
+        id: schwalbe-spatz
+        text: "Die Schwalbe fliegt im Herbst nach Afrika, der Spatz bleibt in unserem Dorf. Beide sind gleichwarm. Warum ziehen sie unterschiedlich?"
+        options:
+          - text: "Die Schwalbe jagt Insekten im Flug, die im Winter fehlen, der Spatz findet Samen."
+            correct: true
+            info: "Wer im Winter kein Futter findet, muss ziehen. Der Spatz findet Samen und Körner und bleibt."
+          - text: "Der Spatz ist wechselwarm, darum kann er die Kälte besser aushalten als die Schwalbe."
+            correct: false
+            info: "Beide sind Vögel und gleichwarm. Wechselwarme Tiere erstarren im Winter, ein Spatz tut das nicht."
+          - text: "Die Schwalbe ist leichter als der Spatz und friert darum im Winter schneller."
+            correct: false
+            info: "Das Gewicht erklärt es nicht. Entscheidend ist, ob im Winter Futter da ist."
+        explanation: Das Futterangebot im Winter entscheidet. Vögel, die im Winter nichts zu fressen finden, ziehen weg.
+  - type: section
+    id: ausblick
+    title: Jona, Selin und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Mia trägt in die Mappe das letzte Feld ein: den Winter. Die Steckbriefe von Forelle, Frosch, Eidechse, Amsel und Hund
+          sind jetzt voll. Auf Frau Bergs Pult liegt ein Foto vom Wolf und ein Foto vom Hund. „Wie ist aus dem einen der andere
+          geworden?“, fragt sie. Das zeigt das nächste Kapitel.
