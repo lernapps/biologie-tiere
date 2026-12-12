@@ -72,7 +72,7 @@ Die Tabelle zeigt, was für die drei anderen Formen festgelegt ist.
 Haltungsformen von Legehennen:
 - Form | Stall und Auslauf
 - Bio (0) | Im Stall höchstens 6 Hennen je Quadratmeter und höchstens 3000 Tiere. Tagsüber Auslauf, mindestens 4 Quadratmeter je Huhn.
-- Freiland (1) | Im Stall 9 Hennen je Quadratmeter. Tagsüber Auslauf, mindestens 4 Quadratmeter je Huhn.
+- Freiland (1) | Im Stall 9 Hennen je Quadratmeter. Tagsüber Auslauf, etwa 4 Quadratmeter je Huhn (nach der Öko-Verordnung).
 - Boden (2) | Im Stall 9 Hennen je Quadratmeter, bis zu 6000 Tiere in einem Stall. Kein Auslauf, oft ein überdachter Scharrraum.
 
 Das sind Fakten. Sie lassen sich in Vorschriften nachlesen. Ob eine Haltung **tiergerecht** ist, fragt dagegen nach
@@ -99,6 +99,8 @@ sind möglich, wenn die Gründe stimmen.
 - Aufgabe `freiland-missverstanden` (unten)
 
 - Aufgabe `zwei-betriebe` (unten)
+
+- Aufgabe `stallflaeche` (unten)
 
 - Aufgabe `urteil-eier` (unten)
 
@@ -145,6 +147,17 @@ einordnen lassen, zeigt das Kapitel für die höheren Klassen.
 - Lösung: Betrieb B ist tiergerechter, weil die Hennen draußen scharren und picken können.
 - Erklärung: Ein begründetes Urteil nennt, welches Verhalten die Hühner zeigen können, und stützt sich auf einen Fakt.
 - Link: [../?via=tutor#zwei-betriebe](../?via=tutor#zwei-betriebe)
+
+### Aufgabe stallflaeche
+
+- Aufgabe: Ein Betrieb hält 4500 Legehennen in Bodenhaltung, mit neun Hennen je Quadratmeter Stallfläche. Wie viele Quadratmeter Stallfläche braucht er mindestens?
+- Antwortformat: eine Zahl eintippen (m²)
+- Lösung: 500 m²
+- Erklärung: 4500 Hennen geteilt durch 9 Hennen je Quadratmeter sind 500 Quadratmeter. Eine Zahl wie diese ist ein Fakt, ob sie genug Platz ist, ist eine Wertung.
+- Typische Fehler und was die App sagt:
+  - 40500: Du hast 4500 mal 9 gerechnet. Es dürfen höchstens 9 Hennen auf einen Quadratmeter, also musst du teilen.
+  - 750: 750 Quadratmeter wären es, wenn nur 6 Hennen je Quadratmeter erlaubt wären, wie bei Bio. Hier sind es 9.
+- Link: [../?via=tutor#stallflaeche](../?via=tutor#stallflaeche)
 
 ### Aufgabe urteil-eier
 

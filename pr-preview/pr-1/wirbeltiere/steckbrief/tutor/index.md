@@ -110,6 +110,8 @@ Bild: Das Gesicht eines Hundes mit hellbraunem Fell, dunkler Schnauze und braune
 
 - Aufgabe `viele-wirbel` (unten)
 
+- Aufgabe `wirbelsaeule-aufgabe` (unten)
+
 - Aufgabe `skelett-ohne-beine` (unten)
 
 - Aufgabe `klasse-bestimmen` (unten)
@@ -138,6 +140,14 @@ sich in manchen Feldern gleich, in anderen nicht. Wie ordnet man das? Das zeigt 
 - Lösung: Eine Wirbelkette lässt sich beugen, ein langer Knochen bliebe starr.
 - Erklärung: Viele Wirbel mit Knorpel dazwischen machen die Wirbelsäule beweglich und trotzdem stark.
 - Link: [../?via=tutor#viele-wirbel](../?via=tutor#viele-wirbel)
+
+### Aufgabe wirbelsaeule-aufgabe
+
+- Aufgabe: Verbinde jeden Bau der Wirbelsäule mit seiner Aufgabe. Eine Aufgabe passt zu keinem Bau.
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Viele einzelne Wirbel mit Knorpel dazwischen – Der Rücken lässt sich beugen und strecken.; Harter Knochen – Die Wirbelsäule stützt den Körper.; Ein Kanal aus den Löchern der Wirbel – Das Rückenmark liegt darin geschützt.
+- Erklärung: Zu jedem Bau gehört eine Aufgabe. Bewegung, Stütze und Schutz leisten verschiedene Teile der Wirbelsäule.
+- Link: [../?via=tutor#wirbelsaeule-aufgabe](../?via=tutor#wirbelsaeule-aufgabe)
 
 ### Aufgabe skelett-ohne-beine
 

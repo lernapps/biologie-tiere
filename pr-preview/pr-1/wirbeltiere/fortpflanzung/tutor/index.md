@@ -99,6 +99,8 @@ desto weniger Junge reichen.
 
 - Aufgabe `teich-fruehjahr` (unten)
 
+- Aufgabe `ei-an-land` (unten)
+
 - Aufgabe `fohlen` (unten)
 
 - Aufgabe `ueberlebende` (unten)
@@ -140,6 +142,18 @@ Vögel Flügel? Wie hängt der Körperbau mit dem Leben zusammen?
 - Lösung: Laich und Kaulquappen liegen ungeschützt im Wasser, viele werden gefressen.
 - Erklärung: Weil der Laich ungeschützt ist, geht ein großer Teil verloren. Darum sind es sehr viele Eier.
 - Link: [../?via=tutor#teich-fruehjahr](../?via=tutor#teich-fruehjahr)
+
+### Aufgabe ei-an-land
+
+- Aufgabe: Eine Eidechse legt ihre Eier in warmen Sand an Land. Ein Frosch muss seinen Laich ins Wasser legen. Warum?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Frösche haben keine Lunge, darum müssen ihre Eier im Wasser liegen. – Erwachsene Frösche haben eine Lunge. Der Grund liegt beim Ei: Es hat keine Schale.
+  - ✓ Die Schale schützt das Ei vor dem Austrocknen, Laich hat keine. – Eine Schale lässt das Junge sich an Land entwickeln. Laich ist weich und braucht Wasser.
+  - ✗ Im Sand ist es für jedes Ei zu kalt, im Wasser ist es immer warm. – Warmer Sand wärmt Eidechseneier sogar. Wasser kann im Frühjahr recht kalt sein.
+- Lösung: Die Schale schützt das Ei vor dem Austrocknen, Laich hat keine.
+- Erklärung: Die Schale des Eies ist eine Angepasstheit an das Leben an Land. Sie schützt vor dem Austrocknen.
+- Link: [../?via=tutor#ei-an-land](../?via=tutor#ei-an-land)
 
 ### Aufgabe fohlen
 

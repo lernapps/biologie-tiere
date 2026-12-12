@@ -71,7 +71,7 @@ heißen **Nutztiere**.
 
 Interaktiv: Sechs Tierkarten. Wolf, Wildschwein und Bankivahuhn sind Wildtiere ohne Rassen. Der Hund stammt vom Wolf ab, hat etwa 800 Rassen. Das Hausschwein stammt vom Wildschwein ab, hat etwa 20 bekannte Rassen. Das Haushuhn stammt vom Bankivahuhn ab und hat viele Rassen.
 
-Bild: Ein Wolf mit grauem Fell steht im Schnee und schaut den Betrachter an. Er hat lange Beine und spitze Ohren. Bildunterschrift: Ein Wolf. Von Wölfen stammen die Hunde ab.
+Bild: Ein Wolf mit graubraunem, dichtem Fell läuft im Schnee zwischen kahlen Büschen. Er hat spitze Ohren, eine lange Schnauze und einen buschigen Schwanz. Bildunterschrift: Ein Wolf. Von Wölfen stammen die Hunde ab.
 
 Bild: Ein Wildschwein steht in einer verschneiten Waldlichtung und blickt nach vorn. Sein Fell ist dunkelbraun und borstig, die Schnauze lang. Bildunterschrift: Ein Wildschwein. Von ihm stammt das Hausschwein ab.
 

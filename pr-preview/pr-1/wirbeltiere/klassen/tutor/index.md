@@ -83,11 +83,11 @@ Flossen im Wasser. Die Forschung unterscheidet dort mehrere Gruppen, zum Beispie
 
 Die fünf Klassen, ihr Bau und warum er passt:
 - Klasse | Bau, Grund und Aufgabe
-- Fische | Die Haut trägt glatte Schuppen und eine Schleimschicht. Weil das Wasser an Schleim und Schuppen gut vorbeigleitet, schwimmt der Fisch mit wenig Kraft. Er atmet mit Kiemen. Weil sie aus vielen feinen, durchbluteten Blättchen bestehen, ist ihre Fläche groß. Darum kann der Fisch viel Sauerstoff aus dem Wasser holen. Er ist wechselwarm.
+- Fische | Die Haut trägt glatte Schuppen und eine Schleimschicht. Weil das Wasser an Schleim und Schuppen gut vorbeigleitet, schwimmt der Fisch mit wenig Kraft. Er atmet mit Kiemen. Weil sie aus vielen feinen, durchbluteten Blättchen bestehen, ist ihre Fläche groß. Darum kann der Fisch viel Sauerstoff aus dem Wasser holen. Mit den Flossen steuert und treibt er sich an. Er ist wechselwarm.
 - Amphibien | Die Haut ist dünn, nackt und feucht. Weil sie so dünn ist, geht Sauerstoff durch sie ins Blut. Damit das klappt, muss sie feucht bleiben: Darum leben Amphibien in Wasser- oder Feuchtnähe. Die Larven atmen mit Kiemen, die erwachsenen Tiere mit Lunge und Haut. Sie sind wechselwarm.
 - Reptilien | Die Haut ist trocken und trägt harte Hornschuppen aus Horn, wie unsere Fingernägel. Weil sie kein Wasser durchlässt, trocknet das Tier nicht aus. Darum können Reptilien auch in heißen, trockenen Gegenden leben. Sie atmen mit Lunge und sind wechselwarm: Ein Sonnenbad wärmt sie auf. Die meisten legen Eier, bei der Eidechse mit weicher Schale, beim Krokodil mit harter. Wenige bringen lebende Junge zur Welt.
 - Vögel | Der Körper ist von Federn bedeckt. Weil zwischen den Federn Luft steckt, hält das Federkleid warm wie eine Daunenjacke, und es ist leicht. Vögel atmen mit Lunge und sind gleichwarm, etwa 40 bis 42 °C. Sie legen Eier mit harter Kalkschale und brüten sie aus.
-- Säugetiere | Die meisten haben ein Fell aus Haaren. Weil es Luft einschließt, hält es warm. Säugetiere atmen mit Lunge und sind gleichwarm. Die Jungen wachsen im Bauch der Mutter heran, werden lebend geboren und mit Milch gesäugt. Daher kommt der Name.
+- Säugetiere | Die meisten haben ein Fell aus Haaren. Weil es Luft einschließt, hält es warm. Säugetiere atmen mit Lunge und sind gleichwarm. Die Jungen wachsen im Bauch der Mutter heran, werden lebend geboren und mit Milch gesäugt. Weil Milch alle Nährstoffe enthält, brauchen die Jungen am Anfang nichts anderes. Daher kommt der Name.
 
 - **Kiemen**: Atmungsorgane im Wasser. Sie nehmen den Sauerstoff auf, der im Wasser gelöst ist.
 

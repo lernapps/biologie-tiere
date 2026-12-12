@@ -83,6 +83,8 @@ schwimmen oder Beine haben kann.
 
 - Aufgabe `meeresschildkroete` (unten)
 
+- Aufgabe `saeugetiere-zaehlen` (unten)
+
 ### Jona, Selin und der nächste Schritt
 
 Jona sortiert den Delfin zu den Säugetieren, den Pinguin zu den Vögeln, die Fledermaus zu den Säugetieren und die
@@ -135,3 +137,15 @@ der Hund bekommt lebende Junge?“ Das beantwortet die nächste Seite.
 - Lösung: Zu den Reptilien, denn sie hat Lunge, Hornplatten und ist wechselwarm.
 - Erklärung: Die Meeresschildkröte lebt im Wasser, aber Lunge, wechselwarm und Hornplatten zeigen: Sie ist ein Reptil.
 - Link: [../?via=tutor#meeresschildkroete](../?via=tutor#meeresschildkroete)
+
+### Aufgabe saeugetiere-zaehlen
+
+- Aufgabe: Wie viele der vier Tiere aus der Tabelle oben (Delfin, Fledermaus, Pinguin, Blindschleiche) sind Säugetiere?
+- Antwortformat: eine Zahl eintippen
+- Lösung: 2
+- Erklärung: Delfin und Fledermaus sind Säugetiere. Der Pinguin ist ein Vogel und die Blindschleiche ein Reptil.
+- Typische Fehler und was die App sagt:
+  - 4: Du hast alle vier gezählt. Der Pinguin ist ein Vogel, die Blindschleiche ein Reptil.
+  - 1: Es sind zwei. Delfin und Fledermaus haben beide Lunge, sind gleichwarm und säugen ihre Jungen.
+  - 3: Der Pinguin hat Federn und legt Eier. Er ist ein Vogel, kein Säugetier.
+- Link: [../?via=tutor#saeugetiere-zaehlen](../?via=tutor#saeugetiere-zaehlen)
