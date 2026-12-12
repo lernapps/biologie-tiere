@@ -63,7 +63,39 @@ So finden sie selbst die fünf Klassen der Wirbeltiere und sehen, wie Körperbau
 
 **Übungen:** Muster für Biologie: Zuordnen (`matching`), Klassifikation (`multiple-choice`), Beobachtung deuten (Abbildung als `material`), Aussage-Fehler finden (`single-choice`), Vorhersage begründen, Kurve ablesen. Details in „Content method“.
 
-**Quellen:** siehe Recherche-Checkpoint (Klexikon, BfN, BLE, Lehrbücher); Bilder: Commons, PhyloPic.
+**Seiten (Welle 1), Ordner = Kapitel, Voraussetzungen die die App nicht übt:**
+- `wirbeltiere/` (Kapitel 1): `steckbrief` (Wirbelsäule, Steckbrief anlegen, Körperbedeckung/Atmung/Körpertemperatur an fünf Arten; Baustein `wirbeltierklassen`, Teil 1) · `klassen` (fünf Klassen mit Bau und Grund, Tierkarten sortieren, Grenzfälle Wal, Fledermaus, Pinguin, Blindschleiche; `wirbeltierklassen`) · `fortpflanzung` (Laich, Ei, lebend; Befruchtung innen/außen, Metamorphose, Nesthocker/Nestflüchter; `fortpflanzung-wirbeltiere`). Keine fremde Voraussetzung.
+- `angepasst/` (Kapitel 2): Sammel-Wiederholung `recap: biologie/skelett` am Kapitelanfang · `fortbewegung` (`angepasstheit-fortbewegung`) · `ernaehrung` (`angepasstheit-ernaehrung`) · `winter` (`ueberwinterung`).
+- `haustiere/` (Kapitel 3): `zuechtung` (`zuechtung`, mit Züchtungsspiel) · `nutztierhaltung` (`nutztierhaltung`, Fall und Urteil; letzte Seite ohne Zuwachs an Fakten, sondern Bewertung).
+- Kapitel 4 `ohne-wirbelsaeule` (9-10) später.
+Die Karte kennt keine weitere Voraussetzung außerhalb der App (`skelett` ist die einzige, aus #410).
+
+**Quellen (geöffnet am 2026-12-12; Fakten übernommen, keine Sätze):**
+- Klexikon (CC BY-SA 4.0): Wirbeltiere, Fische, Amphibien (Lurche), Reptilien, Vögel, Säugetiere, Winterschlaf, Zucht, Schweine, Hühner, Zahn, Wolf. Bestätigt: Kiemen/Schuppen (Fische), Metamorphose, Laich, dünne nackte Haut (Amphibien), Hornschuppen, Eier mit weicher oder harter Schale (Reptilien), Federn, Schnabel ohne Zähne, Eier (Vögel), Säugen, Fell, gleichbleibende Temperatur, lebende Junge, Ausnahme Schnabeltier, Wale und Fledermäuse als Säugetiere. Winterschlaf: Igel, Siebenschläfer, Murmeltier, Fledermaus; Winterruhe: Bär, Eichhörnchen (frisst zwischendurch); Kältestarre bei wechselwarmen Tieren; Hausschwein stammt vom Wildschwein, Hund vom Wolf; Zucht wirkt erst über Generationen.
+- Klexikon-Eigenheit, die ich nicht übernehme: „Die meisten Fische fressen Algen und Wasserpflanzen“ (fachlich fraglich). Klexikon nennt „Fische“ keine einheitliche Gruppe (Knorpel- und Knochenfische): Die Seite sagt „Fische“ im Sinn der Schule und nennt diesen Hinweis in einem Satz (Fachprüfer fragen).
+- Eier-Kennzeichnung: Code 0 Bio, 1 Freiland, 2 Boden, 3 Kleingruppe (Käfig in D seit 2010 verboten, EU seit 2012). Quelle bisher Wikipedia (Eierkennzeichnung) und Suchergebnisse (Verbraucherzentrale, Landesämter). **Ungeprüft:** Zahlen zur Besatzdichte; ein Primärdokument (EU-Verordnung 589/2008, BMEL) ist noch zu öffnen, bevor Zahlen auf die Seite kommen. Ohne Zahlen geht es nicht für das Urteil; sonst bleibt es bei Auslauf ja/nein.
+- Karte: Lernlandkarte biologie.json.
+
+**Bilder-Recherche (Nachtrag 8: Commons/Wikipedia-API antworten mit 429; iNaturalist erreichbar).** Kandidaten, **noch nicht angesehen** (Fotos sehe ich vor dem Einbau selbst an), Fotos über iNaturalist-API mit Lizenzfilter cc0/cc-by/cc-by-sa, research grade, Dateien `inaturalist-open-data.s3.amazonaws.com/photos/<id>/large.jpg` (1024 px; die Regel verlangt 1200 px, `original` prüfen):
+| Seite | Motiv | Beobachtung (iNat) | Lizenz | Urheber |
+|---|---|---|---|---|
+| Steckbrief Klassen | Regenbogenforelle | 286654424 | CC BY | Mike Heine |
+| | Grasfrosch | 192716413 | CC0 | – |
+| | Zauneidechse | 22257593 | CC0 | – |
+| | Amsel | 311366441 | CC0 | – |
+| | Hauskatze | 9267017 | CC0 | – |
+| | Hund | 9194991 | CC BY-SA | Tony Rebelo |
+| | Kuh | 194750457 | CC0 | – |
+| | Huhn | 177951886 | CC0 | – |
+| Grenzfälle | Zwergfledermaus | 36085057 | CC0 | – |
+| | Blindschleiche | 258400460 | CC BY-SA | C. Oppermann |
+| | Kaiserpinguin | 199385241 | CC0 | – |
+| Winter | Igel | 206025859 | CC BY | Stephan Mende |
+| | Eichhörnchen | 111954567 | CC BY | carnifex |
+| | Kranich (Zug) | 116112439 | CC0 | – |
+| Züchtung | Wolf | 193157871 | CC BY | Henrique Pacheco |
+| | Wildschwein | 22481962 | CC BY | Cullen Hanks |
+Lücken (noch kein Kandidat): Laich und Kaulquappe (Commons Frogspawn_closeup.jpg, Klexikon-Artikel Amphibien, Lizenz noch zu prüfen); Gebiss/Schädel von Hund und Rind (Commons oder Smithsonian 3D); Federn und Vogelknochen (Schnitt, hohl); Haltungsformen (nur Hühner im Auslauf und im Stall, nichts Verstörendes; Commons); Hausschwein; Skelette von Fisch/Vogel/Säugetier im Vergleich; PhyloPic-Silhouetten (noch nicht abgefragt). Körpertemperatur-Kurve und Züchtungsspiel sind Komponenten (Eigenbau, kein Bild nötig). 3D: nur Vogelknochen hohl und Schädel, falls ein freies Modell (Smithsonian CC0) da ist; sonst 2D.
 
 
 ## Explore
@@ -92,13 +124,13 @@ So finden sie selbst die fünf Klassen der Wirbeltiere und sehen, wie Körperbau
 - [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
