@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Angepasst an das Leben
 summary: Du erkennst, wie der Körperbau von Tieren zu Fortbewegung, Nahrung und Winter passt.
-pages: [recap-skelett, fortbewegung]
+pages: [recap-skelett, fortbewegung, ernaehrung]
