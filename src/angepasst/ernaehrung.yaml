@@ -158,15 +158,15 @@ blocks:
         id: schneidezaehne-kuh
         text: "Selin sagt: Eine Kuh hat keine Schneidezähne, weil sie nur Gras kaut. Was stimmt daran nicht?"
         options:
-          - text: "Sie hat doch Schneidezähne, aber nur unten, oben drückt sie dagegen."
-            correct: true
-            info: "Die Schneidezähne unten und die harte Platte oben rupfen das Gras ab, wie eine Zange."
           - text: "Sie hat vorn Fangzähne wie ein Hund, die sie zum Rupfen nutzt."
             correct: false
             info: "Kühe haben keine Fangzähne. Rinder und Schafe haben vorn eine Lücke."
           - text: "Sie hat vorn gar keine Zähne, die Backenzähne reichen zum Fressen."
             correct: false
             info: "Gerupft wird vorn. Mit nur Backenzähnen könnte die Kuh das Gras nicht abbeißen."
+          - text: "Doch, aber nur unten, oben drückt sie dagegen."
+            correct: true
+            info: "Die Schneidezähne unten und die harte Platte oben rupfen das Gras ab, wie eine Zange."
         explanation: Vorn wird abgerupft, hinten wird gemahlen. Die Kuh hat nur unten Schneidezähne.
   - type: section
     id: ausblick

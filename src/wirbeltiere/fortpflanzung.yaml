@@ -117,7 +117,7 @@ blocks:
           - text: "Große Tiere haben nun einmal weniger Junge als kleine Tiere, das ist so üblich."
             correct: false
             info: "Die Größe erklärt es nicht. Ein Frosch ist klein und legt Tausende Eier, eine Maus ist klein und hat wenige Junge. Der Schutz der Jungen entscheidet."
-          - text: "Die Welpen wachsen geschützt im Bauch und werden gesäugt, darum überleben fast alle."
+          - text: "Die Welpen wachsen geschützt im Bauch und werden gesäugt, so überleben fast alle."
             correct: true
             info: "Der Schutz im Körper und die Milch machen es wahrscheinlich, dass fast alle Junge überleben. Darum reichen wenige."
           - text: "Hunde kümmern sich kaum um die Welpen, darum brauchen sie nur wenige von ihnen."
@@ -145,7 +145,7 @@ blocks:
           - text: "Ein Nesthocker, denn es wird von der Mutter gesäugt und gewärmt."
             correct: false
             info: "Gesäugt werden alle Säugetierjungen, auch Nestflüchter. Entscheidend ist, wie weit das Junge entwickelt ist."
-          - text: "Ein Nestflüchter, denn es kann kurz nach der Geburt sehen und laufen."
+          - text: "Ein Nestflüchter, denn es sieht und läuft kurz nach der Geburt."
             correct: true
             info: "Nestflüchter sind bei der Geburt schon weit entwickelt. So kann das Fohlen vor Feinden fliehen."
           - text: "Ein Nesthocker, denn es kommt lebend zur Welt wie ein Hundewelpe."

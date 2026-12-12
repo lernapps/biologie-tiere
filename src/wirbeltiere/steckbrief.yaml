@@ -126,7 +126,7 @@ blocks:
           - text: "Viele kleine Knochen wiegen weniger, darum kann das Tier schneller laufen."
             correct: false
             info: "Es geht nicht um das Gewicht. Auch eine Kette aus vielen Wirbeln ist schwer genug. Der Grund ist die Beweglichkeit."
-          - text: "Eine Kette aus Wirbeln lässt sich beugen, ein langer Knochen bliebe starr."
+          - text: "Eine Wirbelkette lässt sich beugen, ein langer Knochen bliebe starr."
             correct: true
             info: "Zwischen den Wirbeln sitzt Knorpel. So kann sich das Tier nach vorn, hinten und zur Seite biegen."
           - text: "Ein langer Knochen würde sofort brechen, viele kleine Knochen brechen nie."

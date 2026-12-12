@@ -151,7 +151,7 @@ blocks:
           - text: "A hält Winterschlaf, B hält Winterruhe, C erstarrt in der Winterstarre."
             correct: false
             info: "Bei A folgt die Temperatur der Umgebung, das ist Winterstarre. Bei C sinkt sie nicht, das passt zu keinem Winterschlaf."
-          - text: "A erstarrt in Winterstarre, B hält Winterschlaf, C bleibt im Winter aktiv."
+          - text: "A erstarrt, B hält Winterschlaf, C bleibt im Winter aktiv."
             correct: true
             info: "A ist wechselwarm und folgt der Umgebung. B ist gleichwarm, senkt aber im Winter stark ab. C hält 40 °C und braucht Futter oder zieht weg."
           - text: "A bleibt aktiv, B erstarrt in Winterstarre, C hält Winterschlaf."

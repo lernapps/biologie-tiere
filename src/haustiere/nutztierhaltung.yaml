@@ -105,12 +105,12 @@ blocks:
         id: freiland-missverstanden
         text: "Selin sagt: Bei Freilandeiern leben die Hühner den ganzen Tag draußen in der Natur, so wie wilde Hühner. Was stimmt daran nicht?"
         options:
-          - text: "Freiland heißt nur: tagsüber dürfen die Hennen nach draußen. Der Auslauf ist begrenzt."
-            correct: true
-            info: "Es sind mindestens vier Quadratmeter Auslauf je Huhn, tagsüber. Eine freie Natur wie bei wilden Hühnern ist das nicht."
           - text: "Hühner dürfen nie nach draußen, nur Bio-Hühner dürfen das und können dort scharren."
             correct: false
             info: "Freilandhennen haben Auslauf. Bio-Hennen auch, bei ihnen sind es weniger Tiere im Stall."
+          - text: "Freiland heißt: tagsüber dürfen die Hennen raus, der Auslauf ist begrenzt."
+            correct: true
+            info: "Es sind mindestens vier Quadratmeter Auslauf je Huhn, tagsüber. Eine freie Natur wie bei wilden Hühnern ist das nicht."
           - text: "Freilandhennen haben mehr Platz im Stall als Bio-Hennen, darum ist Freiland besser."
             correct: false
             info: "Im Stall sind bei Freiland neun Hennen je Quadratmeter erlaubt, bei Bio nur sechs."

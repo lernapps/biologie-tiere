@@ -141,7 +141,7 @@ blocks:
           - text: "Hohle Knochen, die ihn im Wasser tragen und leicht machen können."
             correct: false
             info: "Hohle Knochen machen einen Vogel für die Luft leicht. Zum Schwimmen brauchen Pinguine Antrieb, nicht Leichtigkeit."
-          - text: "Seine Flügel sind flossenartig, dazu helfen Schwimmhäute an den Füßen."
+          - text: "Seine Flügel sind flossenartig, Schwimmhäute helfen mit."
             correct: true
             info: "Der Pinguin paddelt mit den flossenartigen Flügeln durchs Wasser. So ist der Vogelflügel zum Schwimmen angepasst."
           - text: "Seine Federn sind lang und schwer, das hält ihn unter Wasser fest."
