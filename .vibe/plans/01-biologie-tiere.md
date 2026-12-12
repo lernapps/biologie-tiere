@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: explore
+phase: plan
 prePushFailures: 0
 failedChecks: {}
 ---
@@ -132,9 +132,10 @@ Lücken (noch kein Kandidat): Laich und Kaulquappe (Commons Frogspawn_closeup.jp
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Orchestrator: Ja, weiter so. Steckbriefvergleich als Komponente mit statischem Gegenstück ohne JavaScript; Klasse 6b als Figuren; 3D nur mit freiem Modell (Smithsonian 3D, Sketchfab CC0/CC BY/CC BY-SA), sonst 2D. Fische im Schulsinn mit einem Satz Hinweis, Fachprüfer bestätigt. Nutztierhaltung: Fakten aus Primärquelle, Fall mit eigenem begründetem Urteil, keine Wertung durch die App, keine Bilder von Schlachtung, kranken oder toten Tieren.
 
 ### Answers
 
