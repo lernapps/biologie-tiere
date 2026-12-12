@@ -1,0 +1,322 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die fünf Klassen im Vergleich
+description: "Fische, Amphibien, Reptilien, Vögel und Säugetiere an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung unterscheiden und Tiere einer Klasse zuordnen."
+competencies: [wirbeltierklassen]
+scope: "Diese Seite erklärt die fünf Klassen der Wirbeltiere an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung (nur grob: Laich, Ei mit Schale, lebend geboren) und das Zuordnen von Tieren zu einer Klasse, auch von Grenzfällen wie Delfin, Fledermaus, Pinguin und Blindschleiche. Nicht hier: Fortpflanzung und Entwicklung im Einzelnen (Metamorphose, Nesthocker, Nestflüchter), Angepasstheit an Fortbewegung, Nahrung und Winter, Wirbellose."
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Frau Berg hat fünf Tierkarten für die Steckbriefmappe der Klasse 6b mitgebracht: Forelle, Grasfrosch, Zauneidechse,
+          Amsel und Hund. Jona legt Forelle und Frosch nebeneinander. „Beide leben im Wasser, die gehören in ein Fach“, sagt er.
+          Selin schüttelt den Kopf. Wer hat recht? Woran erkennt man, welche Tiere zusammengehören?
+      - type: note
+        title: Nach dieser Seite kannst du
+        blocks:
+          - type: text
+            text: |
+              die fünf **Klassen der Wirbeltiere** an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung unterscheiden
+              und ein Tier einer Klasse zuordnen, auch wenn es täuscht.
+  - type: section
+    id: einstieg
+    title: Erst vergleichen
+    blocks:
+      - type: text
+        text: |
+          Wirbeltiere haben eine **Wirbelsäule** im Rücken: Sie stützt den Körper und schützt das Rückenmark. Alle fünf Tiere
+          der Mappe sind Wirbeltiere. Auf jeder Karte steht, wie das Tier lebt. Zwei Wörter brauchst du für die Körpertemperatur.
+      - type: definition
+        term: wechselwarm
+        explanation: Die Körpertemperatur ist so hoch wie die Temperatur der Umgebung. Wird es kalt, wird das Tier kalt.
+      - type: definition
+        term: gleichwarm
+        explanation: Der Körper hält seine Temperatur selbst fast immer gleich, bei Kälte und bei Wärme.
+      - type: vue-component
+        component: Steckbriefvergleich
+        props:
+          tiere:
+            - name: Forelle
+              werte: ["Süßwasser", "Schuppen", "Kiemen", "wechselwarm", "Laich im Wasser"]
+            - name: Grasfrosch
+              werte:
+                [
+                  "Wasser und Land",
+                  "nackte, feuchte Haut",
+                  "Kiemen, später Lunge und Haut",
+                  "wechselwarm",
+                  "Laich im Wasser",
+                ]
+            - name: Zauneidechse
+              werte: ["Land", "Hornschuppen", "Lunge", "wechselwarm", "Eier mit weicher Schale"]
+            - name: Amsel
+              werte: ["Land und Luft", "Federn", "Lunge", "gleichwarm", "Eier mit Kalkschale"]
+            - name: Hund
+              werte: ["Land", "Fell", "Lunge", "gleichwarm", "lebende Junge"]
+          merkmale: ["Lebensraum", "Körperbedeckung", "Atmung", "Körpertemperatur", "Fortpflanzung"]
+          merkmalTitel: Feld
+          linksTitel: Tier links
+          rechtsTitel: Tier rechts
+          gleichWort: gleich
+          gleichSatz: "Gleich bei beiden:"
+          verschiedenSatz: "Verschieden:"
+          startLinks: 0
+          startRechts: 1
+        nojs: |
+          Fünf Tierkarten mit fünf Feldern. Forelle: Lebensraum Süßwasser, Körperbedeckung Schuppen, Atmung Kiemen,
+          Körpertemperatur wechselwarm, Fortpflanzung Laich im Wasser. Grasfrosch: Wasser und Land, nackte feuchte Haut,
+          Kiemen und später Lunge und Haut, wechselwarm, Laich im Wasser. Zauneidechse: Land, Hornschuppen, Lunge, wechselwarm,
+          Eier mit weicher Schale. Amsel: Land und Luft, Federn, Lunge, gleichwarm, Eier mit Kalkschale. Hund: Land, Fell,
+          Lunge, gleichwarm, lebende Junge.
+      - type: text
+        text: |
+          Wähle zwei Tiere und sieh dir an, in welchen Feldern sie gleich sind und in welchen nicht. Probiere mehrere Paare aus.
+          Welche Tiere sind sich am ähnlichsten? Welche Felder verraten, wer zusammengehört?
+  - type: section
+    id: erklaerung
+    title: Jede Klasse hat einen Bau, der zu ihrem Leben passt
+    blocks:
+      - type: text
+        text: |
+          Wirbeltiere teilt man in fünf **Klassen** ein. Tiere einer Klasse stimmen in wichtigen Merkmalen überein. Dieser Bau hat
+          einen Grund: Er löst ein Problem des Lebensraums. So lässt sich lesen, warum die Tiere so gebaut sind.
+      - type: table
+        caption: Die fünf Klassen, ihr Bau und warum er passt
+        header: ["Klasse", "Bau, Grund und Aufgabe"]
+        rowHeaders: true
+        rows:
+          - [
+              "Fische",
+              "Die Haut trägt glatte Schuppen und eine Schleimschicht. Weil das Wasser an Schleim und Schuppen gut vorbeigleitet, schwimmt der Fisch mit wenig Kraft. Er atmet mit Kiemen. Weil sie aus vielen feinen, durchbluteten Blättchen bestehen, ist ihre Fläche groß. Darum kann der Fisch viel Sauerstoff aus dem Wasser holen. Er ist wechselwarm.",
+            ]
+          - [
+              "Amphibien",
+              "Die Haut ist dünn, nackt und feucht. Weil sie so dünn ist, geht Sauerstoff durch sie ins Blut. Damit das klappt, muss sie feucht bleiben: Darum leben Amphibien in Wasser- oder Feuchtnähe. Die Larven atmen mit Kiemen, die erwachsenen Tiere mit Lunge und Haut. Sie sind wechselwarm.",
+            ]
+          - [
+              "Reptilien",
+              "Die Haut ist trocken und trägt harte Hornschuppen. Weil sie kein Wasser durchlässt, trocknet das Tier nicht aus. Darum können Reptilien auch in heißen, trockenen Gegenden leben. Sie atmen mit Lunge und sind wechselwarm: Ein Sonnenbad wärmt sie auf.",
+            ]
+          - [
+              "Vögel",
+              "Der Körper ist von Federn bedeckt. Weil zwischen den Federn Luft steckt, hält das Federkleid warm, und es ist leicht. Vögel atmen mit Lunge und sind gleichwarm, etwa 40 °C. Sie legen Eier mit harter Kalkschale und brüten sie aus.",
+            ]
+          - [
+              "Säugetiere",
+              "Die meisten haben ein Fell aus Haaren. Weil es Luft einschließt, hält es warm. Säugetiere atmen mit Lunge und sind gleichwarm. Die Jungen wachsen im Bauch der Mutter heran, werden lebend geboren und mit Milch gesäugt. Daher kommt der Name.",
+            ]
+      - type: definition
+        term: Kiemen
+        explanation: Atmungsorgane im Wasser. Sie nehmen den Sauerstoff auf, der im Wasser gelöst ist.
+      - type: definition
+        term: Lunge
+        explanation: Atmungsorgan für die Luft. Sie nimmt den Sauerstoff aus der Luft auf, die das Tier einatmet.
+      - type: text
+        text: |
+          Gleichwarm sein hat einen Preis: Der Körper verbraucht ständig Energie, um warm zu bleiben, darum brauchen Vögel
+          und Säugetiere viel Nahrung. Dafür sind sie auch bei Kälte beweglich. Wechselwarme Tiere sparen Energie, sind aber
+          bei Kälte träge. Der Vergleich mit einer Daunenjacke passt nur zur Federschicht: Die Jacke erzeugt keine Wärme, der
+          Vogel erzeugt sie in seinem Körper.
+      - type: example
+        title: Die fertige Tierkarte der Forelle
+        blocks:
+          - type: figure
+            image: images/forelle.jpg
+            alt: "Eine Regenbogenforelle von der Seite vor weißem Hintergrund: ein schlanker, vorn und hinten spitz zulaufender Körper mit kleinen dunklen Punkten und einem rötlichen Streifen, am Rücken eine Flosse, hinten eine große Schwanzflosse."
+            caption: Auf dem Foto sieht man den schlanken Körper und die Flossen.
+            source: https://commons.wikimedia.org/wiki/File:Regenbogenforelle_(Oncorhynchus_mykiss)_Seitenansicht.jpg
+            author: Sam Stukel, US Fish and Wildlife Service (USFWS Mountain-Prairie)
+            licence: gemeinfrei
+          - type: text
+            text: |
+              **Regenbogenforelle**
+
+              - **Klasse:** Fische
+              - **Lebensraum:** Süßwasser
+              - **Körperbedeckung:** Schuppen
+              - **Atmung:** Kiemen
+              - **Körpertemperatur:** wechselwarm
+              - **Fortpflanzung:** Laich im Wasser
+  - type: section
+    id: grenzfaelle
+    title: Tiere, die täuschen
+    blocks:
+      - type: text
+        text: |
+          Manche Tiere sehen aus wie Mitglieder einer anderen Klasse. Entscheidend ist nicht das Aussehen oder der Lebensraum,
+          sondern der Bau: Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung.
+      - type: figure
+        image: images/delfin.jpg
+        alt: Ein Delfin springt aus dem Wasser. Sein glatter, grauer Körper ist stromlinienförmig, er hat eine Rückenflosse und Brustflossen.
+        caption: Ein Delfin im Sprung. Er lebt im Wasser und hat Flossen.
+        source: https://www.inaturalist.org/observations/32444678
+        author: Dean Hester
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/blindschleiche.jpg
+        alt: Eine Blindschleiche liegt auf einem Ast. Ihr Körper ist lang, glatt und ohne Beine, der Kopf ist rund.
+        caption: Eine Blindschleiche. Sie hat keine Beine.
+        source: https://www.inaturalist.org/observations/216789001
+        author: Kieran Roy Powell
+        licence: CC-BY-4.0
+      - type: table
+        caption: Vier Tiere, die täuschen
+        header: ["Tier", "Wirkt wie, ist aber"]
+        rowHeaders: true
+        rows:
+          - [
+              "Delfin",
+              "Er wirkt wie ein Fisch, ist aber ein Säugetier: Er atmet Luft mit der Lunge, ist gleichwarm und säugt sein Junges. Seine Haut ist glatt, ohne Fell. Weil er Luft braucht, taucht er zum Atmen auf.",
+            ]
+          - [
+              "Fledermaus",
+              "Sie wirkt wie ein Vogel, ist aber ein Säugetier: Sie hat Fell, ist gleichwarm und bringt lebende Junge zur Welt. Ihre Flügel sind Haut zwischen den Fingern, keine Federn.",
+            ]
+          - [
+              "Pinguin",
+              "Er wirkt wie ein Fisch im Wasser, ist aber ein Vogel: Er hat Federn, atmet mit Lunge und legt Eier mit Schale. Er kann nicht fliegen, sondern schwimmt.",
+            ]
+          - [
+              "Blindschleiche",
+              "Sie wirkt wie eine Schlange oder ein Wurm, ist aber ein Reptil: Sie hat trockene Hornschuppen, atmet mit Lunge und ist wechselwarm. Ihre Beine sind zurückgebildet.",
+            ]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Die Klasse bestimmen der Bau und die Fortpflanzung, nicht der Lebensraum und nicht, ob ein Tier fliegen,
+              schwimmen oder Beine haben kann.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: klassen-beschreibung
+        text: Frau Berg liest Beschreibungen von Tieren aus einem Buch vor. Zu welcher Klasse gehört das Tier?
+        pairs:
+          - left: "Der Körper ist mit trockenen Hornschuppen bedeckt. Das Tier legt Eier mit weicher Schale in warmen Sand und ist am Morgen kalt und langsam."
+            right: Reptilien
+          - left: "Das Tier hat nackte, feuchte Haut. Seine Larven atmen im Wasser mit Kiemen, die erwachsenen Tiere mit Lunge und Haut."
+            right: Amphibien
+          - left: "Es atmet mit Kiemen, hat Schuppen und Schleim und legt Laich ins Wasser."
+            right: Fische
+          - left: "Das Tier hat Federn und ist immer etwa 40 °C warm. Es legt Eier mit harter Kalkschale."
+            right: Vögel
+          - left: "Der Körper trägt Haare. Die Jungen kommen lebend zur Welt und trinken Milch."
+            right: Säugetiere
+        explanation: Jede Beschreibung nennt Merkmale aus Körperbedeckung, Atmung, Körpertemperatur oder Fortpflanzung. Erst sie zusammen legen die Klasse fest.
+      - type: single-choice
+        id: feuchte-haut
+        text: "Ein Forscher findet am Teichufer ein Tier mit nackter, dünner Haut. Es atmet erwachsen auch durch die Haut. Legt er es auf trockenen Sand, wird es schwach. Wie lässt sich das erklären?"
+        options:
+          - text: "Eine feuchte Haut schützt wie eine Rüstung vor den Zähnen von Feinden."
+            correct: false
+            info: "Die Haut ist dünn und nackt, sie schützt kaum. Viele Amphibien wehren sich mit Gift oder durch Tarnung."
+          - text: "Die Haut speichert Wasser wie ein Schwamm, so kommt das Tier lange ohne Trinken aus."
+            correct: false
+            info: "Die Haut ist kein Wasserspeicher. Sie lässt Wasser sogar leicht durch, darum trocknet das Tier an der Luft aus."
+          - text: "Sauerstoff kommt nur durch eine feuchte, dünne Haut ins Blut. Trocknet sie aus, fehlt er."
+            correct: true
+            info: "Genau: Die Haut ist ein Atmungsorgan. Darum muss sie feucht bleiben."
+          - text: "Eine feuchte Haut hält den Körper warm, auch wenn es draußen kalt ist."
+            correct: false
+            info: "Amphibien sind wechselwarm. Ihre Haut wärmt nicht, sondern nimmt die Temperatur der Umgebung an."
+        explanation: Dünne Haut lässt Sauerstoff durch, aber nur, wenn sie feucht ist. Darum leben Amphibien nahe am Wasser.
+      - type: single-choice
+        id: delfin-klasse
+        text: "Selin sagt: Der Delfin ist ein Fisch, er lebt im Meer und hat Flossen. Jona ist nicht sicher. Welche Beobachtung zeigt, zu welcher Klasse der Delfin gehört?"
+        options:
+          - text: "Er hat einen schlanken Körper und Flossen wie die Forelle."
+            correct: false
+            info: "Körperform und Flossen passen zum Schwimmen. Sie sagen nicht, zu welcher Klasse ein Tier gehört."
+          - text: "Er taucht zum Atmen auf, bekommt lebende Junge und gibt ihnen Milch."
+            correct: true
+            info: "Lunge, lebende Junge und Milch sind Merkmale der Säugetiere. Der Delfin ist darum ein Säugetier."
+          - text: "Er lebt sein ganzes Leben im Wasser, wie es auch alle Fische tun."
+            correct: false
+            info: "Der Lebensraum entscheidet nicht. Auch Amphibienlarven und Wale leben im Wasser."
+          - text: "Er hat eine glatte Haut ohne Haare, so wie der Frosch."
+            correct: false
+            info: "Glatte Haut hat auch der Frosch, aber der ist wechselwarm und atmet anders. Entscheidend sind mehrere Merkmale."
+        explanation: Die Klasse legen Atmung, Körpertemperatur und Fortpflanzung fest, nicht der Lebensraum und nicht die Körperform.
+      - type: multiple-choice
+        id: reptilien-erkennen
+        text: "Welche dieser Tiere gehören zu den Reptilien? Entscheide nach dem Bau. Mehrere Antworten sind richtig."
+        options:
+          - text: "Krokodil: Hornschuppen, Lunge, wechselwarm, legt Eier an Land."
+            correct: true
+            info: "Hornschuppen, Lunge und Eier an Land sind Merkmale der Reptilien."
+          - text: "Feuersalamander: nackte, feuchte Haut, Larven im Wasser."
+            correct: false
+            info: "Nackte, feuchte Haut und Larven im Wasser zeigen: Das ist ein Amphibium, obwohl er aussieht wie eine Eidechse."
+          - text: "Blindschleiche: trockene Hornschuppen, keine Beine, Lunge."
+            correct: true
+            info: "Sie wirkt wie ein Wurm, aber Hornschuppen und Lunge machen sie zum Reptil."
+          - text: "Blauwal: lebt im Meer, Lunge, gleichwarm, Kalb trinkt Milch."
+            correct: false
+            info: "Gleichwarm, Lunge und Milch sind Merkmale der Säugetiere."
+        explanation: Reptilien erkennt man an trockenen Hornschuppen und der Lunge, nicht an den Beinen und nicht am Lebensraum.
+      - type: single-choice
+        id: temperaturmessung
+        text: "Frau Berg misst zweimal am Tag die Temperatur im Körper von zwei Tieren und die Lufttemperatur. Welche Aussage über Tier Y passt zu den Werten?"
+        material:
+          - type: table
+            caption: Körpertemperatur bei verschiedener Lufttemperatur
+            header: ["Luft", "Tier X", "Tier Y"]
+            rowHeaders: true
+            rows:
+              - ["9 °C", "10 °C", "39 °C"]
+              - ["25 °C", "24 °C", "39 °C"]
+              - ["35 °C", "36 °C", "40 °C"]
+        options:
+          - text: "Es nimmt die Temperatur der Umgebung an und ist darum bei Kälte langsam."
+            correct: false
+            info: "Das gilt für Tier X: Seine Temperatur folgt der Luft. Tier Y bleibt fast gleich."
+          - text: "Es wärmt sich morgens in der Sonne, bis es seine Temperatur erreicht hat."
+            correct: false
+            info: "Sonnenbaden brauchen wechselwarme Tiere. Tier Y hat auch bei 9 °C schon 39 °C."
+          - text: "Es muss ein Fisch sein, denn Fische halten ihre Körpertemperatur gleich."
+            correct: false
+            info: "Fische sind wechselwarm, ihre Körpertemperatur folgt dem Wasser."
+          - text: "Es erzeugt Wärme in seinem Körper und braucht dafür viel Nahrung."
+            correct: true
+            info: "Tier Y ist gleichwarm: Es hält seine Temperatur selbst und verbraucht dafür viel Energie."
+        explanation: Bleibt die Körpertemperatur bei jeder Lufttemperatur fast gleich, ist das Tier gleichwarm, also ein Vogel oder ein Säugetier. Folgt sie der Luft, ist es wechselwarm.
+      - type: single-choice
+        id: fledermaus-karte
+        text: "Selin hat die Tierkarte der Fledermaus ausgefüllt. Ein Feld stimmt nicht. Welches?"
+        material:
+          - type: table
+            caption: Tierkarte der Fledermaus (Selin)
+            rowHeaders: true
+            rows:
+              - ["Körperbedeckung", "Fell"]
+              - ["Atmung", "Lunge"]
+              - ["Körpertemperatur", "gleichwarm"]
+              - ["Fortpflanzung", "Eier mit Kalkschale"]
+        options:
+          - text: Atmung
+            correct: false
+            info: Fledermäuse atmen mit der Lunge, wie alle Säugetiere und Vögel.
+          - text: Körpertemperatur
+            correct: false
+            info: Fledermäuse sind gleichwarm, sie halten ihre Temperatur selbst.
+          - text: Fortpflanzung
+            correct: true
+            info: Fledermäuse bringen lebende Junge zur Welt und säugen sie. Wegen der Flügel denken viele an Eier wie bei Vögeln.
+          - text: Körperbedeckung
+            correct: false
+            info: Fledermäuse haben ein Fell. Nur ihre Flügel sind nackte Haut zwischen den Fingern.
+        explanation: Die Fledermaus fliegt, ist aber ein Säugetier. Darum stimmen Fell, Lunge und gleichwarm, nur Eier mit Kalkschale nicht.
+  - type: section
+    id: ausblick
+    title: Jona, Selin und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Selin hatte recht: Forelle und Frosch gehören in verschiedene Fächer der Mappe, auch wenn beide im Wasser leben.
+          Jona sortiert jetzt alle Karten nach Klassen. Eine Frage bleibt offen: Warum legt der Frosch Laich, die Amsel
+          Eier mit Schale und der Hund bekommt lebende Junge? Das beantwortet die nächste Seite.

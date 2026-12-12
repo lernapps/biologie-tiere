@@ -1,10 +1,19 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+strand: biologie/vielfalt
+title: "Tiere im Vergleich"
+intro: |
+  Die Klasse 6b legt eine **Steckbriefmappe** an. Frau Berg, die Lehrerin, bringt Fotos von Tieren mit. Jona, Selin und Mia
+  schreiben zu jedem Tier einen **Steckbrief**: eine Karte mit einem Foto und festen Feldern, zum Beispiel Körperbedeckung,
+  Atmung und Fortpflanzung. Wer die Karten nebeneinanderlegt, sieht, welche Tiere zusammengehören und warum ihr Körperbau
+  zu ihrem Leben passt. Du legst die Mappe mit an und vergleichst die Karten.
 languages: [de]
-chapters: [thema]
+chapters: [wirbeltiere]
+scope:
+  text: "Diese App erklärt Tiere im Vergleich für Klasse 5-6: die fünf Klassen der Wirbeltiere, Angepasstheit an Fortbewegung, Nahrung und Winter, Züchtung und Nutztierhaltung."
+  out:
+    - "Pflanzen"
+    - "Wie Angepasstheit durch Selektion entstanden ist (Evolution)"
+    - "Was eine Art ist und wie Arten entstehen"
+    - "Arten im Freiland bestimmen und ihre Rolle im Ökosystem"
+    - "Verhalten und Kommunikation von Tieren"
