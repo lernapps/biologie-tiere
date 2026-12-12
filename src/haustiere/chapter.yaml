@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Vom Wildtier zum Haus- und Nutztier
 summary: Du erklärst, wie der Mensch Haus- und Nutztiere gezüchtet hat, und beurteilst Formen der Nutztierhaltung.
-pages: [zuechtung]
+pages: [zuechtung, nutztierhaltung]
