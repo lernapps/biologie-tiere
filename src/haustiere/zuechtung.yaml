@@ -93,11 +93,11 @@ blocks:
           Bankivahuhn ab und hat viele Rassen.
       - type: figure
         image: images/wolf.jpg
-        alt: Ein Wolf mit grauem Fell steht im Schnee und schaut den Betrachter an. Er hat lange Beine und spitze Ohren.
+        alt: Ein Wolf mit graubraunem, dichtem Fell läuft im Schnee zwischen kahlen Büschen. Er hat spitze Ohren, eine lange Schnauze und einen buschigen Schwanz.
         caption: Ein Wolf. Von Wölfen stammen die Hunde ab.
-        source: https://www.inaturalist.org/observations/193157871
-        author: Henrique Pacheco
-        licence: CC-BY-4.0
+        source: https://www.inaturalist.org/observations/143821085
+        author: Gianluca Congi
+        licence: CC-BY-SA-4.0
       - type: figure
         image: images/wildschwein.jpg
         alt: Ein Wildschwein steht in einer verschneiten Waldlichtung und blickt nach vorn. Sein Fell ist dunkelbraun und borstig, die Schnauze lang.

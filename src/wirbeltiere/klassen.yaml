@@ -99,7 +99,7 @@ blocks:
         rows:
           - [
               "Fische",
-              "Die Haut trägt glatte Schuppen und eine Schleimschicht. Weil das Wasser an Schleim und Schuppen gut vorbeigleitet, schwimmt der Fisch mit wenig Kraft. Er atmet mit Kiemen. Weil sie aus vielen feinen, durchbluteten Blättchen bestehen, ist ihre Fläche groß. Darum kann der Fisch viel Sauerstoff aus dem Wasser holen. Er ist wechselwarm.",
+              "Die Haut trägt glatte Schuppen und eine Schleimschicht. Weil das Wasser an Schleim und Schuppen gut vorbeigleitet, schwimmt der Fisch mit wenig Kraft. Er atmet mit Kiemen. Weil sie aus vielen feinen, durchbluteten Blättchen bestehen, ist ihre Fläche groß. Darum kann der Fisch viel Sauerstoff aus dem Wasser holen. Mit den Flossen steuert und treibt er sich an. Er ist wechselwarm.",
             ]
           - [
               "Amphibien",
@@ -115,7 +115,7 @@ blocks:
             ]
           - [
               "Säugetiere",
-              "Die meisten haben ein Fell aus Haaren. Weil es Luft einschließt, hält es warm. Säugetiere atmen mit Lunge und sind gleichwarm. Die Jungen wachsen im Bauch der Mutter heran, werden lebend geboren und mit Milch gesäugt. Daher kommt der Name.",
+              "Die meisten haben ein Fell aus Haaren. Weil es Luft einschließt, hält es warm. Säugetiere atmen mit Lunge und sind gleichwarm. Die Jungen wachsen im Bauch der Mutter heran, werden lebend geboren und mit Milch gesäugt. Weil Milch alle Nährstoffe enthält, brauchen die Jungen am Anfang nichts anderes. Daher kommt der Name.",
             ]
       - type: definition
         term: Kiemen

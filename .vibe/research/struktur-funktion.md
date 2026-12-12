@@ -24,7 +24,7 @@ Lücken: Lunge ohne Grund (bewusst); Fortpflanzungs-Grund auf der Folgeseite. De
 | Teil | Bau | Funktion | Grund | Stelle im Text | Übung dazu |
 |---|---|---|---|---|---|
 | Wirbelsäule | Kette aus vielen Wirbeln mit Knorpel dazwischen | stützt, lässt biegen | viele kleine Wirbel statt eines Knochens: beweglich; hart: stützt | Absatz „Die Wirbelsäule trägt, biegt und schützt“ | `viele-wirbel`, `skelett-ohne-beine` |
-| Wirbelkanal, Rückenmark | Löcher der Wirbel bilden einen Kanal | schützt das Rückenmark | Knochen um den Nervenstrang | derselbe Absatz, Definition | – (keine eigene Übung; bewusst knapp) |
+| Wirbelkanal, Rückenmark | Löcher der Wirbel bilden einen Kanal | schützt das Rückenmark | Knochen um den Nervenstrang | derselbe Absatz, Definition | `wirbelsaeule-aufgabe` |
 | Steckbrieffelder | feste Felder | Tiere vergleichbar machen | kurze, gleiche Fragen | Tabelle der Felder | `beobachtung-feld`, `klasse-bestimmen` |
 
 ## 3 · `wirbeltiere/grenzfaelle`
@@ -36,7 +36,7 @@ Siehe Seite `klassen`; Delfin, Fledermaus, Pinguin, Blindschleiche (Tabelle „V
 | Teil | Bau | Funktion | Grund | Stelle im Text | Übung dazu |
 |---|---|---|---|---|---|
 | Laich | viele weiche Eier ohne Schale im Wasser | Fortpflanzung bei Fischen und Amphibien | ungeschützt, viele gehen verloren, darum viele | Tabelle, Merke | `viele-eier`, `teich-fruehjahr`, `ueberlebende` |
-| Ei mit Schale | weiche oder harte Kalkschale | Entwicklung an Land | Schale schützt vor Austrocknen | Tabelle (Reptilien, Vögel) | – (keine eigene Übung zur Schale) |
+| Ei mit Schale | weiche oder harte Kalkschale | Entwicklung an Land | Schale schützt vor Austrocknen | Tabelle (Reptilien, Vögel) | `ei-an-land` |
 | Gebärmutter-Schutz (lebend) | Junges wächst im Bauch | Schutz, Milch | gut geschützt, darum wenige | Tabelle (Säugetiere) | `viele-eier`, `fohlen` |
 | Metamorphose | Larve mit Kiemen → Frosch mit Lunge | vom Wasser- zum Landtier | – | Definition, Zeichnung | `froschentwicklung` |
 | Nesthocker, Nestflüchter | unfertig oder fast fertig | Schutz im Nest oder Flucht | Zustand bei der Geburt | Absatz, Definitionen | `fohlen` |
@@ -77,4 +77,4 @@ Siehe Seite `klassen`; Delfin, Fledermaus, Pinguin, Blindschleiche (Tabelle „V
 
 Keine Bauteile; Fakten (Tabelle der Haltungsformen), Maßstab tiergerecht, Fakt und Wertung. Übungen `fakt-oder-wertung`, `freiland-missverstanden`, `zwei-betriebe`, `urteil-eier`.
 
-Lücken: Wirbelkanal und Ei-Schale ohne eigene Übung; Lunge ohne Bau (bewusst knapp).
+Lücken geschlossen nach Orchestrator-Hinweis: Wirbelkanal (`wirbelsaeule-aufgabe`), Ei-Schale (`ei-an-land`), Flossen-Aufgabe, Säugen-Grund, Brustmuskel-Grund, Wiederkäuen-Grund im Text. Offen: Grund der Flügelwölbung (bewusst vereinfacht), Lunge nur mit Hohlräumen und Fläche.

@@ -90,7 +90,7 @@ blocks:
             ]
           - [
               "Pflanzenfresser (Schaf, Kuh)",
-              "Die Schneidezähne stehen nur unten und drücken gegen eine harte Platte im Oberkiefer. Weil so Gras abgerupft wird, braucht das Tier keine Fangzähne. Hinten stehen breite Backenzähne mit Rillen. Weil Gras hart ist, zermahlen sie es wie ein Mühlstein. Gras ist schwer zu verdauen und enthält wenig Nährstoffe. Darum ist der Darm sehr lang, und das Tier frisst viel. Das Schaf und die Kuh haben vor dem eigentlichen Magen mehrere Vormägen. Dort liegt das Gras lange, wird wieder hochgewürgt und noch einmal gekaut: Das ist das Wiederkäuen.",
+              "Die Schneidezähne stehen nur unten und drücken gegen eine harte Platte im Oberkiefer. Weil so Gras abgerupft wird, braucht das Tier keine Fangzähne. Hinten stehen breite Backenzähne mit Rillen. Weil Gras hart ist, zermahlen sie es wie ein Mühlstein. Gras ist schwer zu verdauen und enthält wenig Nährstoffe. Darum ist der Darm sehr lang, und das Tier frisst viel. Das Schaf und die Kuh haben vor dem eigentlichen Magen mehrere Vormägen. Dort liegt das Gras lange, wird wieder hochgewürgt und noch einmal gekaut: Das ist das Wiederkäuen. Weil Gras schwer verdaulich ist, wird es so zweimal zerkleinert.",
             ]
       - type: definition
         term: Fleischfresser

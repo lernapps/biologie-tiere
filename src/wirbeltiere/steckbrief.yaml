@@ -142,6 +142,18 @@ blocks:
             correct: false
             info: "Auch Wirbel können brechen. Die Kette ist nicht stabiler, sondern beweglicher."
         explanation: Viele Wirbel mit Knorpel dazwischen machen die Wirbelsäule beweglich und trotzdem stark.
+      - type: matching
+        id: wirbelsaeule-aufgabe
+        text: "Verbinde jeden Bau der Wirbelsäule mit seiner Aufgabe. Eine Aufgabe passt zu keinem Bau."
+        pairs:
+          - left: "Viele einzelne Wirbel mit Knorpel dazwischen"
+            right: "Der Rücken lässt sich beugen und strecken."
+          - left: "Harter Knochen"
+            right: "Die Wirbelsäule stützt den Körper."
+          - left: "Ein Kanal aus den Löchern der Wirbel"
+            right: "Das Rückenmark liegt darin geschützt."
+        distractors: ["Er pumpt das Blut durch den Körper."]
+        explanation: Zu jedem Bau gehört eine Aufgabe. Bewegung, Stütze und Schutz leisten verschiedene Teile der Wirbelsäule.
       - type: single-choice
         id: skelett-ohne-beine
         text: "Ein Forscher findet ein Skelett mit Schädel und einer langen Reihe kleiner Knochen im Rücken. Beine hat es nicht. Wozu kann das Tier gehören?"

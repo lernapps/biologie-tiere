@@ -18,8 +18,8 @@ Explainer „Tiere im Vergleich“ (Biologie, Strang `biologie/vielfalt`, Epic l
 ## Competencies
 
 Kapitel `wirbeltiere` (Fünf Klassen der Wirbeltiere)
-- `wirbeltierklassen`: „Ich kann die fünf Wirbeltierklassen an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung unterscheiden und ein Tier einer Klasse zuordnen.“ Seiten `steckbrief` (Felder, Wirbelsäule: `beobachtung-feld`, `viele-wirbel`, `skelett-ohne-beine`, `klasse-bestimmen`), `klassen` (`klassen-beschreibung`, `feuchte-haut`, `sonnenstein`, `temperaturmessung`, `temperatur-gleich`) und `grenzfaelle` (`taeuschend-zuordnen`, `seehund-klasse`, `pinguin-merkmale`, `meeresschildkroete`).
-- `fortpflanzung-wirbeltiere`: „Ich kann Fortpflanzung und Entwicklung von Wirbeltieren vergleichen, zum Beispiel äußere und innere Befruchtung, Metamorphose, Nesthocker und Nestflüchter.“ Seite `fortpflanzung` (`froschentwicklung`, `viele-eier`, `teich-fruehjahr`, `fohlen`, `ueberlebende`, Zahl: Eier für 10 erwachsene Fische).
+- `wirbeltierklassen`: „Ich kann die fünf Wirbeltierklassen an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung unterscheiden und ein Tier einer Klasse zuordnen.“ Seiten `steckbrief` (Felder, Wirbelsäule: `beobachtung-feld`, `viele-wirbel`, `wirbelsaeule-aufgabe`, `skelett-ohne-beine`, `klasse-bestimmen`), `klassen` (`klassen-beschreibung`, `feuchte-haut`, `sonnenstein`, `temperaturmessung`, `temperatur-gleich`) und `grenzfaelle` (`taeuschend-zuordnen`, `seehund-klasse`, `pinguin-merkmale`, `meeresschildkroete`, `saeugetiere-zaehlen`).
+- `fortpflanzung-wirbeltiere`: „Ich kann Fortpflanzung und Entwicklung von Wirbeltieren vergleichen, zum Beispiel äußere und innere Befruchtung, Metamorphose, Nesthocker und Nestflüchter.“ Seite `fortpflanzung` (`froschentwicklung`, `viele-eier`, `teich-fruehjahr`, `ei-an-land`, `fohlen`, `ueberlebende`, Zahl: Eier für 10 erwachsene Fische).
 
 Kapitel `angepasst` (Angepasst an das Leben); beginnt mit der Sammel-Wiederholung `recap-skelett` (`recap: biologie/skelett`, Baustein aus biologie-koerper)
 - `angepasstheit-fortbewegung`: „… Körperbau von Fischen, Vögeln und Säugetieren an die Fortbewegung im Wasser, in der Luft oder an Land …“ Seite `fortbewegung` (`bau-nutzen`, `pinguin-schwimmt`, `gepard-beine`, `vogel-fehler`).
@@ -28,7 +28,7 @@ Kapitel `angepasst` (Angepasst an das Leben); beginnt mit der Sammel-Wiederholun
 
 Kapitel `haustiere` (Vom Wildtier zum Haus- und Nutztier)
 - `zuechtung`: Seite `zuechtung` (`wild-haus`, `zwei-herden`, `zahmes-wildschwein`, `zuechtung-aussagen`).
-- `nutztierhaltung`: Seite `nutztierhaltung` (`fakt-oder-wertung`, `freiland-missverstanden`, `zwei-betriebe`, `urteil-eier` als `open-task`).
+- `nutztierhaltung`: Seite `nutztierhaltung` (`fakt-oder-wertung`, `freiland-missverstanden`, `zwei-betriebe`, `stallflaeche` als `number`, `urteil-eier` als `open-task`).
 
 ## Content structure
 

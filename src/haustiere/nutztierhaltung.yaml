@@ -55,7 +55,10 @@ blocks:
               "Bio (0)",
               "Im Stall höchstens 6 Hennen je Quadratmeter und höchstens 3000 Tiere. Tagsüber Auslauf, mindestens 4 Quadratmeter je Huhn.",
             ]
-          - ["Freiland (1)", "Im Stall 9 Hennen je Quadratmeter. Tagsüber Auslauf, mindestens 4 Quadratmeter je Huhn."]
+          - [
+              "Freiland (1)",
+              "Im Stall 9 Hennen je Quadratmeter. Tagsüber Auslauf, etwa 4 Quadratmeter je Huhn (nach der Öko-Verordnung).",
+            ]
           - [
               "Boden (2)",
               "Im Stall 9 Hennen je Quadratmeter, bis zu 6000 Tiere in einem Stall. Kein Auslauf, oft ein überdachter Scharrraum.",
@@ -132,6 +135,18 @@ blocks:
             correct: true
             info: "Der Grund nennt ein Verhalten der Hühner und einen Fakt, den Auslauf. Ob er überzeugt, hängt davon ab, wie groß und geschützt der Auslauf ist."
         explanation: Ein begründetes Urteil nennt, welches Verhalten die Hühner zeigen können, und stützt sich auf einen Fakt.
+      - type: number
+        id: stallflaeche
+        text: "Ein Betrieb hält 4500 Legehennen in Bodenhaltung, mit neun Hennen je Quadratmeter Stallfläche. Wie viele Quadratmeter Stallfläche braucht er mindestens?"
+        answer: 500
+        tolerance: 0
+        unit: "m²"
+        mistakes:
+          - answer: 40500
+            message: "Du hast 4500 mal 9 gerechnet. Es dürfen höchstens 9 Hennen auf einen Quadratmeter, also musst du teilen."
+          - answer: 750
+            message: "750 Quadratmeter wären es, wenn nur 6 Hennen je Quadratmeter erlaubt wären, wie bei Bio. Hier sind es 9."
+        explanation: 4500 Hennen geteilt durch 9 Hennen je Quadratmeter sind 500 Quadratmeter. Eine Zahl wie diese ist ein Fakt, ob sie genug Platz ist, ist eine Wertung.
       - type: open-task
         id: urteil-eier
         task: "Selin muss eine der Packungen mit 0, 1 oder 2 nehmen. Schreibe in zwei bis vier Sätzen, welche du wählen würdest. Nenne einen Fakt aus der Tabelle und sage, was in deinem Urteil eine Wertung ist."

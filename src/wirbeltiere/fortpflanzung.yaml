@@ -139,6 +139,20 @@ blocks:
             info: "Aus Kaulquappen werden Frösche, keine Fische. Die Metamorphose führt vom Wasser- zum Landtier."
         explanation: Weil der Laich ungeschützt ist, geht ein großer Teil verloren. Darum sind es sehr viele Eier.
       - type: single-choice
+        id: ei-an-land
+        text: "Eine Eidechse legt ihre Eier in warmen Sand an Land. Ein Frosch muss seinen Laich ins Wasser legen. Warum?"
+        options:
+          - text: "Frösche haben keine Lunge, darum müssen ihre Eier im Wasser liegen."
+            correct: false
+            info: "Erwachsene Frösche haben eine Lunge. Der Grund liegt beim Ei: Es hat keine Schale."
+          - text: "Die Schale schützt das Ei vor dem Austrocknen, Laich hat keine."
+            correct: true
+            info: "Eine Schale lässt das Junge sich an Land entwickeln. Laich ist weich und braucht Wasser."
+          - text: "Im Sand ist es für jedes Ei zu kalt, im Wasser ist es immer warm."
+            correct: false
+            info: "Warmer Sand wärmt Eidechseneier sogar. Wasser kann im Frühjahr recht kalt sein."
+        explanation: Die Schale des Eies ist eine Angepasstheit an das Leben an Land. Sie schützt vor dem Austrocknen.
+      - type: single-choice
         id: fohlen
         text: "Ein Fohlen steht kurz nach der Geburt auf und folgt der Stute über die Weide. Was ist das Fohlen, und warum?"
         options:

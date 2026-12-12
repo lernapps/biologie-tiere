@@ -137,6 +137,19 @@ blocks:
             correct: false
             info: "Harte Eier legen auch Krokodile und Schildkröten. Vögel erkennt man an Federn und gleichwarmem Körper."
         explanation: "Die Meeresschildkröte lebt im Wasser, aber Lunge, wechselwarm und Hornplatten zeigen: Sie ist ein Reptil."
+      - type: number
+        id: saeugetiere-zaehlen
+        text: "Wie viele der vier Tiere aus der Tabelle oben (Delfin, Fledermaus, Pinguin, Blindschleiche) sind Säugetiere?"
+        answer: 2
+        tolerance: 0
+        mistakes:
+          - answer: 4
+            message: "Du hast alle vier gezählt. Der Pinguin ist ein Vogel, die Blindschleiche ein Reptil."
+          - answer: 1
+            message: "Es sind zwei. Delfin und Fledermaus haben beide Lunge, sind gleichwarm und säugen ihre Jungen."
+          - answer: 3
+            message: "Der Pinguin hat Federn und legt Eier. Er ist ein Vogel, kein Säugetier."
+        explanation: Delfin und Fledermaus sind Säugetiere. Der Pinguin ist ein Vogel und die Blindschleiche ein Reptil.
   - type: section
     id: ausblick
     title: Jona, Selin und der nächste Schritt
