@@ -48,15 +48,14 @@ blocks:
           Die Tabelle zeigt, was für die drei anderen Formen festgelegt ist.
       - type: table
         caption: Haltungsformen von Legehennen
-        header: ["Form", "Stall", "Auslauf"]
+        header: ["Form", "Stall und Auslauf"]
         rowHeaders: true
         rows:
-          - ["Bio (0)", "höchstens 6 Hennen je Quadratmeter, höchstens 3000 Tiere im Stall", "ja"]
-          - ["Freiland (1)", "9 Hennen je Quadratmeter Stallfläche", "tagsüber, mindestens 4 Quadratmeter je Huhn"]
+          - ["Bio (0)", "Im Stall höchstens 6 Hennen je Quadratmeter und höchstens 3000 Tiere. Auslauf: ja."]
+          - ["Freiland (1)", "Im Stall 9 Hennen je Quadratmeter. Tagsüber Auslauf, mindestens 4 Quadratmeter je Huhn."]
           - [
               "Boden (2)",
-              "9 Hennen je Quadratmeter, bis zu 6000 Tiere in einem Stall",
-              "nein, oft ein überdachter Scharrraum",
+              "Im Stall 9 Hennen je Quadratmeter, bis zu 6000 Tiere in einem Stall. Kein Auslauf, oft ein überdachter Scharrraum.",
             ]
       - type: text
         text: |

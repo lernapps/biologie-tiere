@@ -250,13 +250,13 @@ Lücken (noch kein Kandidat): Laich und Kaulquappe (Commons Frogspawn_closeup.jp
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Orchestrator: Ja, die anderen Seiten folgen diesem Muster. Forelle: iNaturalist-Foto eines lebenden Fischs im Wasser, keine Studiofotos. grenzfaelle als eigene Seite (gleiche Kompetenz). Tutor-Feld, Radios, Glossar bei 360 px: Plattform-Fund, nichts umgehen. Nach der Abtrennung beide Seiten einmal mit dem Fachprüfer messen (nur Übungen), bevor die nächste Seite gebaut wird.
-- [ ] Seite wirbeltiere/steckbrief: Szene, Tierkarten ausfüllen, Wirbelsäule, 4 Übungen
-- [ ] Seite wirbeltiere/fortpflanzung: Laich bis lebend geboren, Metamorphose, Nesthocker und Nestflüchter, 5 Übungen
-- [ ] Kapitel angepasst: Recap skelett und Seite fortbewegung (Stromlinie, hohle Knochen, Beine; 2D oder 3D nach freiem Modell)
-- [ ] Seite angepasst/ernaehrung: Gebiss und Darm von Raubtier und Pflanzenfresser, Schädelfotos, 4 Übungen
-- [ ] Seite angepasst/winter: Kältestarre, Winterschlaf, Winterruhe, Vogelzug, Komponente Koerpertemperaturkurve
-- [ ] Seite haustiere/zuechtung: Wolf und Hund, Wildschwein und Hausschwein, Komponente Zuechtungsspiel
-- [ ] Seite haustiere/nutztierhaltung: Haltungsformen aus Primärquelle, Fall und Urteil
+- [x] Seite wirbeltiere/steckbrief: Szene, Tierkarten ausfüllen, Wirbelsäule, 4 Übungen
+- [x] Seite wirbeltiere/fortpflanzung: Laich bis lebend geboren, Metamorphose, Nesthocker und Nestflüchter, 5 Übungen
+- [x] Kapitel angepasst: Recap skelett und Seite fortbewegung (Stromlinie, hohle Knochen, Beine; 2D oder 3D nach freiem Modell)
+- [x] Seite angepasst/ernaehrung: Gebiss und Darm von Raubtier und Pflanzenfresser, Schädelfotos, 4 Übungen
+- [x] Seite angepasst/winter: Kältestarre, Winterschlaf, Winterruhe, Vogelzug, Komponente Koerpertemperaturkurve
+- [x] Seite haustiere/zuechtung: Wolf und Hund, Wildschwein und Hausschwein, Komponente Zuechtungsspiel
+- [x] Seite haustiere/nutztierhaltung: Haltungsformen aus Primärquelle, Fall und Urteil
 - [ ] Chapter-Dateien, Selbsteinschätzungen, Medienübersicht, Glossar, lernapps check ohne Fehler, Prüfer über die ganze App, Vorschau-PR nach main
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).

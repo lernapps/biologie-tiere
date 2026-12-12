@@ -2,3 +2,17 @@
 title: Angepasst an das Leben
 summary: Du erkennst, wie der Körperbau von Tieren zu Fortbewegung, Nahrung und Winter passt.
 pages: [recap-skelett, fortbewegung, ernaehrung, winter]
+selfAssessment:
+  pages:
+    - exercises:
+        - /angepasst/fortbewegung/#bau-nutzen
+        - /angepasst/fortbewegung/#pinguin-schwimmt
+        - /angepasst/fortbewegung/#gepard-beine
+    - exercises:
+        - /angepasst/ernaehrung/#unbekanntes-tier
+        - /angepasst/ernaehrung/#kuh-frisst-viel
+        - /angepasst/ernaehrung/#schneidezaehne-kuh
+    - exercises:
+        - /angepasst/winter/#winter-weg
+        - /angepasst/winter/#drei-tiere-winter
+        - /angepasst/winter/#schwalbe-spatz
