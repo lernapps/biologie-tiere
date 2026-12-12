@@ -63,7 +63,7 @@ Kapitel `haustiere` (Vom Wildtier zum Haus- und Nutztier)
 
 - Klexikon (CC BY-SA 4.0): Wirbeltiere, Fische, Amphibien, Reptilien, Vögel, Säugetiere, Winterschlaf, Zucht, Schweine, Hühner, Hunde, Wolf, Raubtiere, Wiederkäuer, Pinguine, Gepard. Fakten übernommen, Sätze selbst geschrieben.
 - Haltungsformen und Besatzdichten von Legehennen: Kennzeichnung von Eiern und deren Verpackungen (Landesamt für Verbraucherschutz und Ernährung NRW, Stand 31.03.2025, https://www.lave.nrw.de/system/files/media/document/file/kennzeichnung-von-eiern.pdf) und Kennzeichnungspflicht für Eier (Bayerische Landesanstalt für Landwirtschaft).
-- Nicht geprüft: Bio-Auslauf (steht im Text als „Auslauf: ja“, aus der Öko-Verordnung bekannt, nicht in der geöffneten Quelle), Körpertemperaturen der Tiere in der Kurve sind vereinfachte Modellwerte.
+- Bio-Auslauf (mindestens 4 m² je Huhn) nur über Sekundärquellen bestätigt (Fachprüfer: Hohenheim, Land schafft Leben); Körpertemperaturen der Tiere in der Kurve sind vereinfachte Modellwerte.
 
 ## Adding a chapter or round
 

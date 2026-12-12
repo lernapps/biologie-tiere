@@ -94,7 +94,7 @@ blocks:
             ]
       - type: definition
         term: Fleischfresser
-        explanation: Ein Tier, das fast nur andere Tiere frisst, zum Beispiel der Fuchs.
+        explanation: Ein Tier, das vor allem andere Tiere frisst, zum Beispiel der Fuchs.
       - type: definition
         term: Pflanzenfresser
         explanation: Ein Tier, das nur Pflanzen frisst, zum Beispiel das Schaf.
@@ -160,7 +160,7 @@ blocks:
         options:
           - text: "Sie hat vorn Fangzähne wie ein Hund, die sie zum Rupfen nutzt."
             correct: false
-            info: "Kühe haben keine Fangzähne. Rinder und Schafe haben vorn eine Lücke."
+            info: "Kühe haben keine Fangzähne. Zwischen den Schneidezähnen und den Backenzähnen ist eine Lücke."
           - text: "Sie hat vorn gar keine Zähne, die Backenzähne reichen zum Fressen."
             correct: false
             info: "Gerupft wird vorn. Mit nur Backenzähnen könnte die Kuh das Gras nicht abbeißen."

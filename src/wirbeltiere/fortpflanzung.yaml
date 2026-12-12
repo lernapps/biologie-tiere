@@ -154,15 +154,15 @@ blocks:
         explanation: Ob Nesthocker oder Nestflüchter, zeigt der Zustand des Jungen bei der Geburt, nicht die Klasse.
       - type: number
         id: ueberlebende
-        text: "Angenommen, eine Forelle legt 2000 Eier, und nur eines von 1000 Eiern wird zu einem erwachsenen Fisch. Wie viele erwachsene Fische entstehen aus diesen Eiern?"
-        answer: 2
+        text: "Angenommen, von 1000 Forelleneiern wird nur eines zu einem erwachsenen Fisch, weil der Laich ungeschützt liegt. Wie viele Eier muss ein Forellenweibchen legen, damit im Mittel 10 Fische erwachsen werden?"
+        answer: 10000
         tolerance: 0
         mistakes:
           - answer: 1000
-            message: "1000 ist die Zahl, durch die du teilen musst: Von 1000 Eiern überlebt eines. Rechne 2000 geteilt durch 1000."
-          - answer: 2000
-            message: "2000 ist die Zahl der Eier, nicht die der erwachsenen Fische."
-        explanation: 2000 Eier geteilt durch 1000 sind 2. Aus vielen Eiern werden wenige Fische, darum sind es so viele Eier.
+            message: "1000 Eier ergeben nur einen erwachsenen Fisch. Du brauchst aber 10 Fische."
+          - answer: 100
+            message: "Rechne: Für jeden Fisch brauchst du 1000 Eier, für 10 Fische also zehnmal so viele."
+        explanation: Für jeden erwachsenen Fisch braucht es 1000 Eier, für 10 Fische also 10 000. Weil so wenige überleben, legen Fische so viele Eier.
   - type: section
     id: ausblick
     title: Jona, Selin und der nächste Schritt

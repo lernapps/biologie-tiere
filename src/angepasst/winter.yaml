@@ -60,7 +60,7 @@ blocks:
         text: |
           Im Winter ist es kalt, und es gibt wenig Futter. Ein Tier kann sich auf vier Wegen helfen. Welchen es nimmt, hängt
           davon ab, ob es **wechselwarm** oder **gleichwarm** ist. Wechselwarm heißt: Die Körpertemperatur folgt der Umgebung.
-          Gleichwarm heißt: Der Körper hält sie selbst fast gleich.
+          Gleichwarm heißt: Der Körper hält sie selbst fast gleich. Im Winterschlaf senkt er sie dagegen bewusst ab, um Energie zu sparen.
       - type: table
         caption: Vier Wege durch den Winter
         header: ["Weg", "Was geschieht und warum"]
@@ -179,9 +179,9 @@ blocks:
           - text: "Die Schwalbe jagt Insekten im Flug, die im Winter fehlen, der Spatz findet Samen."
             correct: true
             info: "Wer im Winter kein Futter findet, muss ziehen. Der Spatz findet Samen und Körner und bleibt."
-          - text: "Der Spatz ist wechselwarm, darum kann er die Kälte besser aushalten als die Schwalbe."
+          - text: "Der Spatz hat ein dickeres Federkleid, darum hält er die Kälte besser aus als die Schwalbe."
             correct: false
-            info: "Beide sind Vögel und gleichwarm. Wechselwarme Tiere erstarren im Winter, ein Spatz tut das nicht."
+            info: "Federn helfen gegen Kälte, aber nicht gegen fehlende Nahrung. Die Schwalbe würde verhungern."
           - text: "Die Schwalbe ist leichter als der Spatz und friert darum im Winter schneller."
             correct: false
             info: "Das Gewicht erklärt es nicht. Entscheidend ist, ob im Winter Futter da ist."

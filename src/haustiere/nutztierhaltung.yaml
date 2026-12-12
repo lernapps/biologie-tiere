@@ -51,7 +51,10 @@ blocks:
         header: ["Form", "Stall und Auslauf"]
         rowHeaders: true
         rows:
-          - ["Bio (0)", "Im Stall höchstens 6 Hennen je Quadratmeter und höchstens 3000 Tiere. Auslauf: ja."]
+          - [
+              "Bio (0)",
+              "Im Stall höchstens 6 Hennen je Quadratmeter und höchstens 3000 Tiere. Tagsüber Auslauf, mindestens 4 Quadratmeter je Huhn.",
+            ]
           - ["Freiland (1)", "Im Stall 9 Hennen je Quadratmeter. Tagsüber Auslauf, mindestens 4 Quadratmeter je Huhn."]
           - [
               "Boden (2)",
@@ -117,7 +120,7 @@ blocks:
         explanation: „Freiland“ ist eine Vorschrift mit einer Mindestfläche Auslauf, keine Haltung wie in der Natur.
       - type: single-choice
         id: zwei-betriebe
-        text: "Frau Berg zeigt zwei Betriebe. Betrieb A: Bodenhaltung, 5000 Hennen im Stall, Sitzstangen, eingestreuter Boden. Betrieb B: Freiland, 1500 Hennen, Stall mit Sitzstangen, Auslauf mit Büschen. Welche Aussage ist ein begründetes Urteil?"
+        text: "Frau Berg zeigt zwei Betriebe. Betrieb A: Bodenhaltung, 5000 Hennen im Stall, Sitzstangen, eingestreuter Boden. Betrieb B: Freiland, 1500 Hennen, Stall mit Sitzstangen, Auslauf mit Büschen. Welche Aussage nennt einen Grund, der sich auf das Verhalten der Hühner stützt?"
         options:
           - text: "Betrieb A ist besser, weil dort mehr Hennen auf einmal Eier legen und das mehr Eier bringt."
             correct: false

@@ -79,8 +79,8 @@ blocks:
       - type: text
         text: |
           Wähle zwei Tiere und sieh dir an, in welchen Feldern sie gleich sind. Probiere die Paare Forelle und Frosch, Frosch und
-          Eidechse sowie Amsel und Hund aus. Finde heraus: Bei welchem Paar stimmen die meisten Felder überein, und in welchem
-          Feld unterscheiden sich Forelle und Frosch trotz gleichem Lebensraum?
+          Eidechse sowie Amsel und Hund aus. Finde heraus: In welchen Feldern stimmen Forelle und Frosch überein, in welchen nicht,
+          obwohl beide im Wasser laichen?
   - type: section
     id: erklaerung
     title: Jede Klasse hat einen Bau, der zu ihrem Leben passt
@@ -88,9 +88,9 @@ blocks:
       - type: text
         text: |
           Wirbeltiere teilt man in fünf **Klassen** ein. Tiere einer Klasse stimmen in wichtigen Merkmalen überein. Dieser Bau hat
-          einen Grund: Er löst ein Problem des Lebensraums. Beim Vergleich eben stimmten Amsel und Hund in Atmung und Körpertemperatur
-          überein, Forelle und Frosch aber nur in zwei von fünf Feldern. Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung
-          zählen zusammen. Der Lebensraum allein nicht. Hinweis: „Fische“ nennt die Schule alle Wirbeltiere mit Kiemen und
+          einen Grund: Er löst ein Problem des Lebensraums. Beim Vergleich eben stimmten Forelle und Frosch in Körpertemperatur und
+          Fortpflanzung überein, nicht aber in Körperbedeckung und Atmung. Der Lebensraum Wasser verbindet sie also nicht.
+          Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung zählen zusammen, der Lebensraum allein nicht. Hinweis: „Fische“ nennt die Schule alle Wirbeltiere mit Kiemen und
           Flossen im Wasser. Die Forschung unterscheidet dort mehrere Gruppen, zum Beispiel Haie und Knochenfische.
       - type: table
         caption: Die fünf Klassen, ihr Bau und warum er passt
