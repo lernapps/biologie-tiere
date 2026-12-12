@@ -39,11 +39,14 @@ blocks:
           neuText: Neu anfangen
           mittelWort: Durchschnitt
           hinweis: Wähle genau zwei Hennen.
-          endeText: "Nach fünf Runden: Der Durchschnitt ist von {start} auf {ende} Eier pro Woche gestiegen. Probiere auch aus, was passiert, wenn du die Hennen mit den wenigsten Eiern wählst."
+          endeText: "Nach fünf Runden: Der Durchschnitt ist von {start} auf {ende} Eier pro Woche {verb}. Spiele noch einmal und wähle diesmal andere Elterntiere."
+          steigtWort: gestiegen
+          sinktWort: gesunken
+          gleichWort: gleich geblieben
         nojs: |
           Ein Spiel mit acht Hennen, die zwei bis vier Eier pro Woche legen, im Durchschnitt 3. In jeder Runde werden zwei
           Elterntiere gewählt, ihre Jungen legen etwa so viele Eier wie der Durchschnitt der Eltern. Wählt man jedes Mal die
-          Hennen mit den meisten Eiern, steigt der Durchschnitt in fünf Runden auf etwa 5 bis 6 Eier pro Woche. Wählt man die
+          Hennen mit den meisten Eiern, steigt der Durchschnitt in fünf Runden auf etwa 6 bis 7 Eier pro Woche. Wählt man die
           mit den wenigsten, sinkt er.
       - type: text
         text: |

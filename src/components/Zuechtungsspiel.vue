@@ -11,7 +11,7 @@ defineOptions({ nojs: "caption" });
 const props = defineProps<{
   /** The name of the feature, for example "Eier pro Woche". */
   merkmal: string;
-  /** The values of the first herd, from 1 to 9. */
+  /** The values of the first herd, from 1 to 7. */
   start: number[];
   /** How many generations the game has. */
   generationen: number;
@@ -31,6 +31,12 @@ const props = defineProps<{
   hinweis: string;
   /** The sentence at the end of the game; it names the mean at the start and at the end. */
   endeText: string;
+  /** The word for a mean that has risen, for example "gestiegen". */
+  steigtWort: string;
+  /** The word for a mean that has fallen, for example "gesunken". */
+  sinktWort: string;
+  /** The word for a mean that has stayed the same. */
+  gleichWort: string;
 }>();
 
 const herde = ref<number[]>([...props.start]);
@@ -64,17 +70,21 @@ function neu(): void {
   verlauf.value = [mittel(props.start)];
 }
 
-const ende = computed(() =>
-  props.endeText
-    .replace("{start}", String(verlauf.value[0] ?? ""))
-    .replace("{ende}", String(verlauf.value[verlauf.value.length - 1] ?? "")),
-);
+const zahl = (x: number | undefined): string => String(x ?? "").replace(".", ",");
+const ende = computed(() => {
+  const von = verlauf.value[0] ?? 0;
+  const bis = verlauf.value[verlauf.value.length - 1] ?? 0;
+  const verb = bis > von ? props.steigtWort : bis < von ? props.sinktWort : props.gleichWort;
+  return props.endeText.replace("{start}", zahl(von)).replace("{ende}", zahl(bis)).replace("{verb}", verb);
+});
 </script>
 
 <template>
   <section class="spiel">
     <p class="spiel-kopf">
-      <strong>{{ generationWort }} {{ generation }}</strong> · {{ mittelWort }}: {{ mittel(herde) }} ({{ merkmal }})
+      <strong>{{ generationWort }} {{ generation }}</strong> · {{ mittelWort }}: {{ zahl(mittel(herde)) }} ({{
+        merkmal
+      }})
     </p>
     <fieldset class="spiel-herde" :disabled="fertig">
       <legend>{{ herdeTitel }}</legend>

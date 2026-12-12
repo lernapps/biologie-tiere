@@ -1,11 +1,11 @@
-// Logic of the Zuechtungsspiel: a small herd of animals with one feature (a value from 1 to 9). In each generation the
+// Logic of the Zuechtungsspiel: a small herd of animals with one feature (a value from 1 to 7). In each generation the
 // player chooses two parents; their young inherit about the mean of the parents, plus a small fixed variation. After a
 // few generations the mean of the herd has moved towards the choice. Pure and deterministic (no random numbers), so
 // that a test and the page without JavaScript can tell what happens.
 
 /** The smallest and the largest value of the feature. */
 export const WERT_MIN = 1;
-export const WERT_MAX = 9;
+export const WERT_MAX = 7;
 
 /** The fixed variation of the young, repeated in this order: a young animal is a little above or below its parents. */
 const ABWEICHUNG = [0, 1, -1, 0, 1, 0, -1, 1, 0, -1, 0, 1];

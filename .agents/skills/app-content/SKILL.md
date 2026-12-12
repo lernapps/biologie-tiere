@@ -19,7 +19,7 @@ Explainer „Tiere im Vergleich“ (Biologie, Strang `biologie/vielfalt`, Epic l
 
 Kapitel `wirbeltiere` (Fünf Klassen der Wirbeltiere)
 - `wirbeltierklassen`: „Ich kann die fünf Wirbeltierklassen an Körperbedeckung, Atmung, Körpertemperatur und Fortpflanzung unterscheiden und ein Tier einer Klasse zuordnen.“ Seiten `steckbrief` (Felder, Wirbelsäule: `beobachtung-feld`, `viele-wirbel`, `skelett-ohne-beine`, `klasse-bestimmen`), `klassen` (`klassen-beschreibung`, `feuchte-haut`, `sonnenstein`, `temperaturmessung`, `temperatur-gleich`) und `grenzfaelle` (`taeuschend-zuordnen`, `seehund-klasse`, `pinguin-merkmale`, `meeresschildkroete`).
-- `fortpflanzung-wirbeltiere`: „Ich kann Fortpflanzung und Entwicklung von Wirbeltieren vergleichen, zum Beispiel äußere und innere Befruchtung, Metamorphose, Nesthocker und Nestflüchter.“ Seite `fortpflanzung` (`froschentwicklung`, `viele-eier`, `teich-fruehjahr`, `fohlen`, `ueberlebende`).
+- `fortpflanzung-wirbeltiere`: „Ich kann Fortpflanzung und Entwicklung von Wirbeltieren vergleichen, zum Beispiel äußere und innere Befruchtung, Metamorphose, Nesthocker und Nestflüchter.“ Seite `fortpflanzung` (`froschentwicklung`, `viele-eier`, `teich-fruehjahr`, `fohlen`, `ueberlebende`, Zahl: Eier für 10 erwachsene Fische).
 
 Kapitel `angepasst` (Angepasst an das Leben); beginnt mit der Sammel-Wiederholung `recap-skelett` (`recap: biologie/skelett`, Baustein aus biologie-koerper)
 - `angepasstheit-fortbewegung`: „… Körperbau von Fischen, Vögeln und Säugetieren an die Fortbewegung im Wasser, in der Luft oder an Land …“ Seite `fortbewegung` (`bau-nutzen`, `pinguin-schwimmt`, `gepard-beine`, `vogel-fehler`).

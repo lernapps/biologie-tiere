@@ -98,6 +98,12 @@ Die Karte kennt keine weitere Voraussetzung außerhalb der App (`skelett` ist di
 Lücken (noch kein Kandidat): Laich und Kaulquappe (Commons Frogspawn_closeup.jpg, Klexikon-Artikel Amphibien, Lizenz noch zu prüfen); Gebiss/Schädel von Hund und Rind (Commons oder Smithsonian 3D); Federn und Vogelknochen (Schnitt, hohl); Haltungsformen (nur Hühner im Auslauf und im Stall, nichts Verstörendes; Commons); Hausschwein; Skelette von Fisch/Vogel/Säugetier im Vergleich; PhyloPic-Silhouetten (noch nicht abgefragt). Körpertemperatur-Kurve und Züchtungsspiel sind Komponenten (Eigenbau, kein Bild nötig). 3D: nur Vogelknochen hohl und Schädel, falls ein freies Modell (Smithsonian CC0) da ist; sonst 2D.
 
 
+**Prüfungen (Lernende `page.md`, Fachprüfer `subject.md`, `whole-app.md`) und was daraus wurde:**
+- Musterseite (zwei Runden): Fachprüfer „40 bis 42 °C“, drei Messungen statt „zweimal“, Reptilien-Eier, Fische-Satz; Lernende: Vergleich ohne Ziel, Daunenjacke ohne Einführung, Lunge ohne Bau, Larve/Laich ungeklärt, „immer“ in der richtigen Option. Alles behoben; Grenzfälle als eigene Seite, Forelle durch Foto eines lebenden Fischs ersetzt (Orchestrator).
+- Ganze App: Fachprüfer: „Lücke vorn“ falsch (Lücke zwischen Schneide- und Backenzähnen), „fast nur andere Tiere“ → „vor allem“, Satz zu Amsel/Hund falsch, Igel 5 °C neben „gleichwarm“ (Hinweis auf bewusstes Absenken), Bio-Auslauf (4 m²) bestätigt, Zwei-Betriebe-Aufgabe neutraler. Lernende: Begriffe auf `steckbrief` vor ihrer Einführung (jetzt im Text erklärt), Pinguin und „stromlinienförmig“ vor der Aufgabe (Pinguin auf `fortbewegung`), Kältestarre/Winterstarre (jetzt in der Definition), Brücken zwischen Seiten, Kuh im Vergleich, Winterschlaf-Aufwachen kostet Fett (jetzt im Text), Spiel-Endsatz („gestiegen“ auch bei Abnahme) und Dezimalkomma im Spiel behoben.
+- **Nach den letzten Änderungen nicht erneut von Prüfern gemessen** (ungeprüft). Offen und bewusst gelassen: einzelne Übungen bleiben Wiedergabe (`froschentwicklung`, `wild-haus`, `fakt-oder-wertung`, Recap-Selbsttest); Prüfer schätzten den Anteil „mehr als Wiedergabe“ auf etwa die Hälfte.
+- Funde für Vorlage/Karte (an den Orchestrator): Tutor-Auswahlfeld im Seitenkopf 13 px über den Rand bei 360 px, Radios/Checkboxen 13 px, Glossarwörter 20 px hoch; `explainer-text-load` und `explainer-interaction` als Hinweise auf mehreren Seiten (Lesetext knapp über 350 Wörter; 3 von 4 Übungen raten-bar).
+
 ## Explore
 
 <!--
@@ -257,13 +263,13 @@ Lücken (noch kein Kandidat): Laich und Kaulquappe (Commons Frogspawn_closeup.jp
 - [x] Seite angepasst/winter: Kältestarre, Winterschlaf, Winterruhe, Vogelzug, Komponente Koerpertemperaturkurve
 - [x] Seite haustiere/zuechtung: Wolf und Hund, Wildschwein und Hausschwein, Komponente Zuechtungsspiel
 - [x] Seite haustiere/nutztierhaltung: Haltungsformen aus Primärquelle, Fall und Urteil
-- [ ] Chapter-Dateien, Selbsteinschätzungen, Medienübersicht, Glossar, lernapps check ohne Fehler, Prüfer über die ganze App, Vorschau-PR nach main
+- [x] Chapter-Dateien, Selbsteinschätzungen, Medienübersicht, Glossar, lernapps check ohne Fehler, Prüfer über die ganze App, Vorschau-PR nach main
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
 - [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
