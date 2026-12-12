@@ -1,0 +1,186 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Schwimmen, Fliegen, Laufen
+description: "An Beispielen erklären, wie der Körperbau von Fischen, Vögeln und Säugetieren an die Fortbewegung im Wasser, in der Luft oder an Land angepasst ist."
+competencies: [angepasstheit-fortbewegung]
+scope: "Diese Seite erklärt an Forelle, Vogel und Säugetier, wie der Körperbau zur Fortbewegung im Wasser, in der Luft und an Land passt (Stromlinienform, Flossen; Flügel, Federn, hohle Knochen; Beine unter dem Körper). Nicht hier: wie die Angepasstheit entstanden ist (Evolution), Nahrung, Winter."
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Selin legt die Karten von Forelle, Amsel und Kuh nebeneinander. In der Mappe fehlt ein Feld: die Fortbewegung. „Die
+          Forelle schwimmt, die Amsel fliegt und die Kuh läuft“, sagt sie. Jona fragt: „Aber warum haben die Tiere dann so
+          verschiedene Körper?“ Eine **Angepasstheit** ist ein Merkmal, das gut zum Leben des Tieres passt.
+      - type: note
+        title: Nach dieser Seite kannst du
+        blocks:
+          - type: text
+            text: |
+              an Beispielen erklären, wie der Körperbau von **Fischen**, **Vögeln** und **Säugetieren** zur Fortbewegung im Wasser,
+              in der Luft oder an Land passt.
+  - type: section
+    id: einstieg
+    title: Erst vergleichen
+    blocks:
+      - type: figure
+        image: images/forelle.jpg
+        alt: Eine Regenbogenforelle schwimmt dicht über dem Grund eines Flusses. Ihr Körper ist lang, schlank und silbrig, mit Rückenflosse, Bauchflossen und Schwanzflosse.
+        caption: Eine Forelle im Wasser. Achte auf die Körperform und die Flossen.
+        source: https://www.inaturalist.org/observations/2714093
+        author: Scott Loarie
+        licence: CC0-1.0
+      - type: figure
+        image: images/kuh.jpg
+        alt: Eine braun-weiße Kuh steht auf einer trockenen Wiese und frisst. Ihre vier Beine stehen senkrecht unter dem Körper.
+        caption: Eine Kuh an Land. Achte darauf, wo die Beine am Körper sitzen.
+        source: https://www.inaturalist.org/observations/194750457
+        author: Jason Leduc
+        licence: CC0-1.0
+      - type: vue-component
+        component: Steckbriefvergleich
+        props:
+          tiere:
+            - name: Forelle
+              werte: ["Wasser", "Schwimmen", "lang, schlank, vorn rund, hinten spitz", "Flossen"]
+            - name: Amsel
+              werte: ["Luft und Land", "Fliegen und Hüpfen", "leicht, mit Federn", "zwei Flügel, zwei Beine"]
+            - name: Hund
+              werte: ["Land", "Laufen", "Beine unter dem Körper", "vier Beine"]
+          merkmale: ["Lebensraum", "Fortbewegung", "Körperform", "Gliedmaßen"]
+          merkmalTitel: Feld
+          linksTitel: Tier links
+          rechtsTitel: Tier rechts
+          gleichWort: gleich
+          gleichSatz: "Gleich bei beiden:"
+          verschiedenSatz: "Verschieden:"
+          startLinks: 0
+          startRechts: 1
+        nojs: |
+          Drei Tierkarten mit den neuen Feldern Fortbewegung, Körperform und Gliedmaßen. Forelle: Wasser, Schwimmen, lang,
+          schlank, vorn rund, hinten spitz, Flossen. Amsel: Luft und Land, Fliegen und Hüpfen, leicht, mit Federn, zwei Flügel
+          und zwei Beine. Hund: Land, Laufen, Beine unter dem Körper, vier Beine.
+      - type: text
+        text: |
+          Vergleiche Forelle und Amsel, dann Amsel und Hund. Welche Gliedmaßen hat jedes Tier, und wozu braucht es sie?
+  - type: section
+    id: erklaerung
+    title: Der Körperbau passt zum Weg, den das Tier nimmt
+    blocks:
+      - type: text
+        text: |
+          Wasser, Luft und Land fordern etwas anderes vom Körper. Wasser bremst stark. Luft trägt wenig, darum zählt jedes
+          Gramm. An Land muss der Körper sein Gewicht selbst tragen. Der Bau jedes Tieres löst dieses Problem.
+      - type: table
+        caption: Körperbau und Fortbewegung im Vergleich
+        header: ["Tier", "Bau, Grund und Aufgabe"]
+        rowHeaders: true
+        rows:
+          - [
+              "Forelle (Wasser)",
+              "Der Körper ist stromlinienförmig: schlank, vorn rund, hinten spitz. Weil das Wasser an einem solchen Körper leicht vorbeifließt, bremst es wenig. Die Schwanzflosse schlägt hin und her und treibt den Fisch an. Die Brust- und Bauchflossen steuern und halten das Gleichgewicht, die Rückenflosse hält ihn aufrecht.",
+            ]
+          - [
+              "Vogel (Luft)",
+              "Der Flügel ist oben gewölbt und mit Federn bedeckt. Weil er beim Schlag die Luft nach unten drückt, trägt die Luft den Vogel. Die Knochen sind hohl, mit dünnen Streben innen. Weil Hohlräume Gewicht sparen, muss der Vogel weniger Masse in die Luft heben. Die Streben machen die Knochen trotzdem stabil. Starke Brustmuskeln bewegen die Flügel.",
+            ]
+          - [
+              "Säugetier (Land)",
+              "Die Beine stehen unter dem Körper, nicht seitlich wie bei der Eidechse. Weil sie das Gewicht senkrecht tragen, ermüdet das Tier weniger. Viele Säugetiere laufen auf den Zehen: Das verlängert das Bein und damit den Schritt. Der Gepard hat sehr lange, dünne Beine und ist die schnellste Katze.",
+            ]
+      - type: labelled-figure
+        image: images/bone-cross-section.svg
+        alt: "Zwei Knochen im Längsschnitt. Links ein Säugetierknochen mit dicker Wand und gelber Markhöhle in der Mitte (1). Rechts ein Vogelknochen mit dünner Wand und großem Hohlraum, den dünne Streben durchziehen (2)."
+        caption: "Ein Röhrenknochen im Schnitt, links massiv, rechts hohl."
+        legend: true
+        labels:
+          - { marker: "1", x: 26, y: 50, text: Säugetierknochen mit Mark }
+          - { marker: "2", x: 71, y: 50, text: Vogelknochen mit Hohlraum und Streben }
+        source: eigene Zeichnung (mit KI erstellt)
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+      - type: definition
+        term: stromlinienförmig
+        explanation: Eine Körperform, an der Wasser oder Luft leicht vorbeifließt. Sie ist schlank, vorn rund und hinten spitz.
+      - type: definition
+        term: Angepasstheit
+        explanation: Ein Merkmal eines Tieres, das gut zu seinem Leben passt, zum Beispiel die Flossen eines Fisches.
+      - type: text
+        text: |
+          Die Streben im Vogelknochen sind wie die Streben einer Brücke: dünn, aber sie halten viel aus. Der Vergleich passt nur
+          zur Form: Die Streben im Knochen wachsen im lebenden Tier mit.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Wer sich im Wasser, in der Luft oder an Land bewegt, hat einen Körperbau, der das Problem dieses Mediums löst:
+              Stromlinienform im Wasser, Leichtbau in der Luft, tragende Beine an Land.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: matching
+        id: bau-nutzen
+        text: "Verbinde jeden Bau mit seinem Nutzen für die Fortbewegung."
+        pairs:
+          - left: "Schlanker Körper, vorn rund, hinten spitz"
+            right: "Das Wasser fließt leicht vorbei und bremst wenig."
+          - left: "Hohle Knochen mit dünnen Streben"
+            right: "Der Körper ist leicht und trotzdem stabil."
+          - left: "Beine senkrecht unter dem Körper"
+            right: "Sie tragen das Gewicht, ohne dass das Tier schnell ermüdet."
+          - left: "Gewölbter Flügel mit Federn"
+            right: "Er drückt beim Schlag die Luft nach unten, so trägt sie den Vogel."
+        explanation: Zu jedem Bau gehört ein Problem seines Mediums. Wasser bremst, Luft trägt wenig, an Land zählt das Gewicht.
+      - type: single-choice
+        id: pinguin-schwimmt
+        text: "Ein Pinguin kann nicht fliegen, schwimmt aber schnell durchs Meer. Welcher Bau hilft ihm im Wasser?"
+        options:
+          - text: "Hohle Knochen, die ihn im Wasser tragen und leicht machen können."
+            correct: false
+            info: "Hohle Knochen machen einen Vogel für die Luft leicht. Zum Schwimmen brauchen Pinguine Antrieb, nicht Leichtigkeit."
+          - text: "Seine Flügel sind flossenartig, dazu helfen Schwimmhäute an den Füßen."
+            correct: true
+            info: "Der Pinguin paddelt mit den flossenartigen Flügeln durchs Wasser. So ist der Vogelflügel zum Schwimmen angepasst."
+          - text: "Seine Federn sind lang und schwer, das hält ihn unter Wasser fest."
+            correct: false
+            info: "Pinguinfedern sind kurz und dicht. Sie halten warm und sind nicht schwer."
+        explanation: Auch ein Vogel kann an das Leben im Wasser angepasst sein. Der Flügel wird zur Flosse.
+      - type: single-choice
+        id: gepard-beine
+        text: "Der Gepard ist die schnellste Katze und läuft auf den Zehenspitzen. Welchen Vorteil bringen die langen, dünnen Beine?"
+        options:
+          - text: "Sie halten ihn auf der Savanne warm und schützen ihn vor dem Wind."
+            correct: false
+            info: "Beine wärmen nicht. Das Fell schützt vor Kälte."
+          - text: "Sie tragen mehr Gewicht als dicke Beine, darum kann er sehr schwer sein."
+            correct: false
+            info: "Dünne Beine tragen weniger. Der Gepard ist leicht gebaut, das macht ihn schnell."
+          - text: "Sie machen große Schritte, so legt er pro Sprung viel Strecke zurück."
+            correct: true
+            info: "Lange Beine verlängern den Schritt. Darum ist der Gepard so schnell."
+        explanation: Ein langer Schritt bringt Geschwindigkeit. Dünne, lange Beine passen zum schnellen Laufen.
+      - type: single-choice
+        id: vogel-fehler
+        text: "Mia sagt: Vögel fliegen, weil sie leichter als die Luft sind. Was stimmt an dieser Aussage nicht?"
+        options:
+          - text: "Vögel sind sogar viel leichter als Luft, darum steigen sie ganz von selbst nach oben auf."
+            correct: false
+            info: "Dann würden Vögel wie Ballons nach oben treiben. Sie müssen aber Flügel schlagen, um in der Luft zu bleiben."
+          - text: "Vögel sind schwerer als Luft. Flügel drücken Luft nach unten, der Körper ist leicht."
+            correct: true
+            info: "Hohle Knochen und Federn machen den Vogel leicht, aber nicht leichter als die Luft. Fliegen gelingt durch die Flügel."
+          - text: "Vögel fliegen nur, weil sie warmes Blut haben und nicht wegen ihrer Flügel selbst."
+            correct: false
+            info: "Gleichwarm sind Säugetiere auch, doch sie fliegen nicht. Zum Fliegen braucht es Flügel."
+        explanation: Fliegen gelingt durch den Flügel und den Leichtbau, nicht weil der Vogel leichter als Luft wäre.
+  - type: section
+    id: ausblick
+    title: Jona, Selin und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Selin trägt in die Mappe ein: Forelle schwimmt, Amsel fliegt, Kuh läuft. Jona fragt: „Und warum haben Hund und Kuh
+          so verschiedene Zähne?“ Das zeigt die nächste Seite.
