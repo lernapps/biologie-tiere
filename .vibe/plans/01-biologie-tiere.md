@@ -286,8 +286,9 @@ Lücken (noch kein Kandidat): Laich und Kaulquappe (Commons Frogspawn_closeup.jp
       decisions" why the app has none. Commit.
 - [x] Load skill `lernapps-github`. Set up the repository and Pages as it says.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
+      Creator: Mensch (über Orchestrator): Ja, veröffentlichen als erste Version
 - [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says, and confirm at the address it names that
       the app shows.
 - [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
@@ -303,6 +304,39 @@ Lücken (noch kein Kandidat): Laich und Kaulquappe (Commons Frogspawn_closeup.jp
 <!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
 
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+# Entwurf für lernapps/apps entries/biologie-tiere.yaml. `commit` ersetzen durch die Id des Squash-Commits auf main nach dem Merge.
+title: Tiere im Vergleich
+subject: biologie
+grades: [5, 6]
+summary: >-
+  Du legst mit der Klasse 6b eine Steckbriefmappe an und vergleichst Tiere:
+  Fische, Amphibien, Reptilien, Vögel und Säugetiere erkennen, sehen, wie Körperbau zu Fortbewegung, Nahrung und Winter passt,
+  und erfahren, wie der Mensch Haus- und Nutztiere gezüchtet hat. Mit Fotos, einem Züchtungsspiel und Aufgaben mit Rückmeldung.
+url: https://lernapps.net/biologie-tiere/
+keywords:
+  [
+    Wirbeltiere,
+    Klassen der Wirbeltiere,
+    Fische Amphibien Reptilien Vögel Säugetiere,
+    Angepasstheit,
+    Winterschlaf,
+    Winterruhe,
+    Winterstarre,
+    Züchtung,
+    Haustiere,
+    Nutztierhaltung,
+    Steckbrief,
+  ]
+creator: { name: "Oliver Jägle", url: "https://github.com/lernapps" }
+source: https://github.com/lernapps/biologie-tiere
+commit: 288b8b9084871566b14c313e1ff23fdbdcd0f167
+fitness:
+  account: false
+  install: false
+  storage: device
+  thirdParty: none
+  checked: false
 ```
 
 ## Retrospective
