@@ -1,0 +1,188 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Laich, Ei oder lebend geboren
+description: "Die Fortpflanzung und Entwicklung der Wirbeltiere vergleichen: äußere und innere Befruchtung, Metamorphose, Nesthocker und Nestflüchter."
+competencies: [fortpflanzung-wirbeltiere]
+scope: "Diese Seite vergleicht die Fortpflanzung der fünf Wirbeltierklassen: Laich, Ei mit Schale, lebend geboren, äußere und innere Befruchtung, Brutpflege, die Verwandlung des Frosches (Metamorphose), Nesthocker und Nestflüchter. Nicht hier: die Klassen und ihre Merkmale (davor), Entstehung der Fortpflanzungsweisen durch Selektion, Fortpflanzung des Menschen."
+blocks:
+  - type: section
+    id: ziel
+    title: Was du hier lernst
+    blocks:
+      - type: text
+        text: |
+          Mia blättert im Tierbuch und sieht Klumpen aus kleinen Kügelchen im Wasser. „Das ist Froschlaich“, sagt Frau Berg. Mia
+          fragt: „Warum legt der Frosch so viele Eier, die Amsel aber nur vier, und der Hund bekommt lebende Junge?“
+      - type: note
+        title: Nach dieser Seite kannst du
+        blocks:
+          - type: text
+            text: |
+              die Fortpflanzung der Wirbeltierklassen vergleichen: **Laich**, Ei mit Schale, lebend geboren, **äußere** und
+              **innere Befruchtung**, **Metamorphose**, **Nesthocker** und **Nestflüchter**. Du erklärst, warum sie so verschieden sind.
+  - type: section
+    id: einstieg
+    title: Erst beobachten
+    blocks:
+      - type: labelled-figure
+        image: images/frosch-entwicklung.svg
+        alt: "Vier Stufen der Entwicklung des Grasfrosches von links nach rechts. 1 Laich: ein Klumpen aus vielen runden Eiern im Wasser. 2 Kaulquappe: kleiner Körper mit Ruderschwanz und Kiemenbüscheln im Wasser. 3 Jungfrosch mit vier Beinen und einem kurzen Schwanzrest an Land. 4 Erwachsener Frosch ohne Schwanz an Land."
+        caption: Die Entwicklung des Grasfrosches. Sieh dir an, wo er in jeder Stufe lebt und wie er sich verändert.
+        legend: true
+        labels:
+          - { marker: "1", x: 12.5, y: 52, text: Laich }
+          - { marker: "2", x: 37.5, y: 53, text: Kaulquappe }
+          - { marker: "3", x: 65, y: 58, text: Jungfrosch }
+          - { marker: "4", x: 87.5, y: 55, text: Frosch }
+        source: eigene Zeichnung (mit KI erstellt)
+        author: Oliver Jägle
+        licence: CC-BY-SA-4.0
+  - type: section
+    id: erklaerung
+    title: Die Fortpflanzung passt zum Lebensraum und zum Schutz der Jungen
+    blocks:
+      - type: text
+        text: |
+          Damit ein Junges entsteht, müssen eine Eizelle und eine Samenzelle zusammenkommen: Das ist die **Befruchtung**.
+          Bei **äußerer Befruchtung** geschieht das im Wasser außerhalb des Körpers: Das Weibchen gibt die Eier ab, das
+          Männchen gibt Samen darüber. Bei **innerer Befruchtung** gibt das Männchen den Samen in den Körper des Weibchens.
+      - type: table
+        caption: Befruchtung, Eier und Junge der fünf Klassen
+        header: ["Klasse", "Wie die Jungen entstehen und warum"]
+        rowHeaders: true
+        rows:
+          - [
+              "Fische",
+              "Äußere Befruchtung. Das Weibchen legt viele weiche Eier ohne Schale ins Wasser, den Laich. Weil die Eier ungeschützt im Wasser liegen und viele gefressen werden, sind es sehr viele. Nur wenige Jungfische erreichen das Erwachsenenalter.",
+            ]
+          - [
+              "Amphibien",
+              "Äußere Befruchtung, der Laich liegt im Wasser. Weil der Laich ungeschützt ist, legen Frösche viele Eier. Aus den Eiern schlüpfen Larven, die Kaulquappen: Sie atmen mit Kiemen und schwimmen. Später wachsen Beine und Lunge. Diese Verwandlung heißt Metamorphose.",
+            ]
+          - [
+              "Reptilien",
+              "Innere Befruchtung. Die Eier haben eine weiche oder harte Schale und werden an Land abgelegt, etwa im warmen Sand. Weil die Schale vor dem Austrocknen schützt, kann sich das Junge an Land entwickeln. Es sind meist wenige Eier.",
+            ]
+          - [
+              "Vögel",
+              "Innere Befruchtung. Das Ei hat eine harte Kalkschale und wird gebrütet: Die Eltern wärmen es mit ihrem Körper. Weil Schale und Wärme das Junge schützen, reichen wenige Eier. Die Eltern füttern und wärmen die Jungen: Das heißt Brutpflege.",
+            ]
+          - [
+              "Säugetiere",
+              "Innere Befruchtung. Das Junge wächst im Bauch der Mutter, geschützt und warm, und wird lebend geboren. Danach trinkt es Milch. Weil es so gut geschützt und versorgt ist, sind es wenige Junge je Wurf.",
+            ]
+      - type: definition
+        term: Metamorphose
+        explanation: Die Verwandlung vom Jungtier (Larve) zum erwachsenen Tier, zum Beispiel von der Kaulquappe zum Frosch.
+      - type: definition
+        term: Brutpflege
+        explanation: Die Eltern schützen, wärmen und füttern ihre Jungen.
+      - type: text
+        text: |
+          Zwei Wörter beschreiben, wie weit ein Junges nach dem Schlüpfen oder der Geburt entwickelt ist. **Nestflüchter**
+          sind fast fertig: Sie sind schon behaart oder befiedert, sehen und laufen kurz nach der Geburt mit, wie ein Küken des
+          Huhns oder ein Fohlen. Weil sie schnell mitlaufen, können sie vor Feinden fliehen. **Nesthocker** sind unfertig: Sie
+          sind nackt oder fast nackt und blind, wie ein Amselküken oder ein Hundewelpe. Weil sie noch hilflos sind, brauchen sie
+          das Nest und Eltern, die sie wärmen und füttern. Der Vergleich mit „fertig“ und „unfertig“ passt nur zum Zustand bei
+          der Geburt: Auch Nesthocker wachsen zu erwachsenen Tieren.
+      - type: definition
+        term: Nestflüchter
+        explanation: Ein Jungtier, das kurz nach der Geburt oder dem Schlüpfen schon sieht und läuft, zum Beispiel ein Küken des Huhns.
+      - type: definition
+        term: Nesthocker
+        explanation: Ein Jungtier, das hilflos und blind zur Welt kommt und von den Eltern im Nest versorgt wird, zum Beispiel ein Amselküken.
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Je ungeschützter die Eier oder Jungen sind, desto mehr gibt es davon. Je besser sie geschützt und gepflegt werden,
+              desto weniger Junge reichen.
+  - type: section
+    id: uebung
+    title: Aufgaben
+    blocks:
+      - type: ordering
+        id: froschentwicklung
+        text: "Bringe die Stufen der Entwicklung des Grasfrosches in die richtige Reihenfolge."
+        items:
+          - "Eier im Wasser, ein Klumpen aus Laich"
+          - "Kaulquappe mit Schwanz und Kiemen im Wasser"
+          - "Jungfrosch mit Beinen und kurzem Schwanzrest"
+          - "Frosch mit Lunge, der an Land lebt"
+        explanation: Aus den Eiern schlüpfen Larven mit Kiemen. Sie bekommen erst Hinterbeine, dann Vorderbeine, der Schwanz bildet sich zurück, und die Lunge entsteht. Diese Verwandlung heißt Metamorphose.
+      - type: single-choice
+        id: viele-eier
+        text: "Ein Forellenweibchen legt mehrere Tausend Eier. Ein Hund bekommt vier bis acht Welpen. Warum reicht das dem Hund?"
+        options:
+          - text: "Große Tiere haben nun einmal weniger Junge als kleine Tiere, das ist so üblich."
+            correct: false
+            info: "Die Größe erklärt es nicht. Ein Frosch ist klein und legt Tausende Eier, eine Maus ist klein und hat wenige Junge. Der Schutz der Jungen entscheidet."
+          - text: "Die Welpen wachsen geschützt im Bauch und werden gesäugt, so überleben fast alle."
+            correct: true
+            info: "Der Schutz im Körper und die Milch machen es wahrscheinlich, dass fast alle Junge überleben. Darum reichen wenige."
+          - text: "Hunde kümmern sich kaum um die Welpen, darum brauchen sie nur wenige von ihnen."
+            correct: false
+            info: "Es ist umgekehrt: Die Welpen werden gesäugt und gewärmt. Brutpflege macht wenige Junge möglich."
+        explanation: Wenige, gut geschützte Junge haben eine große Überlebenschance. Viele ungeschützte Eier gleichen die Verluste aus.
+      - type: single-choice
+        id: teich-fruehjahr
+        text: "Im Frühjahr liegen in einem Teich Hunderte Laichklumpen des Grasfrosches. Im Sommer sieht man dort nur wenige junge Frösche. Wie lässt sich das erklären?"
+        options:
+          - text: "Laich und Kaulquappen liegen ungeschützt im Wasser, viele werden gefressen."
+            correct: true
+            info: "Fische, Käfer und Vögel fressen Laich und Kaulquappen. Darum legen Frösche so viele Eier."
+          - text: "Die meisten Eier waren nie befruchtet und sind darum schon im Frühjahr eingegangen."
+            correct: false
+            info: "Bei der äußeren Befruchtung wird der Laich im Wasser befruchtet, die meisten Eier entwickeln sich. Verloren gehen sie durch Fressfeinde."
+          - text: "Viele Kaulquappen sind zu kleinen Fischen geworden und im Teich geblieben."
+            correct: false
+            info: "Aus Kaulquappen werden Frösche, keine Fische. Die Metamorphose führt vom Wasser- zum Landtier."
+        explanation: Weil der Laich ungeschützt ist, geht ein großer Teil verloren. Darum sind es sehr viele Eier.
+      - type: single-choice
+        id: ei-an-land
+        text: "Eine Eidechse legt ihre Eier in warmen Sand an Land. Ein Frosch muss seinen Laich ins Wasser legen. Warum?"
+        options:
+          - text: "Frösche haben keine Lunge, darum müssen ihre Eier im Wasser liegen."
+            correct: false
+            info: "Erwachsene Frösche haben eine Lunge. Der Grund liegt beim Ei: Es hat keine Schale."
+          - text: "Die Schale schützt das Ei vor dem Austrocknen, Laich hat keine."
+            correct: true
+            info: "Eine Schale lässt das Junge sich an Land entwickeln. Laich ist weich und braucht Wasser."
+          - text: "Im Sand ist es für jedes Ei zu kalt, im Wasser ist es immer warm."
+            correct: false
+            info: "Warmer Sand wärmt Eidechseneier sogar. Wasser kann im Frühjahr recht kalt sein."
+        explanation: Die Schale des Eies ist eine Angepasstheit an das Leben an Land. Sie schützt vor dem Austrocknen.
+      - type: single-choice
+        id: fohlen
+        text: "Ein Fohlen steht kurz nach der Geburt auf und folgt der Stute über die Weide. Was ist das Fohlen, und warum?"
+        options:
+          - text: "Ein Nesthocker, denn es wird von der Mutter gesäugt und gewärmt."
+            correct: false
+            info: "Gesäugt werden alle Säugetierjungen, auch Nestflüchter. Entscheidend ist, wie weit das Junge entwickelt ist."
+          - text: "Ein Nestflüchter, denn es sieht und läuft kurz nach der Geburt."
+            correct: true
+            info: "Nestflüchter sind bei der Geburt schon weit entwickelt. So kann das Fohlen vor Feinden fliehen."
+          - text: "Ein Nesthocker, denn es kommt lebend zur Welt wie ein Hundewelpe."
+            correct: false
+            info: "Ein Hundewelpe ist ein Nesthocker, ein Fohlen nicht. Lebend geboren werden beide, entscheidend ist der Zustand bei der Geburt."
+        explanation: Ob Nesthocker oder Nestflüchter, zeigt der Zustand des Jungen bei der Geburt, nicht die Klasse.
+      - type: number
+        id: ueberlebende
+        text: "Angenommen, von 1000 Forelleneiern wird nur eines zu einem erwachsenen Fisch, weil der Laich ungeschützt liegt. Wie viele Eier muss ein Forellenweibchen legen, damit im Mittel 10 Fische erwachsen werden?"
+        answer: 10000
+        tolerance: 0
+        mistakes:
+          - answer: 1000
+            message: "1000 Eier ergeben nur einen erwachsenen Fisch. Du brauchst aber 10 Fische."
+          - answer: 100
+            message: "Rechne: Für jeden Fisch brauchst du 1000 Eier, für 10 Fische also zehnmal so viele."
+        explanation: Für jeden erwachsenen Fisch braucht es 1000 Eier, für 10 Fische also 10 000. Weil so wenige überleben, legen Fische so viele Eier.
+  - type: section
+    id: ausblick
+    title: Jona, Selin und der nächste Schritt
+    blocks:
+      - type: text
+        text: |
+          Mia versteht jetzt: Der Frosch legt viele Eier, weil sie ungeschützt im Wasser liegen. Die Klasse 6b hat nun Karten
+          für fünf Klassen mit ihrer Fortpflanzung. Im nächsten Kapitel fragt Frau Berg: Warum haben Fische Flossen und
+          Vögel Flügel? Wie hängt der Körperbau mit dem Leben zusammen?

@@ -1,0 +1,23 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+recap: biologie/skelett
+scope: "Diese Seite wiederholt kurz das Skelett: Schädel, Wirbelsäule und Gliedmaßen mit ihren Aufgaben. Sie bringt nichts Neues."
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? „Ich kann wichtige Teile des Skeletts wie Schädel, Wirbelsäule und Gliedmaßen benennen und ihre
+      Aufgaben für Stütze, Schutz und Bewegung erklären.“ Das ist der Baustein **Skelett**. Auf den nächsten Seiten
+      brauchst du: Der **Schädel** schützt das Gehirn. Die **Wirbelsäule** stützt den Körper und lässt ihn biegen. Die
+      **Gliedmaßen** (Arme, Beine, Flossen, Flügel) bewegen den Körper. Die Knochen sind durch Gelenke verbunden, und
+      Muskeln ziehen an den Knochen.
+  - type: self-test
+    question: Wozu dienen die Muskeln am Skelett?
+    options:
+      - text: Sie ziehen an den Knochen und bewegen so die Gelenke.
+        correct: true
+        info: Muskeln können sich nur zusammenziehen. Sie ziehen an den Knochen und bewegen sie.
+      - text: Sie stützen den Körper von innen, so wie ein Gerüst.
+        correct: false
+        info: Das tut das Skelett. Muskeln bewegen die Knochen.
+    right: Genau, so funktioniert Bewegung.
+    wrong: Schau noch einmal hin, welche Aufgabe die Muskeln haben.
